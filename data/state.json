@@ -1,36 +1,36 @@
 {
-  "lastUpdated": "2026-12-15T19:31:15.907Z",
+  "lastUpdated": "2026-12-15T19:46:42.134Z",
   "outages": [
     {
       "id": "1i0cde5",
       "number": 1,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 32 - 48",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 100,
       "start": "2026-12-14T15:03:00+02:00",
-      "restore": "2026-12-15T22:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-15T21:30:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "14.12.2026 15:03",
-      "rawRestore": "15.12.2026 22:00"
+      "rawRestore": "15.12.2026 21:30"
     },
     {
       "id": "s9iff9",
       "number": 2,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 73-93",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 100,
       "start": "2026-12-14T15:03:00+02:00",
-      "restore": "2026-12-15T22:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-15T21:30:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "14.12.2026 15:03",
-      "rawRestore": "15.12.2026 22:00"
+      "rawRestore": "15.12.2026 21:30"
     },
     {
-      "id": "rlekwq",
+      "id": "1czov71",
       "number": 1,
-      "address": "РІШЕЛЬЄВСЬКА ВУЛ., част. Дерибасівська част.",
+      "address": "ЄВРОПЕЙСЬКА ВУЛ., част. Грецька част.",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-14T22:25:00+02:00",
@@ -41,9 +41,9 @@
       "rawRestore": "15.12.2026 19:00"
     },
     {
-      "id": "1czov71",
+      "id": "rlekwq",
       "number": 2,
-      "address": "ЄВРОПЕЙСЬКА ВУЛ., част. Грецька част.",
+      "address": "РІШЕЛЬЄВСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-14T22:25:00+02:00",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ІЛЛІЧАНКА СЕЛО,",
       "partial": false,
-      "progressPercent": 86,
+      "progressPercent": 88,
       "start": "2026-12-15T06:10:00+02:00",
       "restore": "2026-12-15T23:55:00+02:00",
       "restoreKind": "planned",
@@ -71,26 +71,26 @@
       "number": 1,
       "address": "СТОВПОВА ВУЛ., частково, Житкова",
       "partial": false,
-      "progressPercent": 63,
+      "progressPercent": 100,
       "start": "2026-12-15T19:00:00+02:00",
-      "restore": "2026-12-15T23:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-15T21:45:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "15.12.2026 19:00",
-      "rawRestore": "15.12.2026 23:00"
+      "rawRestore": "15.12.2026 21:45"
     },
     {
       "id": "885as1",
       "number": 2,
       "address": "ДОРБУДУ ПРОВ., Степна",
       "partial": false,
-      "progressPercent": 63,
+      "progressPercent": 100,
       "start": "2026-12-15T19:00:00+02:00",
-      "restore": "2026-12-15T23:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-15T21:45:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "15.12.2026 19:00",
-      "rawRestore": "15.12.2026 23:00"
+      "rawRestore": "15.12.2026 21:45"
     }
   ],
   "attention": null,
@@ -99,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T19:31:15.907Z"
+    "at": "2026-12-15T19:46:42.134Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
