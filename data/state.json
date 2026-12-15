@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T19:29:54.594Z",
+  "lastUpdated": "2026-12-15T19:31:15.907Z",
   "outages": [
     {
       "id": "1i0cde5",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "СТОВПОВА ВУЛ., частково, Житкова",
       "partial": false,
-      "progressPercent": 62,
+      "progressPercent": 63,
       "start": "2026-12-15T19:00:00+02:00",
       "restore": "2026-12-15T23:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 2,
       "address": "ДОРБУДУ ПРОВ., Степна",
       "partial": false,
-      "progressPercent": 62,
+      "progressPercent": 63,
       "start": "2026-12-15T19:00:00+02:00",
       "restore": "2026-12-15T23:00:00+02:00",
       "restoreKind": "planned",
@@ -99,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T19:29:54.594Z"
+    "at": "2026-12-15T19:31:15.907Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
