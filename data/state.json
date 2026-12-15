@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T22:01:22.919Z",
+  "lastUpdated": "2026-12-15T22:22:36.882Z",
   "outages": [
     {
       "id": "1i0cde5",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ІЛЛІЧАНКА СЕЛО,",
       "partial": false,
-      "progressPercent": 60,
+      "progressPercent": 61,
       "start": "2026-12-15T06:10:00+02:00",
       "restore": "2026-12-16T12:00:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T22:01:22.919Z"
+    "at": "2026-12-15T22:22:36.882Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
