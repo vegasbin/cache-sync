@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-15T18:10:50.652Z",
+  "lastUpdated": "2026-12-15T18:16:14.123Z",
   "outages": [
     {
-      "id": "9l659v",
+      "id": "a3xb5b",
       "number": 1,
-      "address": "НАУКОВА ВУЛ., 48-60",
+      "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 119-125, Чернігівська,2-10",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-15T10:20:00+02:00",
@@ -28,9 +28,9 @@
       "rawRestore": "15.12.2026 18:25"
     },
     {
-      "id": "f4y05r",
+      "id": "9l659v",
       "number": 3,
-      "address": "ЛЕВІТАНА ВУЛ., 46а, Рекордна,68/1",
+      "address": "НАУКОВА ВУЛ., 48-60",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-15T10:20:00+02:00",
@@ -41,9 +41,9 @@
       "rawRestore": "15.12.2026 18:25"
     },
     {
-      "id": "a3xb5b",
+      "id": "f4y05r",
       "number": 4,
-      "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 119-125, Чернігівська,2-10",
+      "address": "ЛЕВІТАНА ВУЛ., 46а, Рекордна,68/1",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-15T10:20:00+02:00",
@@ -119,24 +119,11 @@
       "rawRestore": "15.12.2026 23:55"
     },
     {
-      "id": "1vqbpti",
+      "id": "s9xknv",
       "number": 1,
-      "address": "КАНАТНА ВУЛ., частично+Виталия Боровика част+Сабанский",
+      "address": "СТОВПОВА ВУЛ., частково, Житкова",
       "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-15T14:15:00+02:00",
-      "restore": "2026-12-15T17:15:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "15.12.2026 14:15",
-      "rawRestore": "15.12.2026 17:15"
-    },
-    {
-      "id": "885as1",
-      "number": 1,
-      "address": "ДОРБУДУ ПРОВ., Степна",
-      "partial": false,
-      "progressPercent": 29,
+      "progressPercent": 32,
       "start": "2026-12-15T19:00:00+02:00",
       "restore": "2026-12-15T23:00:00+02:00",
       "restoreKind": "planned",
@@ -145,11 +132,11 @@
       "rawRestore": "15.12.2026 23:00"
     },
     {
-      "id": "s9xknv",
+      "id": "885as1",
       "number": 2,
-      "address": "СТОВПОВА ВУЛ., частково, Житкова",
+      "address": "ДОРБУДУ ПРОВ., Степна",
       "partial": false,
-      "progressPercent": 29,
+      "progressPercent": 32,
       "start": "2026-12-15T19:00:00+02:00",
       "restore": "2026-12-15T23:00:00+02:00",
       "restoreKind": "planned",
@@ -164,7 +151,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T18:10:50.652Z"
+    "at": "2026-12-15T18:16:14.123Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
