@@ -1,0 +1,146 @@
+{
+  "lastUpdated": "2026-12-15T11:45:53.457Z",
+  "outages": [
+    {
+      "id": "1vsxiki",
+      "number": 1,
+      "address": "СЕРГІЯ ШЕЛУХІНА ВУЛ., 33-80, Богатського,55",
+      "partial": false,
+      "progressPercent": 45,
+      "start": "2026-12-15T10:20:00+02:00",
+      "restore": "2026-12-15T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "15.12.2026 10:20",
+      "rawRestore": "15.12.2026 18:00"
+    },
+    {
+      "id": "9l659v",
+      "number": 2,
+      "address": "НАУКОВА ВУЛ., 48-60",
+      "partial": false,
+      "progressPercent": 45,
+      "start": "2026-12-15T10:20:00+02:00",
+      "restore": "2026-12-15T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "15.12.2026 10:20",
+      "rawRestore": "15.12.2026 18:00"
+    },
+    {
+      "id": "a3xb5b",
+      "number": 3,
+      "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 119-125, Чернігівська,2-10",
+      "partial": false,
+      "progressPercent": 45,
+      "start": "2026-12-15T10:20:00+02:00",
+      "restore": "2026-12-15T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "15.12.2026 10:20",
+      "rawRestore": "15.12.2026 18:00"
+    },
+    {
+      "id": "f4y05r",
+      "number": 4,
+      "address": "ЛЕВІТАНА ВУЛ., 46а, Рекордна,68/1",
+      "partial": false,
+      "progressPercent": 45,
+      "start": "2026-12-15T10:20:00+02:00",
+      "restore": "2026-12-15T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "15.12.2026 10:20",
+      "rawRestore": "15.12.2026 18:00"
+    },
+    {
+      "id": "177bm8b",
+      "number": 1,
+      "address": "МАРСЕЛЬСЬКА ВУЛ., 32 - 46",
+      "partial": false,
+      "progressPercent": 95,
+      "start": "2026-12-14T15:03:00+02:00",
+      "restore": "2026-12-15T15:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "14.12.2026 15:03",
+      "rawRestore": "15.12.2026 15:00"
+    },
+    {
+      "id": "1tdeaqk",
+      "number": 1,
+      "address": "ЛЕН. СЕЛИЩЕ ВУЛ., частк.",
+      "partial": false,
+      "progressPercent": 94,
+      "start": "2026-12-14T18:45:00+02:00",
+      "restore": "2026-12-15T15:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "14.12.2026 18:45",
+      "rawRestore": "15.12.2026 15:00"
+    },
+    {
+      "id": "rlekwq",
+      "number": 1,
+      "address": "РІШЕЛЬЄВСЬКА ВУЛ., част. Дерибасівська част.",
+      "partial": false,
+      "progressPercent": 98,
+      "start": "2026-12-14T22:25:00+02:00",
+      "restore": "2026-12-15T14:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "14.12.2026 22:25",
+      "rawRestore": "15.12.2026 14:00"
+    },
+    {
+      "id": "1czov71",
+      "number": 2,
+      "address": "ЄВРОПЕЙСЬКА ВУЛ., част. Грецька част.",
+      "partial": false,
+      "progressPercent": 98,
+      "start": "2026-12-14T22:25:00+02:00",
+      "restore": "2026-12-15T14:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "14.12.2026 22:25",
+      "rawRestore": "15.12.2026 14:00"
+    },
+    {
+      "id": "1q1ssv3",
+      "number": 1,
+      "address": "ІЛЛІЧАНКА СЕЛО,",
+      "partial": false,
+      "progressPercent": 77,
+      "start": "2026-12-15T06:10:00+02:00",
+      "restore": "2026-12-15T16:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "15.12.2026 06:10",
+      "rawRestore": "15.12.2026 16:00"
+    },
+    {
+      "id": "155nr53",
+      "number": 1,
+      "address": "МИКОЛАЇВСЬКА ДОРОГА ВУЛ.",
+      "partial": true,
+      "progressPercent": 100,
+      "start": "2026-12-15T11:00:00+02:00",
+      "restore": "2026-12-15T12:35:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "15.12.2026 11:00",
+      "rawRestore": "15.12.2026 12:35"
+    }
+  ],
+  "attention": null,
+  "lastUpdateStatus": {
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-15T11:45:53.457Z"
+  },
+  "meta": {
+    "schemaVersion": "1.0.0"
+  }
+}
