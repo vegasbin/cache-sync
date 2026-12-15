@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-15T12:24:43.354Z",
+  "lastUpdated": "2026-12-15T12:46:03.688Z",
   "outages": [
     {
       "id": "1vsxiki",
       "number": 1,
       "address": "СЕРГІЯ ШЕЛУХІНА ВУЛ., 33-80, Богатського,55",
       "partial": false,
-      "progressPercent": 53,
+      "progressPercent": 58,
       "start": "2026-12-15T10:20:00+02:00",
       "restore": "2026-12-15T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "НАУКОВА ВУЛ., 48-60",
       "partial": false,
-      "progressPercent": 53,
+      "progressPercent": 58,
       "start": "2026-12-15T10:20:00+02:00",
       "restore": "2026-12-15T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 3,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 119-125, Чернігівська,2-10",
       "partial": false,
-      "progressPercent": 53,
+      "progressPercent": 58,
       "start": "2026-12-15T10:20:00+02:00",
       "restore": "2026-12-15T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 4,
       "address": "ЛЕВІТАНА ВУЛ., 46а, Рекордна,68/1",
       "partial": false,
-      "progressPercent": 53,
+      "progressPercent": 58,
       "start": "2026-12-15T10:20:00+02:00",
       "restore": "2026-12-15T18:00:00+02:00",
       "restoreKind": "planned",
@@ -58,20 +58,20 @@
       "number": 1,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 32 - 46",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 85,
       "start": "2026-12-14T15:03:00+02:00",
-      "restore": "2026-12-15T15:00:00+02:00",
+      "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "14.12.2026 15:03",
-      "rawRestore": "15.12.2026 15:00"
+      "rawRestore": "15.12.2026 19:00"
     },
     {
       "id": "1tdeaqk",
       "number": 1,
       "address": "ЛЕН. СЕЛИЩЕ ВУЛ., частк.",
       "partial": false,
-      "progressPercent": 97,
+      "progressPercent": 99,
       "start": "2026-12-14T18:45:00+02:00",
       "restore": "2026-12-15T15:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "РІШЕЛЬЄВСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
-      "progressPercent": 78,
+      "progressPercent": 79,
       "start": "2026-12-14T22:25:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -97,7 +97,7 @@
       "number": 2,
       "address": "ЄВРОПЕЙСЬКА ВУЛ., част. Грецька част.",
       "partial": false,
-      "progressPercent": 78,
+      "progressPercent": 79,
       "start": "2026-12-14T22:25:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -110,7 +110,7 @@
       "number": 1,
       "address": "ІЛЛІЧАНКА СЕЛО,",
       "partial": false,
-      "progressPercent": 84,
+      "progressPercent": 87,
       "start": "2026-12-15T06:10:00+02:00",
       "restore": "2026-12-15T16:00:00+02:00",
       "restoreKind": "planned",
@@ -130,6 +130,19 @@
       "restoreColor": null,
       "rawStart": "15.12.2026 11:00",
       "rawRestore": "15.12.2026 12:35"
+    },
+    {
+      "id": "1vqbpti",
+      "number": 1,
+      "address": "КАНАТНА ВУЛ., частично+Виталия Боровика част+Сабанский",
+      "partial": false,
+      "progressPercent": 14,
+      "start": "2026-12-15T14:15:00+02:00",
+      "restore": "2026-12-15T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "15.12.2026 14:15",
+      "rawRestore": "15.12.2026 18:00"
     }
   ],
   "attention": null,
@@ -138,7 +151,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T12:24:43.354Z"
+    "at": "2026-12-15T12:46:03.688Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
