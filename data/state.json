@@ -1,38 +1,12 @@
 {
-  "lastUpdated": "2026-12-15T22:22:36.882Z",
+  "lastUpdated": "2026-12-15T22:31:26.091Z",
   "outages": [
-    {
-      "id": "1i0cde5",
-      "number": 1,
-      "address": "МАРСЕЛЬСЬКА ВУЛ., 32 - 48",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-14T15:03:00+02:00",
-      "restore": "2026-12-15T21:30:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "14.12.2026 15:03",
-      "rawRestore": "15.12.2026 21:30"
-    },
-    {
-      "id": "s9iff9",
-      "number": 2,
-      "address": "СЕМЕНА ПАЛІЯ ВУЛ., 73-93",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-14T15:03:00+02:00",
-      "restore": "2026-12-15T21:30:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "14.12.2026 15:03",
-      "rawRestore": "15.12.2026 21:30"
-    },
     {
       "id": "1q1ssv3",
       "number": 1,
       "address": "ІЛЛІЧАНКА СЕЛО,",
       "partial": false,
-      "progressPercent": 61,
+      "progressPercent": 62,
       "start": "2026-12-15T06:10:00+02:00",
       "restore": "2026-12-16T12:00:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +47,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T22:22:36.882Z"
+    "at": "2026-12-15T22:31:26.091Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
