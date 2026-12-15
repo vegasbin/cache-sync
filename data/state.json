@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T16:31:18.958Z",
+  "lastUpdated": "2026-12-15T16:46:45.815Z",
   "outages": [
     {
       "id": "a3xb5b",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 32 - 48",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 99,
       "start": "2026-12-14T15:03:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 73-93",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 99,
       "start": "2026-12-14T15:03:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -97,7 +97,7 @@
       "number": 1,
       "address": "ЄВРОПЕЙСЬКА ВУЛ., част. Грецька част.",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 99,
       "start": "2026-12-14T22:25:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -110,7 +110,7 @@
       "number": 2,
       "address": "РІШЕЛЬЄВСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 99,
       "start": "2026-12-14T22:25:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -123,7 +123,7 @@
       "number": 1,
       "address": "ІЛЛІЧАНКА СЕЛО,",
       "partial": false,
-      "progressPercent": 70,
+      "progressPercent": 71,
       "start": "2026-12-15T06:10:00+02:00",
       "restore": "2026-12-15T23:55:00+02:00",
       "restoreKind": "planned",
@@ -151,7 +151,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T16:31:18.958Z"
+    "at": "2026-12-15T16:46:45.815Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
