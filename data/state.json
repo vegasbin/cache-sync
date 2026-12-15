@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-15T15:16:43.822Z",
+  "lastUpdated": "2026-12-15T15:24:00.417Z",
   "outages": [
     {
       "id": "f4y05r",
       "number": 1,
       "address": "ЛЕВІТАНА ВУЛ., 46а, Рекордна,68/1",
       "partial": false,
-      "progressPercent": 80,
+      "progressPercent": 82,
       "start": "2026-12-15T10:20:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "НАУКОВА ВУЛ., 48-60",
       "partial": false,
-      "progressPercent": 80,
+      "progressPercent": 82,
       "start": "2026-12-15T10:20:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 3,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 119-125, Чернігівська,2-10",
       "partial": false,
-      "progressPercent": 80,
+      "progressPercent": 82,
       "start": "2026-12-15T10:20:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 4,
       "address": "СЕРГІЯ ШЕЛУХІНА ВУЛ., 33-80, Богатського,55",
       "partial": false,
-      "progressPercent": 80,
+      "progressPercent": 82,
       "start": "2026-12-15T10:20:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -54,9 +54,9 @@
       "rawRestore": "15.12.2026 19:00"
     },
     {
-      "id": "177bm8b",
+      "id": "1i0cde5",
       "number": 1,
-      "address": "МАРСЕЛЬСЬКА ВУЛ., 32 - 46",
+      "address": "МАРСЕЛЬСЬКА ВУЛ., 32 - 48",
       "partial": false,
       "progressPercent": 94,
       "start": "2026-12-14T15:03:00+02:00",
@@ -136,7 +136,7 @@
       "number": 1,
       "address": "КАНАТНА ВУЛ., частично+Виталия Боровика част+Сабанский",
       "partial": false,
-      "progressPercent": 81,
+      "progressPercent": 84,
       "start": "2026-12-15T14:15:00+02:00",
       "restore": "2026-12-15T18:00:00+02:00",
       "restoreKind": "planned",
@@ -151,7 +151,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T15:16:43.822Z"
+    "at": "2026-12-15T15:24:00.417Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
