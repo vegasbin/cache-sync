@@ -1,44 +1,18 @@
 {
-  "lastUpdated": "2026-12-15T22:31:26.091Z",
+  "lastUpdated": "2026-12-15T22:56:21.402Z",
   "outages": [
     {
       "id": "1q1ssv3",
       "number": 1,
       "address": "ІЛЛІЧАНКА СЕЛО,",
       "partial": false,
-      "progressPercent": 62,
+      "progressPercent": 63,
       "start": "2026-12-15T06:10:00+02:00",
       "restore": "2026-12-16T12:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "15.12.2026 06:10",
       "rawRestore": "16.12.2026 12:00"
-    },
-    {
-      "id": "s9xknv",
-      "number": 1,
-      "address": "СТОВПОВА ВУЛ., частково, Житкова",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-15T19:00:00+02:00",
-      "restore": "2026-12-15T21:45:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "15.12.2026 19:00",
-      "rawRestore": "15.12.2026 21:45"
-    },
-    {
-      "id": "885as1",
-      "number": 2,
-      "address": "ДОРБУДУ ПРОВ., Степна",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-15T19:00:00+02:00",
-      "restore": "2026-12-15T21:45:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "15.12.2026 19:00",
-      "rawRestore": "15.12.2026 21:45"
     }
   ],
   "attention": null,
@@ -47,7 +21,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T22:31:26.091Z"
+    "at": "2026-12-15T22:56:21.402Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
