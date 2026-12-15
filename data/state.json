@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T17:16:04.256Z",
+  "lastUpdated": "2026-12-15T17:31:23.953Z",
   "outages": [
     {
       "id": "1vsxiki",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 32 - 48",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 92,
       "start": "2026-12-14T15:03:00+02:00",
       "restore": "2026-12-15T22:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 73-93",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 92,
       "start": "2026-12-14T15:03:00+02:00",
       "restore": "2026-12-15T22:00:00+02:00",
       "restoreKind": "planned",
@@ -123,7 +123,7 @@
       "number": 1,
       "address": "ІЛЛІЧАНКА СЕЛО,",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 75,
       "start": "2026-12-15T06:10:00+02:00",
       "restore": "2026-12-15T23:55:00+02:00",
       "restoreKind": "planned",
@@ -149,7 +149,7 @@
       "number": 1,
       "address": "ДОРБУДУ ПРОВ., Степна",
       "partial": false,
-      "progressPercent": 7,
+      "progressPercent": 13,
       "start": "2026-12-15T19:00:00+02:00",
       "restore": "2026-12-15T23:00:00+02:00",
       "restoreKind": "planned",
@@ -162,7 +162,7 @@
       "number": 2,
       "address": "СТОВПОВА ВУЛ., частково, Житкова",
       "partial": false,
-      "progressPercent": 7,
+      "progressPercent": 13,
       "start": "2026-12-15T19:00:00+02:00",
       "restore": "2026-12-15T23:00:00+02:00",
       "restoreKind": "planned",
@@ -177,7 +177,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T17:16:04.256Z"
+    "at": "2026-12-15T17:31:23.953Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
