@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-15T16:01:39.559Z",
+  "lastUpdated": "2026-12-15T16:16:02.716Z",
   "outages": [
     {
       "id": "a3xb5b",
       "number": 1,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 119-125, Чернігівська,2-10",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 92,
       "start": "2026-12-15T10:20:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "НАУКОВА ВУЛ., 48-60",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 92,
       "start": "2026-12-15T10:20:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 3,
       "address": "СЕРГІЯ ШЕЛУХІНА ВУЛ., 33-80, Богатського,55",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 92,
       "start": "2026-12-15T10:20:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 4,
       "address": "ЛЕВІТАНА ВУЛ., 46а, Рекордна,68/1",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 92,
       "start": "2026-12-15T10:20:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -97,7 +97,7 @@
       "number": 1,
       "address": "ЄВРОПЕЙСЬКА ВУЛ., част. Грецька част.",
       "partial": false,
-      "progressPercent": 95,
+      "progressPercent": 96,
       "start": "2026-12-14T22:25:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -110,7 +110,7 @@
       "number": 2,
       "address": "РІШЕЛЬЄВСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
-      "progressPercent": 95,
+      "progressPercent": 96,
       "start": "2026-12-14T22:25:00+02:00",
       "restore": "2026-12-15T19:00:00+02:00",
       "restoreKind": "planned",
@@ -123,7 +123,7 @@
       "number": 1,
       "address": "ІЛЛІЧАНКА СЕЛО,",
       "partial": false,
-      "progressPercent": 67,
+      "progressPercent": 68,
       "start": "2026-12-15T06:10:00+02:00",
       "restore": "2026-12-15T23:55:00+02:00",
       "restoreKind": "planned",
@@ -151,7 +151,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T16:01:39.559Z"
+    "at": "2026-12-15T16:16:02.716Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
