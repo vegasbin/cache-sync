@@ -1,58 +1,6 @@
 {
-  "lastUpdated": "2026-12-15T19:16:08.512Z",
+  "lastUpdated": "2026-12-15T19:29:54.594Z",
   "outages": [
-    {
-      "id": "a3xb5b",
-      "number": 1,
-      "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 119-125, Чернігівська,2-10",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-15T10:20:00+02:00",
-      "restore": "2026-12-15T18:25:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "15.12.2026 10:20",
-      "rawRestore": "15.12.2026 18:25"
-    },
-    {
-      "id": "1vsxiki",
-      "number": 2,
-      "address": "СЕРГІЯ ШЕЛУХІНА ВУЛ., 33-80, Богатського,55",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-15T10:20:00+02:00",
-      "restore": "2026-12-15T18:25:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "15.12.2026 10:20",
-      "rawRestore": "15.12.2026 18:25"
-    },
-    {
-      "id": "9l659v",
-      "number": 3,
-      "address": "НАУКОВА ВУЛ., 48-60",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-15T10:20:00+02:00",
-      "restore": "2026-12-15T18:25:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "15.12.2026 10:20",
-      "rawRestore": "15.12.2026 18:25"
-    },
-    {
-      "id": "f4y05r",
-      "number": 4,
-      "address": "ЛЕВІТАНА ВУЛ., 46а, Рекордна,68/1",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-15T10:20:00+02:00",
-      "restore": "2026-12-15T18:25:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "15.12.2026 10:20",
-      "rawRestore": "15.12.2026 18:25"
-    },
     {
       "id": "1i0cde5",
       "number": 1,
@@ -80,9 +28,9 @@
       "rawRestore": "15.12.2026 22:00"
     },
     {
-      "id": "1czov71",
+      "id": "rlekwq",
       "number": 1,
-      "address": "ЄВРОПЕЙСЬКА ВУЛ., част. Грецька част.",
+      "address": "РІШЕЛЬЄВСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-14T22:25:00+02:00",
@@ -93,9 +41,9 @@
       "rawRestore": "15.12.2026 19:00"
     },
     {
-      "id": "rlekwq",
+      "id": "1czov71",
       "number": 2,
-      "address": "РІШЕЛЬЄВСЬКА ВУЛ., част. Дерибасівська част.",
+      "address": "ЄВРОПЕЙСЬКА ВУЛ., част. Грецька част.",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-14T22:25:00+02:00",
@@ -110,7 +58,7 @@
       "number": 1,
       "address": "ІЛЛІЧАНКА СЕЛО,",
       "partial": false,
-      "progressPercent": 85,
+      "progressPercent": 86,
       "start": "2026-12-15T06:10:00+02:00",
       "restore": "2026-12-15T23:55:00+02:00",
       "restoreKind": "planned",
@@ -123,7 +71,7 @@
       "number": 1,
       "address": "СТОВПОВА ВУЛ., частково, Житкова",
       "partial": false,
-      "progressPercent": 57,
+      "progressPercent": 62,
       "start": "2026-12-15T19:00:00+02:00",
       "restore": "2026-12-15T23:00:00+02:00",
       "restoreKind": "planned",
@@ -136,7 +84,7 @@
       "number": 2,
       "address": "ДОРБУДУ ПРОВ., Степна",
       "partial": false,
-      "progressPercent": 57,
+      "progressPercent": 62,
       "start": "2026-12-15T19:00:00+02:00",
       "restore": "2026-12-15T23:00:00+02:00",
       "restoreKind": "planned",
@@ -151,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T19:16:08.512Z"
+    "at": "2026-12-15T19:29:54.594Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
