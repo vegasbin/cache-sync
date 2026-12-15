@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T19:46:42.134Z",
+  "lastUpdated": "2026-12-15T20:01:44.450Z",
   "outages": [
     {
       "id": "1i0cde5",
@@ -28,37 +28,11 @@
       "rawRestore": "15.12.2026 21:30"
     },
     {
-      "id": "1czov71",
-      "number": 1,
-      "address": "ЄВРОПЕЙСЬКА ВУЛ., част. Грецька част.",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-14T22:25:00+02:00",
-      "restore": "2026-12-15T19:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "14.12.2026 22:25",
-      "rawRestore": "15.12.2026 19:00"
-    },
-    {
-      "id": "rlekwq",
-      "number": 2,
-      "address": "РІШЕЛЬЄВСЬКА ВУЛ., част. Дерибасівська част.",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-14T22:25:00+02:00",
-      "restore": "2026-12-15T19:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "14.12.2026 22:25",
-      "rawRestore": "15.12.2026 19:00"
-    },
-    {
       "id": "1q1ssv3",
       "number": 1,
       "address": "ІЛЛІЧАНКА СЕЛО,",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 89,
       "start": "2026-12-15T06:10:00+02:00",
       "restore": "2026-12-15T23:55:00+02:00",
       "restoreKind": "planned",
@@ -99,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T19:46:42.134Z"
+    "at": "2026-12-15T20:01:44.450Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
