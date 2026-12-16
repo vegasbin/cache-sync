@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T14:29:12.463Z",
+  "lastUpdated": "2026-12-16T14:31:25.355Z",
   "outages": [
     {
       "id": "1kne0yq",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ПРИМОРСЬКА ВУЛ.,",
       "partial": false,
-      "progressPercent": 7,
+      "progressPercent": 10,
       "start": "2026-12-16T16:22:00+02:00",
       "restore": "2026-12-16T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ЛЕСІ УКРАЇНКИ ВУЛ., Канатна, Пр. Шевченко",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 93,
       "start": "2026-12-16T10:30:00+02:00",
       "restore": "2026-12-16T17:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "СЕМАФОРНИЙ ПРОВ., В. Лобановського",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 93,
       "start": "2026-12-16T10:30:00+02:00",
       "restore": "2026-12-16T17:00:00+02:00",
       "restoreKind": "planned",
@@ -86,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-16T14:29:12.463Z"
+    "at": "2026-12-16T14:31:25.355Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
