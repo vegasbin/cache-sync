@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T22:16:14.467Z",
+  "lastUpdated": "2026-12-16T22:27:28.189Z",
   "outages": [
     {
       "id": "1kne0yq",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "БІЛЬШОВИК Ж/М,",
       "partial": false,
-      "progressPercent": 21,
+      "progressPercent": 24,
       "start": "2026-12-16T23:00:00+02:00",
       "restore": "2026-12-17T05:00:00+02:00",
       "restoreKind": "planned",
@@ -34,7 +34,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-16T22:16:14.467Z"
+    "at": "2026-12-16T22:27:28.189Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
