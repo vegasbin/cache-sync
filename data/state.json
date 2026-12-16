@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-16T08:31:22.229Z",
+  "lastUpdated": "2026-12-16T08:46:05.184Z",
   "outages": [
     {
       "id": "1q1ssv3",
       "number": 1,
       "address": "ІЛЛІЧАНКА СЕЛО,",
       "partial": false,
-      "progressPercent": 95,
+      "progressPercent": 96,
       "start": "2026-12-15T06:10:00+02:00",
       "restore": "2026-12-16T12:00:00+02:00",
       "restoreKind": "planned",
@@ -19,13 +19,26 @@
       "number": 1,
       "address": "ІЦХАКА РАБІНА ВУЛ., 1",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 90,
       "start": "2026-12-15T23:45:00+02:00",
       "restore": "2026-12-16T12:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "15.12.2026 23:45",
       "rawRestore": "16.12.2026 12:00"
+    },
+    {
+      "id": "1wii5v0",
+      "number": 1,
+      "address": "ЛЕСІ УКРАЇНКИ ВУЛ., Канатна",
+      "partial": false,
+      "progressPercent": 4,
+      "start": "2026-12-16T10:30:00+02:00",
+      "restore": "2026-12-16T17:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "16.12.2026 10:30",
+      "rawRestore": "16.12.2026 17:00"
     }
   ],
   "attention": null,
@@ -34,7 +47,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-16T08:31:22.229Z"
+    "at": "2026-12-16T08:46:05.184Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
