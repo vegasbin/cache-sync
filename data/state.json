@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T07:46:05.178Z",
+  "lastUpdated": "2026-12-16T08:02:07.291Z",
   "outages": [
     {
       "id": "1q1ssv3",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ІЦХАКА РАБІНА ВУЛ., 1",
       "partial": false,
-      "progressPercent": 82,
+      "progressPercent": 84,
       "start": "2026-12-15T23:45:00+02:00",
       "restore": "2026-12-16T12:00:00+02:00",
       "restoreKind": "planned",
@@ -34,7 +34,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-16T07:46:05.178Z"
+    "at": "2026-12-16T08:02:07.291Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
