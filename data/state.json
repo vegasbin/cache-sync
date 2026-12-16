@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-16T18:01:30.898Z",
+  "lastUpdated": "2026-12-16T18:16:32.136Z",
   "outages": [
     {
       "id": "1kne0yq",
       "number": 1,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., С.Шелухіна,Наукова",
       "partial": true,
-      "progressPercent": 100,
+      "progressPercent": 72,
       "start": "2026-12-16T10:50:00+02:00",
-      "restore": "2026-12-16T20:00:00+02:00",
+      "restore": "2026-12-16T23:55:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "16.12.2026 10:50",
-      "rawRestore": "16.12.2026 20:00"
+      "rawRestore": "16.12.2026 23:55"
     },
     {
       "id": "7zmtbv",
@@ -47,7 +47,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-16T18:01:30.898Z"
+    "at": "2026-12-16T18:16:32.136Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
