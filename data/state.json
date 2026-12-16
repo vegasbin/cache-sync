@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-16T10:38:11.409Z",
+  "lastUpdated": "2026-12-16T10:46:41.452Z",
   "outages": [
     {
       "id": "1kne0yq",
       "number": 1,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., С.Шелухіна,Наукова",
       "partial": true,
-      "progressPercent": 35,
+      "progressPercent": 38,
       "start": "2026-12-16T10:50:00+02:00",
       "restore": "2026-12-16T16:00:00+02:00",
       "restoreKind": "planned",
@@ -34,18 +34,18 @@
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-15T23:45:00+02:00",
-      "restore": "2026-12-16T12:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-16T11:20:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "15.12.2026 23:45",
-      "rawRestore": "16.12.2026 12:00"
+      "rawRestore": "16.12.2026 11:20"
     },
     {
       "id": "5qcjmt",
       "number": 1,
       "address": "ЛЕСІ УКРАЇНКИ ВУЛ., Канатна, Пр. Шевченко",
       "partial": false,
-      "progressPercent": 33,
+      "progressPercent": 35,
       "start": "2026-12-16T10:30:00+02:00",
       "restore": "2026-12-16T17:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "СЕМАФОРНИЙ ПРОВ.,",
       "partial": false,
-      "progressPercent": 33,
+      "progressPercent": 35,
       "start": "2026-12-16T10:30:00+02:00",
       "restore": "2026-12-16T17:00:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-16T10:38:11.409Z"
+    "at": "2026-12-16T10:46:41.452Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
