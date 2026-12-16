@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T22:57:16.949Z",
+  "lastUpdated": "2026-12-16T23:15:58.597Z",
   "outages": [
     {
       "id": "1kne0yq",
@@ -8,11 +8,11 @@
       "partial": true,
       "progressPercent": 100,
       "start": "2026-12-16T10:50:00+02:00",
-      "restore": "2026-12-16T23:55:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-17T01:00:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "16.12.2026 10:50",
-      "rawRestore": "16.12.2026 23:55"
+      "rawRestore": "17.12.2026 01:00"
     },
     {
       "id": "1owl77s",
@@ -34,7 +34,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-16T22:57:16.949Z"
+    "at": "2026-12-16T23:15:58.597Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
