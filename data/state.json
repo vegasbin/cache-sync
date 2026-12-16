@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-16T13:01:28.108Z",
+  "lastUpdated": "2026-12-16T13:16:01.523Z",
   "outages": [
     {
       "id": "1kne0yq",
       "number": 1,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., С.Шелухіна,Наукова",
       "partial": true,
-      "progressPercent": 81,
+      "progressPercent": 86,
       "start": "2026-12-16T10:50:00+02:00",
       "restore": "2026-12-16T16:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ЛЕСІ УКРАЇНКИ ВУЛ., Канатна, Пр. Шевченко",
       "partial": false,
-      "progressPercent": 70,
+      "progressPercent": 73,
       "start": "2026-12-16T10:30:00+02:00",
       "restore": "2026-12-16T17:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 2,
       "address": "СЕМАФОРНИЙ ПРОВ.,",
       "partial": false,
-      "progressPercent": 70,
+      "progressPercent": 73,
       "start": "2026-12-16T10:30:00+02:00",
       "restore": "2026-12-16T17:00:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-16T13:01:28.108Z"
+    "at": "2026-12-16T13:16:01.523Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
