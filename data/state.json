@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-16T17:16:20.111Z",
+  "lastUpdated": "2026-12-16T17:26:37.278Z",
   "outages": [
     {
       "id": "1kne0yq",
       "number": 1,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., С.Шелухіна,Наукова",
       "partial": true,
-      "progressPercent": 92,
+      "progressPercent": 94,
       "start": "2026-12-16T10:50:00+02:00",
       "restore": "2026-12-16T20:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ІЛЛІЧАНКА СЕЛО,",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 99,
       "start": "2026-12-15T06:10:00+02:00",
       "restore": "2026-12-16T20:00:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-16T17:16:20.111Z"
+    "at": "2026-12-16T17:26:37.278Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
