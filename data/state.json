@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T16:10:15.174Z",
+  "lastUpdated": "2026-12-17T16:16:11.075Z",
   "outages": [
     {
       "id": "enwztu",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ВАРНЕНСЬКА ВУЛ., Героїв Крут",
       "partial": false,
-      "progressPercent": 67,
+      "progressPercent": 68,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T22:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "ІНГЛЕЗІ ВУЛ., Є.Танцюри, Космонавтів",
       "partial": false,
-      "progressPercent": 67,
+      "progressPercent": 68,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T22:00:00+02:00",
       "restoreKind": "planned",
@@ -188,7 +188,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО, вул. Краіня",
       "partial": false,
-      "progressPercent": 50,
+      "progressPercent": 53,
       "start": "2026-12-17T16:20:00+02:00",
       "restore": "2026-12-17T20:00:00+02:00",
       "restoreKind": "planned",
@@ -203,7 +203,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T16:10:15.174Z"
+    "at": "2026-12-17T16:16:11.075Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
