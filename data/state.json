@@ -1,32 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T17:31:18.058Z",
+  "lastUpdated": "2026-12-17T17:46:20.432Z",
   "outages": [
-    {
-      "id": "tt7uhn",
-      "number": 1,
-      "address": "НІКІТІНА ВУЛ.,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-17T11:26:00+02:00",
-      "restore": "2026-12-17T16:45:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "17.12.2026 11:26",
-      "rawRestore": "17.12.2026 16:45"
-    },
-    {
-      "id": "enwztu",
-      "number": 2,
-      "address": "УКРАЇНСЬКА ВУЛ., Коровицкого, Неждановой,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-17T11:26:00+02:00",
-      "restore": "2026-12-17T16:45:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "17.12.2026 11:26",
-      "rawRestore": "17.12.2026 16:45"
-    },
     {
       "id": "1w4z1vy",
       "number": 1,
@@ -45,7 +19,7 @@
       "number": 1,
       "address": "ІНГЛЕЗІ ВУЛ., Є.Танцюри, Космонавтів",
       "partial": false,
-      "progressPercent": 79,
+      "progressPercent": 81,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T22:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +32,7 @@
       "number": 2,
       "address": "ВАРНЕНСЬКА ВУЛ., Героїв Крут",
       "partial": false,
-      "progressPercent": 79,
+      "progressPercent": 81,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T22:00:00+02:00",
       "restoreKind": "planned",
@@ -138,7 +112,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T17:31:18.058Z"
+    "at": "2026-12-17T17:46:20.432Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
