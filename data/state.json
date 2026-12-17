@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T14:31:20.903Z",
+  "lastUpdated": "2026-12-17T14:46:08.262Z",
   "outages": [
     {
       "id": "1rw1goz",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "НІКІТІНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 96,
       "start": "2026-12-17T11:26:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "УКРАЇНСЬКА ВУЛ., Коровицкого, Неждановой,",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 96,
       "start": "2026-12-17T11:26:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "СІМ\"Ї ГЛОДАН ВУЛ., Ак.Корольова, Є.Чикаленка частково",
       "partial": false,
-      "progressPercent": 17,
+      "progressPercent": 26,
       "start": "2026-12-17T16:00:00+02:00",
       "restore": "2026-12-17T19:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ІНГЛЕЗІ ВУЛ., Є.Танцюри, Космонавтів",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 97,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "ВАРНЕНСЬКА ВУЛ., Героїв Крут",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 97,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -214,7 +214,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО, вул. Краіня",
       "partial": false,
-      "progressPercent": 5,
+      "progressPercent": 12,
       "start": "2026-12-17T16:20:00+02:00",
       "restore": "2026-12-17T20:00:00+02:00",
       "restoreKind": "planned",
@@ -229,7 +229,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T14:31:20.903Z"
+    "at": "2026-12-17T14:46:08.262Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
