@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T13:16:00.920Z",
+  "lastUpdated": "2026-12-17T13:27:54.427Z",
   "outages": [
     {
       "id": "1rw1goz",
@@ -15,37 +15,24 @@
       "rawRestore": "17.12.2026 14:25"
     },
     {
-      "id": "tt7uhn",
-      "number": 1,
-      "address": "НІКІТІНА ВУЛ.,",
-      "partial": false,
-      "progressPercent": 69,
-      "start": "2026-12-17T11:26:00+02:00",
-      "restore": "2026-12-17T17:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "17.12.2026 11:26",
-      "rawRestore": "17.12.2026 17:00"
-    },
-    {
-      "id": "sq2a99",
-      "number": 2,
-      "address": "УКРАЇНСЬКА ВУЛ., 20",
-      "partial": false,
-      "progressPercent": 69,
-      "start": "2026-12-17T11:26:00+02:00",
-      "restore": "2026-12-17T17:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "17.12.2026 11:26",
-      "rawRestore": "17.12.2026 17:00"
-    },
-    {
       "id": "enwztu",
-      "number": 3,
+      "number": 1,
       "address": "УКРАЇНСЬКА ВУЛ., Коровицкого, Неждановой,",
       "partial": false,
-      "progressPercent": 69,
+      "progressPercent": 72,
+      "start": "2026-12-17T11:26:00+02:00",
+      "restore": "2026-12-17T17:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "17.12.2026 11:26",
+      "rawRestore": "17.12.2026 17:00"
+    },
+    {
+      "id": "tt7uhn",
+      "number": 2,
+      "address": "НІКІТІНА ВУЛ.,",
+      "partial": false,
+      "progressPercent": 72,
       "start": "2026-12-17T11:26:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +45,7 @@
       "number": 1,
       "address": "ІНГЛЕЗІ ВУЛ., Є.Танцюри, Космонавтів",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 77,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +58,7 @@
       "number": 2,
       "address": "ВАРНЕНСЬКА ВУЛ., Героїв Крут",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 77,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -229,7 +216,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T13:16:00.920Z"
+    "at": "2026-12-17T13:27:54.427Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
