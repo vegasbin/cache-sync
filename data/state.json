@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-17T22:31:28.964Z",
+  "lastUpdated": "2026-12-17T22:46:13.880Z",
   "outages": [
     {
       "id": "upvexk",
       "number": 1,
       "address": "ІНГЛЕЗІ ВУЛ., Є.Танцюри, Космонавтів",
       "partial": false,
-      "progressPercent": 85,
+      "progressPercent": 87,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-18T03:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ВАРНЕНСЬКА ВУЛ., Героїв Крут",
       "partial": false,
-      "progressPercent": 85,
+      "progressPercent": 87,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-18T03:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
       "partial": false,
-      "progressPercent": 1,
+      "progressPercent": 2,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 2,
       "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
       "partial": false,
-      "progressPercent": 1,
+      "progressPercent": 2,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -63,7 +63,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T22:31:28.964Z"
+    "at": "2026-12-17T22:46:13.880Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
