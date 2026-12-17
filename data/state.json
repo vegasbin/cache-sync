@@ -2,9 +2,7 @@
   "lastUpdated": "2026-12-17T02:01:29.592Z",
   "outages": [],
   "attention": {
-    "text": "🚱 Аварійне відключення води у частині Одеси та Одеської області 17 грудня 2026 року!",
-    "since": "2026-12-16T23:31:31.702Z"
-  },
+    "text": null,
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
