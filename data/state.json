@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T22:16:03.265Z",
+  "lastUpdated": "2026-12-17T22:22:03.131Z",
   "outages": [
     {
       "id": "upvexk",
@@ -26,6 +26,32 @@
       "restoreColor": "#60b6d9",
       "rawStart": "17.12.2026 10:15",
       "rawRestore": "18.12.2026 03:00"
+    },
+    {
+      "id": "h3i17t",
+      "number": 1,
+      "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
+      "partial": false,
+      "progressPercent": 1,
+      "start": "2026-12-18T00:15:00+02:00",
+      "restore": "2026-12-18T22:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "18.12.2026 00:15",
+      "rawRestore": "18.12.2026 22:00"
+    },
+    {
+      "id": "t90qvm",
+      "number": 2,
+      "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
+      "partial": false,
+      "progressPercent": 1,
+      "start": "2026-12-18T00:15:00+02:00",
+      "restore": "2026-12-18T22:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "18.12.2026 00:15",
+      "rawRestore": "18.12.2026 22:00"
     }
   ],
   "attention": {
@@ -37,7 +63,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T22:16:03.265Z"
+    "at": "2026-12-17T22:22:03.131Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
