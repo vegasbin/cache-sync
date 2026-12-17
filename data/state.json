@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T15:30:57.767Z",
+  "lastUpdated": "2026-12-17T15:31:33.848Z",
   "outages": [
     {
       "id": "tt7uhn",
@@ -201,7 +201,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО, вул. Краіня",
       "partial": false,
-      "progressPercent": 32,
+      "progressPercent": 33,
       "start": "2026-12-17T16:20:00+02:00",
       "restore": "2026-12-17T20:00:00+02:00",
       "restoreKind": "planned",
@@ -216,7 +216,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T15:30:57.767Z"
+    "at": "2026-12-17T15:31:33.848Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
