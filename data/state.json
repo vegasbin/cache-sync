@@ -1,40 +1,13 @@
 {
-  "lastUpdated": "2026-12-16T23:15:58.597Z",
-  "outages": [
-    {
-      "id": "1kne0yq",
-      "number": 1,
-      "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., С.Шелухіна,Наукова",
-      "partial": true,
-      "progressPercent": 100,
-      "start": "2026-12-16T10:50:00+02:00",
-      "restore": "2026-12-17T01:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "16.12.2026 10:50",
-      "rawRestore": "17.12.2026 01:00"
-    },
-    {
-      "id": "1owl77s",
-      "number": 1,
-      "address": "БІЛЬШОВИК Ж/М,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-16T23:00:00+02:00",
-      "restore": "2026-12-17T00:47:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "16.12.2026 23:00",
-      "rawRestore": "17.12.2026 00:47"
-    }
-  ],
+  "lastUpdated": "2026-12-17T02:01:29.592Z",
+  "outages": [],
   "attention": null,
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-16T23:15:58.597Z"
+    "at": "2026-12-17T02:01:29.592Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
