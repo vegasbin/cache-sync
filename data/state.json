@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T18:22:11.980Z",
+  "lastUpdated": "2026-12-17T18:31:55.808Z",
   "outages": [
     {
       "id": "1w4z1vy",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ІНГЛЕЗІ ВУЛ., Є.Танцюри, Космонавтів",
       "partial": false,
-      "progressPercent": 86,
+      "progressPercent": 87,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T22:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "ВАРНЕНСЬКА ВУЛ., Героїв Крут",
       "partial": false,
-      "progressPercent": 86,
+      "progressPercent": 87,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T22:00:00+02:00",
       "restoreKind": "planned",
@@ -63,7 +63,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T18:22:11.980Z"
+    "at": "2026-12-17T18:31:55.808Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
