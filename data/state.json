@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T23:16:38.029Z",
+  "lastUpdated": "2026-12-17T23:17:15.825Z",
   "outages": [
     {
       "id": "upvexk",
@@ -63,7 +63,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T23:16:38.029Z"
+    "at": "2026-12-17T23:17:15.825Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
