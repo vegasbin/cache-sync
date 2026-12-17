@@ -1,25 +1,12 @@
 {
-  "lastUpdated": "2026-12-17T18:31:55.808Z",
+  "lastUpdated": "2026-12-17T18:46:55.565Z",
   "outages": [
-    {
-      "id": "1w4z1vy",
-      "number": 1,
-      "address": "СІМ\"Ї ГЛОДАН ВУЛ., Ак.Корольова, Є.Чикаленка частково",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-17T16:00:00+02:00",
-      "restore": "2026-12-17T17:45:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "17.12.2026 16:00",
-      "rawRestore": "17.12.2026 17:45"
-    },
     {
       "id": "upvexk",
       "number": 1,
       "address": "ІНГЛЕЗІ ВУЛ., Є.Танцюри, Космонавтів",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 90,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T22:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +19,7 @@
       "number": 2,
       "address": "ВАРНЕНСЬКА ВУЛ., Героїв Крут",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 90,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T22:00:00+02:00",
       "restoreKind": "planned",
@@ -63,7 +50,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T18:31:55.808Z"
+    "at": "2026-12-17T18:46:55.565Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
