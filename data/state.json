@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T15:01:30.882Z",
+  "lastUpdated": "2026-12-17T15:16:15.709Z",
   "outages": [
     {
       "id": "1rw1goz",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "СІМ\"Ї ГЛОДАН ВУЛ., Ак.Корольова, Є.Чикаленка частково",
       "partial": false,
-      "progressPercent": 34,
+      "progressPercent": 42,
       "start": "2026-12-17T16:00:00+02:00",
       "restore": "2026-12-17T19:00:00+02:00",
       "restoreKind": "planned",
@@ -58,26 +58,26 @@
       "number": 1,
       "address": "ВАРНЕНСЬКА ВУЛ., Героїв Крут",
       "partial": false,
-      "progressPercent": 100,
+      "progressPercent": 60,
       "start": "2026-12-17T10:15:00+02:00",
-      "restore": "2026-12-17T17:00:00+02:00",
+      "restore": "2026-12-17T22:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "17.12.2026 10:15",
-      "rawRestore": "17.12.2026 17:00"
+      "rawRestore": "17.12.2026 22:00"
     },
     {
       "id": "upvexk",
       "number": 2,
       "address": "ІНГЛЕЗІ ВУЛ., Є.Танцюри, Космонавтів",
       "partial": false,
-      "progressPercent": 100,
+      "progressPercent": 60,
       "start": "2026-12-17T10:15:00+02:00",
-      "restore": "2026-12-17T17:00:00+02:00",
+      "restore": "2026-12-17T22:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "17.12.2026 10:15",
-      "rawRestore": "17.12.2026 17:00"
+      "rawRestore": "17.12.2026 22:00"
     },
     {
       "id": "5ezxnh",
@@ -214,7 +214,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО, вул. Краіня",
       "partial": false,
-      "progressPercent": 19,
+      "progressPercent": 26,
       "start": "2026-12-17T16:20:00+02:00",
       "restore": "2026-12-17T20:00:00+02:00",
       "restoreKind": "planned",
@@ -229,7 +229,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T15:01:30.882Z"
+    "at": "2026-12-17T15:16:15.709Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
