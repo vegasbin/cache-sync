@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-17T11:16:28.004Z",
+  "lastUpdated": "2026-12-17T11:19:34.949Z",
   "outages": [
     {
       "id": "1rw1goz",
       "number": 1,
       "address": "ЄВГЕН ЧИКАЛЕНКО ВУЛ., 56/1,56/2,56/3",
       "partial": false,
-      "progressPercent": 32,
+      "progressPercent": 33,
       "start": "2026-12-17T11:30:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "УКРАЇНСЬКА ВУЛ., 20",
       "partial": false,
-      "progressPercent": 33,
+      "progressPercent": 34,
       "start": "2026-12-17T11:26:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "НІКІТІНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 33,
+      "progressPercent": 34,
       "start": "2026-12-17T11:26:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 3,
       "address": "УКРАЇНСЬКА ВУЛ., Коровицкого, Неждановой,",
       "partial": false,
-      "progressPercent": 33,
+      "progressPercent": 34,
       "start": "2026-12-17T11:26:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ІНГЛЕЗІ ВУЛ., Є.Танцюри, Космонавтів",
       "partial": false,
-      "progressPercent": 45,
+      "progressPercent": 46,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "ВАРНЕНСЬКА ВУЛ., Героїв Крут",
       "partial": false,
-      "progressPercent": 45,
+      "progressPercent": 46,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 93",
       "partial": false,
-      "progressPercent": 52,
+      "progressPercent": 53,
       "start": "2026-12-17T10:22:00+02:00",
       "restore": "2026-12-17T16:00:00+02:00",
       "restoreKind": "planned",
@@ -229,7 +229,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T11:16:28.004Z"
+    "at": "2026-12-17T11:19:34.949Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
