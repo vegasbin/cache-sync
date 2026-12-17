@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T12:46:47.892Z",
+  "lastUpdated": "2026-12-17T13:01:34.685Z",
   "outages": [
     {
       "id": "1rw1goz",
@@ -15,11 +15,11 @@
       "rawRestore": "17.12.2026 14:25"
     },
     {
-      "id": "enwztu",
+      "id": "tt7uhn",
       "number": 1,
-      "address": "УКРАЇНСЬКА ВУЛ., Коровицкого, Неждановой,",
+      "address": "НІКІТІНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 60,
+      "progressPercent": 64,
       "start": "2026-12-17T11:26:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "УКРАЇНСЬКА ВУЛ., 20",
       "partial": false,
-      "progressPercent": 60,
+      "progressPercent": 64,
       "start": "2026-12-17T11:26:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -41,11 +41,11 @@
       "rawRestore": "17.12.2026 17:00"
     },
     {
-      "id": "tt7uhn",
+      "id": "enwztu",
       "number": 3,
-      "address": "НІКІТІНА ВУЛ.,",
+      "address": "УКРАЇНСЬКА ВУЛ., Коровицкого, Неждановой,",
       "partial": false,
-      "progressPercent": 60,
+      "progressPercent": 64,
       "start": "2026-12-17T11:26:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ІНГЛЕЗІ ВУЛ., Є.Танцюри, Космонавтів",
       "partial": false,
-      "progressPercent": 67,
+      "progressPercent": 71,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "ВАРНЕНСЬКА ВУЛ., Героїв Крут",
       "partial": false,
-      "progressPercent": 67,
+      "progressPercent": 71,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -84,13 +84,13 @@
       "number": 1,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 93",
       "partial": false,
-      "progressPercent": 78,
+      "progressPercent": 100,
       "start": "2026-12-17T10:22:00+02:00",
-      "restore": "2026-12-17T16:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-17T14:50:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "17.12.2026 10:22",
-      "rawRestore": "17.12.2026 16:00"
+      "rawRestore": "17.12.2026 14:50"
     },
     {
       "id": "zrunyp",
@@ -229,7 +229,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T12:46:47.892Z"
+    "at": "2026-12-17T13:01:34.685Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
