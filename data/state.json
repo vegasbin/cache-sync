@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T15:31:33.848Z",
+  "lastUpdated": "2026-12-17T15:46:05.663Z",
   "outages": [
     {
       "id": "tt7uhn",
@@ -32,20 +32,20 @@
       "number": 1,
       "address": "СІМ\"Ї ГЛОДАН ВУЛ., Ак.Корольова, Є.Чикаленка частково",
       "partial": false,
-      "progressPercent": 51,
+      "progressPercent": 100,
       "start": "2026-12-17T16:00:00+02:00",
-      "restore": "2026-12-17T19:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-17T17:45:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "17.12.2026 16:00",
-      "rawRestore": "17.12.2026 19:00"
+      "rawRestore": "17.12.2026 17:45"
     },
     {
       "id": "upvexk",
       "number": 1,
       "address": "ІНГЛЕЗІ ВУЛ., Є.Танцюри, Космонавтів",
       "partial": false,
-      "progressPercent": 62,
+      "progressPercent": 64,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T22:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "ВАРНЕНСЬКА ВУЛ., Героїв Крут",
       "partial": false,
-      "progressPercent": 62,
+      "progressPercent": 64,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T22:00:00+02:00",
       "restoreKind": "planned",
@@ -145,8 +145,21 @@
       "rawRestore": "17.12.2026 15:45"
     },
     {
-      "id": "1xh7dgo",
+      "id": "15q8yfg",
       "number": 6,
+      "address": "БІЛЯЇВКА МІСТО, вул.Отамана Головатого",
+      "partial": false,
+      "progressPercent": 100,
+      "start": "2026-12-10T09:40:00+02:00",
+      "restore": "2026-12-17T15:45:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "10.12.2026 09:40",
+      "rawRestore": "17.12.2026 15:45"
+    },
+    {
+      "id": "1xh7dgo",
+      "number": 7,
       "address": "БІЛЯЇВКА МІСТО, вул.Агрономічна",
       "partial": false,
       "progressPercent": 100,
@@ -159,21 +172,8 @@
     },
     {
       "id": "1ury75",
-      "number": 7,
-      "address": "БІЛЯЇВКА МІСТО, вул. Грушевського",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-10T09:40:00+02:00",
-      "restore": "2026-12-17T15:45:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "10.12.2026 09:40",
-      "rawRestore": "17.12.2026 15:45"
-    },
-    {
-      "id": "15q8yfg",
       "number": 8,
-      "address": "БІЛЯЇВКА МІСТО, вул.Отамана Головатого",
+      "address": "БІЛЯЇВКА МІСТО, вул. Грушевського",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-10T09:40:00+02:00",
@@ -201,7 +201,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО, вул. Краіня",
       "partial": false,
-      "progressPercent": 33,
+      "progressPercent": 39,
       "start": "2026-12-17T16:20:00+02:00",
       "restore": "2026-12-17T20:00:00+02:00",
       "restoreKind": "planned",
@@ -216,7 +216,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T15:31:33.848Z"
+    "at": "2026-12-17T15:46:05.663Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
