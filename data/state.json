@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T13:31:34.210Z",
+  "lastUpdated": "2026-12-17T13:46:11.036Z",
   "outages": [
     {
       "id": "1rw1goz",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "УКРАЇНСЬКА ВУЛ., Коровицкого, Неждановой,",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 78,
       "start": "2026-12-17T11:26:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "НІКІТІНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 78,
       "start": "2026-12-17T11:26:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ІНГЛЕЗІ ВУЛ., Є.Танцюри, Космонавтів",
       "partial": false,
-      "progressPercent": 78,
+      "progressPercent": 82,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "ВАРНЕНСЬКА ВУЛ., Героїв Крут",
       "partial": false,
-      "progressPercent": 78,
+      "progressPercent": 82,
       "start": "2026-12-17T10:15:00+02:00",
       "restore": "2026-12-17T17:00:00+02:00",
       "restoreKind": "planned",
@@ -216,7 +216,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T13:31:34.210Z"
+    "at": "2026-12-17T13:46:11.036Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
