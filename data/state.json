@@ -1,12 +1,25 @@
 {
-  "lastUpdated": "2026-12-18T09:16:09.156Z",
+  "lastUpdated": "2026-12-18T09:32:04.981Z",
   "outages": [
+    {
+      "id": "8vprkw",
+      "number": 1,
+      "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 123-125, Шелухіна 45-53",
+      "partial": false,
+      "progressPercent": 9,
+      "start": "2026-12-18T11:00:00+02:00",
+      "restore": "2026-12-18T17:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "18.12.2026 11:00",
+      "rawRestore": "18.12.2026 17:00"
+    },
     {
       "id": "p90lb6",
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., част.Одарія част.Наливна част.",
       "partial": false,
-      "progressPercent": 8,
+      "progressPercent": 12,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +32,7 @@
       "number": 2,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Приморська част.",
       "partial": false,
-      "progressPercent": 8,
+      "progressPercent": 12,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +45,7 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
       "partial": false,
-      "progressPercent": 51,
+      "progressPercent": 52,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +58,7 @@
       "number": 2,
       "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
       "partial": false,
-      "progressPercent": 51,
+      "progressPercent": 52,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -63,7 +76,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T09:16:09.156Z"
+    "at": "2026-12-18T09:32:04.981Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
