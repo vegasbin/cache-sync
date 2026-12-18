@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T18:21:34.643Z",
+  "lastUpdated": "2026-12-18T18:31:28.893Z",
   "outages": [
     {
       "id": "1vp6n5m",
       "number": 1,
       "address": "ІОГАННА ГЕНА ВУЛ., Стовпова,Виїздна,О.Вишні",
       "partial": false,
-      "progressPercent": 60,
+      "progressPercent": 61,
       "start": "2026-12-18T15:00:00+02:00",
       "restore": "2026-12-19T00:00:00+02:00",
       "restoreKind": "planned",
@@ -15,50 +15,11 @@
       "rawRestore": "19.12.2026 00:00"
     },
     {
-      "id": "p90lb6",
-      "number": 1,
-      "address": "БАЛКІВСЬКА ВУЛ., част.Одарія част.Наливна част.",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-18T10:40:00+02:00",
-      "restore": "2026-12-18T17:30:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "18.12.2026 10:40",
-      "rawRestore": "18.12.2026 17:30"
-    },
-    {
-      "id": "29v1jh",
-      "number": 2,
-      "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Приморська част.",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-18T10:40:00+02:00",
-      "restore": "2026-12-18T17:30:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "18.12.2026 10:40",
-      "rawRestore": "18.12.2026 17:30"
-    },
-    {
-      "id": "51tg8d",
-      "number": 3,
-      "address": "ЧОРНОМОРСЬКОГО КОЗАЦТВА ВУЛ., част.узвіз В.Блажка част.",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-18T10:40:00+02:00",
-      "restore": "2026-12-18T17:30:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "18.12.2026 10:40",
-      "rawRestore": "18.12.2026 17:30"
-    },
-    {
       "id": "13q2n0u",
       "number": 1,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ., 63-85 з дробами",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 90,
       "start": "2026-12-18T16:00:00+02:00",
       "restore": "2026-12-18T21:00:00+02:00",
       "restoreKind": "planned",
@@ -67,30 +28,30 @@
       "rawRestore": "18.12.2026 21:00"
     },
     {
-      "id": "t90qvm",
-      "number": 1,
-      "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
-      "partial": false,
-      "progressPercent": 92,
-      "start": "2026-12-18T00:15:00+02:00",
-      "restore": "2026-12-18T22:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "18.12.2026 00:15",
-      "rawRestore": "18.12.2026 22:00"
-    },
-    {
       "id": "h3i17t",
-      "number": 2,
+      "number": 1,
       "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 100,
       "start": "2026-12-18T00:15:00+02:00",
-      "restore": "2026-12-18T22:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-18T20:02:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "18.12.2026 00:15",
-      "rawRestore": "18.12.2026 22:00"
+      "rawRestore": "18.12.2026 20:02"
+    },
+    {
+      "id": "t90qvm",
+      "number": 2,
+      "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
+      "partial": false,
+      "progressPercent": 100,
+      "start": "2026-12-18T00:15:00+02:00",
+      "restore": "2026-12-18T20:02:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "18.12.2026 00:15",
+      "rawRestore": "18.12.2026 20:02"
     }
   ],
   "attention": {
@@ -102,7 +63,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T18:21:34.643Z"
+    "at": "2026-12-18T18:31:28.893Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
