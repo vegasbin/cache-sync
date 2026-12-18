@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T13:01:30.617Z",
+  "lastUpdated": "2026-12-18T13:05:37.023Z",
   "outages": [
     {
       "id": "8vprkw",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., част.Одарія част.Наливна част.",
       "partial": false,
-      "progressPercent": 59,
+      "progressPercent": 60,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Приморська част.",
       "partial": false,
-      "progressPercent": 59,
+      "progressPercent": 60,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 3,
       "address": "ЧОРНОМОРСЬКОГО КОЗАЦТВА ВУЛ., част.узвіз В.Блажка част.",
       "partial": false,
-      "progressPercent": 59,
+      "progressPercent": 60,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "ТЕПЛИЧНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 62,
+      "progressPercent": 63,
       "start": "2026-12-18T11:50:00+02:00",
       "restore": "2026-12-18T17:00:00+02:00",
       "restoreKind": "planned",
@@ -97,7 +97,7 @@
       "number": 1,
       "address": "СТЕПОВА (ХАДЖИБЕЙСЬКИЙ) ВУЛ., 2-24",
       "partial": false,
-      "progressPercent": 59,
+      "progressPercent": 60,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -110,7 +110,7 @@
       "number": 1,
       "address": "М`ЯСОЄДОВСЬКА ВУЛ., Прохоровська, Костецька",
       "partial": false,
-      "progressPercent": 8,
+      "progressPercent": 11,
       "start": "2026-12-18T14:45:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -128,7 +128,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T13:01:30.617Z"
+    "at": "2026-12-18T13:05:37.023Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
