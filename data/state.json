@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T18:46:58.559Z",
+  "lastUpdated": "2026-12-18T19:01:23.125Z",
   "outages": [
     {
       "id": "1vp6n5m",
       "number": 1,
       "address": "ІОГАННА ГЕНА ВУЛ., Стовпова,Виїздна,О.Вишні",
       "partial": false,
-      "progressPercent": 64,
+      "progressPercent": 67,
       "start": "2026-12-18T15:00:00+02:00",
       "restore": "2026-12-19T00:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "РОДОКАНАКІ ВУЛ.,",
       "partial": false,
-      "progressPercent": 64,
+      "progressPercent": 67,
       "start": "2026-12-18T15:00:00+02:00",
       "restore": "2026-12-19T00:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ., 63-85 з дробами",
       "partial": false,
-      "progressPercent": 96,
+      "progressPercent": 100,
       "start": "2026-12-18T16:00:00+02:00",
       "restore": "2026-12-18T21:00:00+02:00",
       "restoreKind": "planned",
@@ -41,30 +41,30 @@
       "rawRestore": "18.12.2026 21:00"
     },
     {
-      "id": "h3i17t",
-      "number": 1,
-      "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-18T00:15:00+02:00",
-      "restore": "2026-12-18T20:02:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "18.12.2026 00:15",
-      "rawRestore": "18.12.2026 20:02"
-    },
-    {
       "id": "t90qvm",
-      "number": 2,
+      "number": 1,
       "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-18T00:15:00+02:00",
-      "restore": "2026-12-18T20:02:00+02:00",
+      "restore": "2026-12-18T20:25:00+02:00",
       "restoreKind": "actual",
       "restoreColor": null,
       "rawStart": "18.12.2026 00:15",
-      "rawRestore": "18.12.2026 20:02"
+      "rawRestore": "18.12.2026 20:25"
+    },
+    {
+      "id": "h3i17t",
+      "number": 2,
+      "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
+      "partial": false,
+      "progressPercent": 100,
+      "start": "2026-12-18T00:15:00+02:00",
+      "restore": "2026-12-18T20:25:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "18.12.2026 00:15",
+      "rawRestore": "18.12.2026 20:25"
     }
   ],
   "attention": {
@@ -76,7 +76,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T18:46:58.559Z"
+    "at": "2026-12-18T19:01:23.125Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
