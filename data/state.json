@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T02:16:05.543Z",
+  "lastUpdated": "2026-12-18T02:26:16.616Z",
   "outages": [
     {
       "id": "upvexk",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
       "partial": false,
-      "progressPercent": 18,
+      "progressPercent": 19,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 2,
       "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
       "partial": false,
-      "progressPercent": 18,
+      "progressPercent": 19,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -63,7 +63,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T02:16:05.543Z"
+    "at": "2026-12-18T02:26:16.616Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
