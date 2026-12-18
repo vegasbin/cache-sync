@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T16:56:21.579Z",
+  "lastUpdated": "2026-12-18T17:01:38.383Z",
   "outages": [
     {
       "id": "kmcnsf",
       "number": 1,
       "address": "СТОВПОВА ВУЛ., Виїзна, О.Вишні,І.Генна,Новікова",
       "partial": false,
-      "progressPercent": 79,
+      "progressPercent": 81,
       "start": "2026-12-18T15:00:00+02:00",
       "restore": "2026-12-18T20:00:00+02:00",
       "restoreKind": "planned",
@@ -15,8 +15,21 @@
       "rawRestore": "18.12.2026 20:00"
     },
     {
-      "id": "29v1jh",
+      "id": "p90lb6",
       "number": 1,
+      "address": "БАЛКІВСЬКА ВУЛ., част.Одарія част.Наливна част.",
+      "partial": false,
+      "progressPercent": 100,
+      "start": "2026-12-18T10:40:00+02:00",
+      "restore": "2026-12-18T17:30:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "18.12.2026 10:40",
+      "rawRestore": "18.12.2026 17:30"
+    },
+    {
+      "id": "29v1jh",
+      "number": 2,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Приморська част.",
       "partial": false,
       "progressPercent": 100,
@@ -29,21 +42,8 @@
     },
     {
       "id": "51tg8d",
-      "number": 2,
-      "address": "ЧОРНОМОРСЬКОГО КОЗАЦТВА ВУЛ., част.узвіз В.Блажка част.",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-18T10:40:00+02:00",
-      "restore": "2026-12-18T17:30:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "18.12.2026 10:40",
-      "rawRestore": "18.12.2026 17:30"
-    },
-    {
-      "id": "p90lb6",
       "number": 3,
-      "address": "БАЛКІВСЬКА ВУЛ., част.Одарія част.Наливна част.",
+      "address": "ЧОРНОМОРСЬКОГО КОЗАЦТВА ВУЛ., част.узвіз В.Блажка част.",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-18T10:40:00+02:00",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ., 63-85 з дробами",
       "partial": false,
-      "progressPercent": 59,
+      "progressPercent": 61,
       "start": "2026-12-18T16:00:00+02:00",
       "restore": "2026-12-18T21:00:00+02:00",
       "restoreKind": "planned",
@@ -67,21 +67,8 @@
       "rawRestore": "18.12.2026 21:00"
     },
     {
-      "id": "h3i17t",
-      "number": 1,
-      "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
-      "partial": false,
-      "progressPercent": 86,
-      "start": "2026-12-18T00:15:00+02:00",
-      "restore": "2026-12-18T22:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "18.12.2026 00:15",
-      "rawRestore": "18.12.2026 22:00"
-    },
-    {
       "id": "t90qvm",
-      "number": 2,
+      "number": 1,
       "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
       "partial": false,
       "progressPercent": 86,
@@ -93,30 +80,17 @@
       "rawRestore": "18.12.2026 22:00"
     },
     {
-      "id": "xavj4a",
-      "number": 1,
-      "address": "СТЕПОВА (ХАДЖИБЕЙСЬКИЙ) ВУЛ., 2-24",
+      "id": "h3i17t",
+      "number": 2,
+      "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
       "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-18T10:40:00+02:00",
-      "restore": "2026-12-18T16:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "18.12.2026 10:40",
-      "rawRestore": "18.12.2026 16:00"
-    },
-    {
-      "id": "xbed5c",
-      "number": 1,
-      "address": "М`ЯСОЄДОВСЬКА ВУЛ., Прохоровська, Костецька",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-18T14:45:00+02:00",
-      "restore": "2026-12-18T16:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "18.12.2026 14:45",
-      "rawRestore": "18.12.2026 16:00"
+      "progressPercent": 86,
+      "start": "2026-12-18T00:15:00+02:00",
+      "restore": "2026-12-18T22:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "18.12.2026 00:15",
+      "rawRestore": "18.12.2026 22:00"
     }
   ],
   "attention": {
@@ -128,7 +102,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T16:56:21.579Z"
+    "at": "2026-12-18T17:01:38.383Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
