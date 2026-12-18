@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T16:22:23.858Z",
+  "lastUpdated": "2026-12-18T16:31:26.606Z",
   "outages": [
     {
       "id": "kmcnsf",
       "number": 1,
       "address": "СТОВПОВА ВУЛ., Виїзна, О.Вишні,І.Генна,Новікова",
       "partial": false,
-      "progressPercent": 67,
+      "progressPercent": 70,
       "start": "2026-12-18T15:00:00+02:00",
       "restore": "2026-12-18T20:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
       "partial": false,
-      "progressPercent": 83,
+      "progressPercent": 84,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
       "partial": false,
-      "progressPercent": 83,
+      "progressPercent": 84,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -115,7 +115,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T16:22:23.858Z"
+    "at": "2026-12-18T16:31:26.606Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
