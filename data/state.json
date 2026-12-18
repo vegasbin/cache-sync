@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T21:54:15.825Z",
+  "lastUpdated": "2026-12-18T22:01:31.540Z",
   "outages": [
     {
       "id": "1vp6n5m",
@@ -28,24 +28,11 @@
       "rawRestore": "18.12.2026 21:45"
     },
     {
-      "id": "13q2n0u",
-      "number": 1,
-      "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ., 63-85 з дробами",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-18T16:00:00+02:00",
-      "restore": "2026-12-18T21:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "18.12.2026 16:00",
-      "rawRestore": "18.12.2026 21:00"
-    },
-    {
       "id": "1md33pl",
       "number": 1,
       "address": "ВІТАЛІЯ БЛАЖКА ВУЛ., 10",
       "partial": false,
-      "progressPercent": 12,
+      "progressPercent": 13,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T15:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +45,7 @@
       "number": 2,
       "address": "КНЯЗЯ ВОЛОДИМИРА ВЕЛИКОГО ПРОСП., 151і корп.,153,147/4",
       "partial": false,
-      "progressPercent": 12,
+      "progressPercent": 13,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T15:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +58,7 @@
       "number": 3,
       "address": "ІЛЛІЧАНКА СЕЛО",
       "partial": true,
-      "progressPercent": 12,
+      "progressPercent": 13,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T15:00:00+02:00",
       "restoreKind": "planned",
@@ -80,16 +67,13 @@
       "rawRestore": "19.12.2026 15:00"
     }
   ],
-  "attention": {
-    "text": "Аварійне відключення води у селищі Ліски Одеського району 18 грудня 2026 року!\nШановні споживачі!\nІнформуємо вас про тимчасове припинення водопостачання у зв’язку з необхідністю проведення аварійно-ремонтних робіт на водопроводі у с. Ліски.\n🗓 18 грудня 2026 року\n⏰ з 00:15 до 23:30\n💧 Просимо завчасно подбати про необхідний запас води на період проведення ремонтних робіт.",
-    "since": "2026-12-17T20:20:00+02:00"
-  },
+  "attention": null,
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T21:54:15.825Z"
+    "at": "2026-12-18T22:01:31.540Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
