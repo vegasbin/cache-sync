@@ -1,12 +1,25 @@
 {
-  "lastUpdated": "2026-12-18T18:31:28.893Z",
+  "lastUpdated": "2026-12-18T18:46:58.559Z",
   "outages": [
     {
       "id": "1vp6n5m",
       "number": 1,
       "address": "ІОГАННА ГЕНА ВУЛ., Стовпова,Виїздна,О.Вишні",
       "partial": false,
-      "progressPercent": 61,
+      "progressPercent": 64,
+      "start": "2026-12-18T15:00:00+02:00",
+      "restore": "2026-12-19T00:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "18.12.2026 15:00",
+      "rawRestore": "19.12.2026 00:00"
+    },
+    {
+      "id": "1nh4uiv",
+      "number": 2,
+      "address": "РОДОКАНАКІ ВУЛ.,",
+      "partial": false,
+      "progressPercent": 64,
       "start": "2026-12-18T15:00:00+02:00",
       "restore": "2026-12-19T00:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +32,7 @@
       "number": 1,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ., 63-85 з дробами",
       "partial": false,
-      "progressPercent": 90,
+      "progressPercent": 96,
       "start": "2026-12-18T16:00:00+02:00",
       "restore": "2026-12-18T21:00:00+02:00",
       "restoreKind": "planned",
@@ -63,7 +76,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T18:31:28.893Z"
+    "at": "2026-12-18T18:46:58.559Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
