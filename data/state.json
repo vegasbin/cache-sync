@@ -1,31 +1,31 @@
 {
-  "lastUpdated": "2026-12-18T19:46:13.820Z",
+  "lastUpdated": "2026-12-18T19:49:03.504Z",
   "outages": [
     {
       "id": "1vp6n5m",
       "number": 1,
       "address": "ІОГАННА ГЕНА ВУЛ., Стовпова,Виїздна,О.Вишні",
       "partial": false,
-      "progressPercent": 75,
+      "progressPercent": 100,
       "start": "2026-12-18T15:00:00+02:00",
-      "restore": "2026-12-19T00:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-18T21:45:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "18.12.2026 15:00",
-      "rawRestore": "19.12.2026 00:00"
+      "rawRestore": "18.12.2026 21:45"
     },
     {
       "id": "1nh4uiv",
       "number": 2,
       "address": "РОДОКАНАКІ ВУЛ.,",
       "partial": false,
-      "progressPercent": 75,
+      "progressPercent": 100,
       "start": "2026-12-18T15:00:00+02:00",
-      "restore": "2026-12-19T00:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-18T21:45:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "18.12.2026 15:00",
-      "rawRestore": "19.12.2026 00:00"
+      "rawRestore": "18.12.2026 21:45"
     },
     {
       "id": "13q2n0u",
@@ -76,7 +76,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T19:46:13.820Z"
+    "at": "2026-12-18T19:49:03.504Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
