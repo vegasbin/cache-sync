@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T11:46:10.008Z",
+  "lastUpdated": "2026-12-18T12:01:29.351Z",
   "outages": [
     {
       "id": "8vprkw",
       "number": 1,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 123-125, Шелухіна 45-53",
       "partial": false,
-      "progressPercent": 46,
+      "progressPercent": 50,
       "start": "2026-12-18T11:00:00+02:00",
       "restore": "2026-12-18T17:00:00+02:00",
       "restoreKind": "planned",
@@ -15,11 +15,24 @@
       "rawRestore": "18.12.2026 17:00"
     },
     {
-      "id": "p90lb6",
+      "id": "51tg8d",
       "number": 1,
+      "address": "ЧОРНОМОРСЬКОГО КОЗАЦТВА ВУЛ., част.узвіз В.Блажка част.",
+      "partial": false,
+      "progressPercent": 46,
+      "start": "2026-12-18T10:40:00+02:00",
+      "restore": "2026-12-18T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "18.12.2026 10:40",
+      "rawRestore": "18.12.2026 18:00"
+    },
+    {
+      "id": "p90lb6",
+      "number": 2,
       "address": "БАЛКІВСЬКА ВУЛ., част.Одарія част.Наливна част.",
       "partial": false,
-      "progressPercent": 42,
+      "progressPercent": 46,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -29,10 +42,10 @@
     },
     {
       "id": "29v1jh",
-      "number": 2,
+      "number": 3,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Приморська част.",
       "partial": false,
-      "progressPercent": 42,
+      "progressPercent": 46,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -41,24 +54,11 @@
       "rawRestore": "18.12.2026 18:00"
     },
     {
-      "id": "51tg8d",
-      "number": 3,
-      "address": "ЧОРНОМОРСЬКОГО КОЗАЦТВА ВУЛ., част.узвіз В.Блажка част.",
-      "partial": false,
-      "progressPercent": 42,
-      "start": "2026-12-18T10:40:00+02:00",
-      "restore": "2026-12-18T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "18.12.2026 10:40",
-      "rawRestore": "18.12.2026 18:00"
-    },
-    {
-      "id": "t90qvm",
+      "id": "h3i17t",
       "number": 1,
-      "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
+      "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
       "partial": false,
-      "progressPercent": 62,
+      "progressPercent": 63,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -67,11 +67,11 @@
       "rawRestore": "18.12.2026 22:00"
     },
     {
-      "id": "h3i17t",
+      "id": "t90qvm",
       "number": 2,
-      "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
+      "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
       "partial": false,
-      "progressPercent": 62,
+      "progressPercent": 63,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -84,13 +84,26 @@
       "number": 1,
       "address": "ТЕПЛИЧНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 37,
+      "progressPercent": 42,
       "start": "2026-12-18T11:50:00+02:00",
       "restore": "2026-12-18T17:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "18.12.2026 11:50",
       "rawRestore": "18.12.2026 17:00"
+    },
+    {
+      "id": "xavj4a",
+      "number": 1,
+      "address": "СТЕПОВА (ХАДЖИБЕЙСЬКИЙ) ВУЛ., 2-24",
+      "partial": false,
+      "progressPercent": 46,
+      "start": "2026-12-18T10:40:00+02:00",
+      "restore": "2026-12-18T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "18.12.2026 10:40",
+      "rawRestore": "18.12.2026 18:00"
     }
   ],
   "attention": {
@@ -102,7 +115,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T11:46:10.008Z"
+    "at": "2026-12-18T12:01:29.351Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
