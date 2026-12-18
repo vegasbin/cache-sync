@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T11:40:58.080Z",
+  "lastUpdated": "2026-12-18T11:46:10.008Z",
   "outages": [
     {
       "id": "8vprkw",
       "number": 1,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 123-125, Шелухіна 45-53",
       "partial": false,
-      "progressPercent": 45,
+      "progressPercent": 46,
       "start": "2026-12-18T11:00:00+02:00",
       "restore": "2026-12-18T17:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., част.Одарія част.Наливна част.",
       "partial": false,
-      "progressPercent": 41,
+      "progressPercent": 42,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Приморська част.",
       "partial": false,
-      "progressPercent": 41,
+      "progressPercent": 42,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 3,
       "address": "ЧОРНОМОРСЬКОГО КОЗАЦТВА ВУЛ., част.узвіз В.Блажка част.",
       "partial": false,
-      "progressPercent": 41,
+      "progressPercent": 42,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "ТЕПЛИЧНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 36,
+      "progressPercent": 37,
       "start": "2026-12-18T11:50:00+02:00",
       "restore": "2026-12-18T17:00:00+02:00",
       "restoreKind": "planned",
@@ -102,7 +102,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T11:40:58.080Z"
+    "at": "2026-12-18T11:46:10.008Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
