@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T09:32:04.981Z",
+  "lastUpdated": "2026-12-18T09:46:13.983Z",
   "outages": [
     {
       "id": "8vprkw",
       "number": 1,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 123-125, Шелухіна 45-53",
       "partial": false,
-      "progressPercent": 9,
+      "progressPercent": 13,
       "start": "2026-12-18T11:00:00+02:00",
       "restore": "2026-12-18T17:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., част.Одарія част.Наливна част.",
       "partial": false,
-      "progressPercent": 12,
+      "progressPercent": 15,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,20 @@
       "number": 2,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Приморська част.",
       "partial": false,
-      "progressPercent": 12,
+      "progressPercent": 15,
+      "start": "2026-12-18T10:40:00+02:00",
+      "restore": "2026-12-18T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "18.12.2026 10:40",
+      "rawRestore": "18.12.2026 18:00"
+    },
+    {
+      "id": "51tg8d",
+      "number": 3,
+      "address": "ЧОРНОМОРСЬКОГО КОЗАЦТВА ВУЛ., част.узвіз В.Блажка част.",
+      "partial": false,
+      "progressPercent": 15,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +58,7 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
       "partial": false,
-      "progressPercent": 52,
+      "progressPercent": 53,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +71,7 @@
       "number": 2,
       "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
       "partial": false,
-      "progressPercent": 52,
+      "progressPercent": 53,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -76,7 +89,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T09:32:04.981Z"
+    "at": "2026-12-18T09:46:13.983Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
