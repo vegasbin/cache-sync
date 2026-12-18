@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T17:24:07.338Z",
+  "lastUpdated": "2026-12-18T17:31:26.519Z",
   "outages": [
     {
       "id": "kmcnsf",
       "number": 1,
       "address": "СТОВПОВА ВУЛ., Виїзна, О.Вишні,І.Генна,Новікова",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 90,
       "start": "2026-12-18T15:00:00+02:00",
       "restore": "2026-12-18T20:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ., 63-85 з дробами",
       "partial": false,
-      "progressPercent": 68,
+      "progressPercent": 70,
       "start": "2026-12-18T16:00:00+02:00",
       "restore": "2026-12-18T21:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 89,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 2,
       "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 89,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -102,7 +102,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T17:24:07.338Z"
+    "at": "2026-12-18T17:31:26.519Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
