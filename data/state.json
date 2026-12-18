@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T16:31:26.606Z",
+  "lastUpdated": "2026-12-18T16:46:19.153Z",
   "outages": [
     {
       "id": "kmcnsf",
       "number": 1,
       "address": "СТОВПОВА ВУЛ., Виїзна, О.Вишні,І.Генна,Новікова",
       "partial": false,
-      "progressPercent": 70,
+      "progressPercent": 75,
       "start": "2026-12-18T15:00:00+02:00",
       "restore": "2026-12-18T20:00:00+02:00",
       "restoreKind": "planned",
@@ -15,9 +15,9 @@
       "rawRestore": "18.12.2026 20:00"
     },
     {
-      "id": "29v1jh",
+      "id": "p90lb6",
       "number": 1,
-      "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Приморська част.",
+      "address": "БАЛКІВСЬКА ВУЛ., част.Одарія част.Наливна част.",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-18T10:40:00+02:00",
@@ -28,9 +28,9 @@
       "rawRestore": "18.12.2026 17:30"
     },
     {
-      "id": "p90lb6",
+      "id": "29v1jh",
       "number": 2,
-      "address": "БАЛКІВСЬКА ВУЛ., част.Одарія част.Наливна част.",
+      "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Приморська част.",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-18T10:40:00+02:00",
@@ -54,11 +54,24 @@
       "rawRestore": "18.12.2026 17:30"
     },
     {
+      "id": "13q2n0u",
+      "number": 1,
+      "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ., 63-85 з дробами",
+      "partial": false,
+      "progressPercent": 55,
+      "start": "2026-12-18T16:00:00+02:00",
+      "restore": "2026-12-18T21:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "18.12.2026 16:00",
+      "rawRestore": "18.12.2026 21:00"
+    },
+    {
       "id": "h3i17t",
       "number": 1,
       "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
       "partial": false,
-      "progressPercent": 84,
+      "progressPercent": 85,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +84,7 @@
       "number": 2,
       "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
       "partial": false,
-      "progressPercent": 84,
+      "progressPercent": 85,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -115,7 +128,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T16:31:26.606Z"
+    "at": "2026-12-18T16:46:19.153Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
