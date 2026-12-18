@@ -1,38 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T02:46:04.718Z",
+  "lastUpdated": "2026-12-18T03:01:30.071Z",
   "outages": [
-    {
-      "id": "upvexk",
-      "number": 1,
-      "address": "ІНГЛЕЗІ ВУЛ., Є.Танцюри, Космонавтів",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-17T10:15:00+02:00",
-      "restore": "2026-12-18T02:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "17.12.2026 10:15",
-      "rawRestore": "18.12.2026 02:00"
-    },
-    {
-      "id": "17078w6",
-      "number": 2,
-      "address": "ВАРНЕНСЬКА ВУЛ., Героїв Крут",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-17T10:15:00+02:00",
-      "restore": "2026-12-18T02:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "17.12.2026 10:15",
-      "rawRestore": "18.12.2026 02:00"
-    },
     {
       "id": "h3i17t",
       "number": 1,
       "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
       "partial": false,
-      "progressPercent": 21,
+      "progressPercent": 22,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +19,7 @@
       "number": 2,
       "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
       "partial": false,
-      "progressPercent": 21,
+      "progressPercent": 22,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -63,7 +37,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T02:46:04.718Z"
+    "at": "2026-12-18T03:01:30.071Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
