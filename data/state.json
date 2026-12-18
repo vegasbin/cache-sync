@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T10:16:10.881Z",
+  "lastUpdated": "2026-12-18T10:28:01.782Z",
   "outages": [
     {
       "id": "8vprkw",
       "number": 1,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 123-125, Шелухіна 45-53",
       "partial": false,
-      "progressPercent": 21,
+      "progressPercent": 24,
       "start": "2026-12-18T11:00:00+02:00",
       "restore": "2026-12-18T17:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., част.Одарія част.Наливна част.",
       "partial": false,
-      "progressPercent": 22,
+      "progressPercent": 25,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Приморська част.",
       "partial": false,
-      "progressPercent": 22,
+      "progressPercent": 25,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 3,
       "address": "ЧОРНОМОРСЬКОГО КОЗАЦТВА ВУЛ., част.узвіз В.Блажка част.",
       "partial": false,
-      "progressPercent": 22,
+      "progressPercent": 25,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
       "partial": false,
-      "progressPercent": 55,
+      "progressPercent": 56,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
       "partial": false,
-      "progressPercent": 55,
+      "progressPercent": 56,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "ТЕПЛИЧНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 8,
+      "progressPercent": 12,
       "start": "2026-12-18T11:50:00+02:00",
       "restore": "2026-12-18T17:00:00+02:00",
       "restoreKind": "planned",
@@ -102,7 +102,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T10:16:10.881Z"
+    "at": "2026-12-18T10:28:01.782Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
