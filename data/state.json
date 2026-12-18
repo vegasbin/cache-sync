@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T19:49:03.504Z",
+  "lastUpdated": "2026-12-18T20:01:35.380Z",
   "outages": [
     {
       "id": "1vp6n5m",
@@ -65,6 +65,32 @@
       "restoreColor": null,
       "rawStart": "18.12.2026 00:15",
       "rawRestore": "18.12.2026 20:25"
+    },
+    {
+      "id": "ry8993",
+      "number": 1,
+      "address": "ІЛЛІЧАНКА СЕЛО",
+      "partial": true,
+      "progressPercent": 1,
+      "start": "2026-12-18T21:50:00+02:00",
+      "restore": "2026-12-19T15:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "18.12.2026 21:50",
+      "rawRestore": "19.12.2026 15:00"
+    },
+    {
+      "id": "1pbzsg9",
+      "number": 2,
+      "address": "КНЯЗЯ ВОЛОДИМИРА ВЕЛИКОГО ПРОСП., 151і корп.,153,147/4",
+      "partial": false,
+      "progressPercent": 1,
+      "start": "2026-12-18T21:50:00+02:00",
+      "restore": "2026-12-19T15:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "18.12.2026 21:50",
+      "rawRestore": "19.12.2026 15:00"
     }
   ],
   "attention": {
@@ -76,7 +102,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T19:49:03.504Z"
+    "at": "2026-12-18T20:01:35.380Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
