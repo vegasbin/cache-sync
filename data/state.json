@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T03:46:18.447Z",
+  "lastUpdated": "2026-12-18T03:51:08.910Z",
   "outages": [
     {
       "id": "h3i17t",
       "number": 1,
       "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
       "partial": false,
-      "progressPercent": 25,
+      "progressPercent": 26,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
       "partial": false,
-      "progressPercent": 25,
+      "progressPercent": 26,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -37,7 +37,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T03:46:18.447Z"
+    "at": "2026-12-18T03:51:08.910Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
