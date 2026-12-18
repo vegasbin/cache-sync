@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T14:31:19.099Z",
+  "lastUpdated": "2026-12-18T14:33:38.229Z",
   "outages": [
     {
       "id": "kmcnsf",
       "number": 1,
       "address": "СТОВПОВА ВУЛ., Виїзна, О.Вишні,І.Генна,Новікова",
       "partial": false,
-      "progressPercent": 30,
+      "progressPercent": 31,
       "start": "2026-12-18T15:00:00+02:00",
       "restore": "2026-12-18T20:00:00+02:00",
       "restoreKind": "planned",
@@ -141,7 +141,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T14:31:19.099Z"
+    "at": "2026-12-18T14:33:38.229Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
