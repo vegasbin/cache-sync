@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T15:49:14.374Z",
+  "lastUpdated": "2026-12-18T16:01:41.180Z",
   "outages": [
     {
       "id": "kmcnsf",
       "number": 1,
       "address": "СТОВПОВА ВУЛ., Виїзна, О.Вишні,І.Генна,Новікова",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 61,
       "start": "2026-12-18T15:00:00+02:00",
       "restore": "2026-12-18T20:00:00+02:00",
       "restoreKind": "planned",
@@ -15,22 +15,9 @@
       "rawRestore": "18.12.2026 20:00"
     },
     {
-      "id": "8vprkw",
+      "id": "29v1jh",
       "number": 1,
-      "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 123-125, Шелухіна 45-53",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-18T11:00:00+02:00",
-      "restore": "2026-12-18T14:50:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "18.12.2026 11:00",
-      "rawRestore": "18.12.2026 14:50"
-    },
-    {
-      "id": "51tg8d",
-      "number": 1,
-      "address": "ЧОРНОМОРСЬКОГО КОЗАЦТВА ВУЛ., част.узвіз В.Блажка част.",
+      "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Приморська част.",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-18T10:40:00+02:00",
@@ -54,9 +41,9 @@
       "rawRestore": "18.12.2026 17:30"
     },
     {
-      "id": "29v1jh",
+      "id": "51tg8d",
       "number": 3,
-      "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Приморська част.",
+      "address": "ЧОРНОМОРСЬКОГО КОЗАЦТВА ВУЛ., част.узвіз В.Блажка част.",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-18T10:40:00+02:00",
@@ -67,24 +54,11 @@
       "rawRestore": "18.12.2026 17:30"
     },
     {
-      "id": "t90qvm",
-      "number": 1,
-      "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
-      "partial": false,
-      "progressPercent": 81,
-      "start": "2026-12-18T00:15:00+02:00",
-      "restore": "2026-12-18T22:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "18.12.2026 00:15",
-      "rawRestore": "18.12.2026 22:00"
-    },
-    {
       "id": "h3i17t",
-      "number": 2,
+      "number": 1,
       "address": "ЛІСКИ Ж/М, М.Станішевскої,Марселька,Ліненко",
       "partial": false,
-      "progressPercent": 81,
+      "progressPercent": 82,
       "start": "2026-12-18T00:15:00+02:00",
       "restore": "2026-12-18T22:00:00+02:00",
       "restoreKind": "planned",
@@ -93,24 +67,24 @@
       "rawRestore": "18.12.2026 22:00"
     },
     {
-      "id": "1f8tffy",
-      "number": 1,
-      "address": "ТЕПЛИЧНА ВУЛ.,",
+      "id": "t90qvm",
+      "number": 2,
+      "address": "ЛУГОВА ВУЛ., Весняна,Південна,Молодіжний пров.",
       "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-18T11:50:00+02:00",
-      "restore": "2026-12-18T15:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "18.12.2026 11:50",
-      "rawRestore": "18.12.2026 15:00"
+      "progressPercent": 82,
+      "start": "2026-12-18T00:15:00+02:00",
+      "restore": "2026-12-18T22:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "18.12.2026 00:15",
+      "rawRestore": "18.12.2026 22:00"
     },
     {
       "id": "xavj4a",
       "number": 1,
       "address": "СТЕПОВА (ХАДЖИБЕЙСЬКИЙ) ВУЛ., 2-24",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 100,
       "start": "2026-12-18T10:40:00+02:00",
       "restore": "2026-12-18T18:00:00+02:00",
       "restoreKind": "planned",
@@ -141,7 +115,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T15:49:14.374Z"
+    "at": "2026-12-18T16:01:41.180Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
