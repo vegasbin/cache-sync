@@ -1,51 +1,51 @@
 {
-  "lastUpdated": "2026-12-19T17:16:02.824Z",
+  "lastUpdated": "2026-12-19T17:31:59.079Z",
   "outages": [
     {
       "id": "1md33pl",
       "number": 1,
       "address": "ВІТАЛІЯ БЛАЖКА ВУЛ., 10",
       "partial": false,
-      "progressPercent": 97,
+      "progressPercent": 77,
       "start": "2026-12-18T21:50:00+02:00",
-      "restore": "2026-12-19T20:00:00+02:00",
+      "restore": "2026-12-20T02:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "18.12.2026 21:50",
-      "rawRestore": "19.12.2026 20:00"
+      "rawRestore": "20.12.2026 02:00"
     },
     {
       "id": "1pbzsg9",
       "number": 2,
       "address": "КНЯЗЯ ВОЛОДИМИРА ВЕЛИКОГО ПРОСП., 151і корп.,153,147/4",
       "partial": false,
-      "progressPercent": 97,
+      "progressPercent": 77,
       "start": "2026-12-18T21:50:00+02:00",
-      "restore": "2026-12-19T20:00:00+02:00",
+      "restore": "2026-12-20T02:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "18.12.2026 21:50",
-      "rawRestore": "19.12.2026 20:00"
+      "rawRestore": "20.12.2026 02:00"
     },
     {
       "id": "ry8993",
       "number": 3,
       "address": "ІЛЛІЧАНКА СЕЛО",
       "partial": true,
-      "progressPercent": 97,
+      "progressPercent": 77,
       "start": "2026-12-18T21:50:00+02:00",
-      "restore": "2026-12-19T20:00:00+02:00",
+      "restore": "2026-12-20T02:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "18.12.2026 21:50",
-      "rawRestore": "19.12.2026 20:00"
+      "rawRestore": "20.12.2026 02:00"
     },
     {
       "id": "4xjmai",
       "number": 1,
       "address": "ВОДІВОД КАРОЛИНО-БУГАЗ ПІКЕТ, 0-438 всі будинки",
       "partial": false,
-      "progressPercent": 90,
+      "progressPercent": 93,
       "start": "2026-12-19T13:00:00+02:00",
       "restore": "2026-12-19T20:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "НЕЗАЛЕЖНОСТІ ВУЛ., 10-18, Шампанський пров.",
       "partial": true,
-      "progressPercent": 37,
+      "progressPercent": 41,
       "start": "2026-12-19T16:30:00+02:00",
       "restore": "2026-12-19T23:55:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T17:16:02.824Z"
+    "at": "2026-12-19T17:31:59.079Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
