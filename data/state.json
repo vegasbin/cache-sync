@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-19T10:15:55.985Z",
+  "lastUpdated": "2026-12-19T10:24:20.578Z",
   "outages": [
     {
       "id": "1md33pl",
       "number": 1,
       "address": "ВІТАЛІЯ БЛАЖКА ВУЛ., 10",
       "partial": false,
-      "progressPercent": 84,
+      "progressPercent": 85,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T15:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "КНЯЗЯ ВОЛОДИМИРА ВЕЛИКОГО ПРОСП., 151і корп.,153,147/4",
       "partial": false,
-      "progressPercent": 84,
+      "progressPercent": 85,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T15:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 3,
       "address": "ІЛЛІЧАНКА СЕЛО",
       "partial": true,
-      "progressPercent": 84,
+      "progressPercent": 85,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T15:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ.",
       "partial": true,
-      "progressPercent": 21,
+      "progressPercent": 24,
       "start": "2026-12-19T11:15:00+02:00",
       "restore": "2026-12-19T16:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "КНЯЗЯ ЯРОСЛАВА МУДРОГО ПРОСП.,",
       "partial": false,
-      "progressPercent": 21,
+      "progressPercent": 24,
       "start": "2026-12-19T11:15:00+02:00",
       "restore": "2026-12-19T16:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 3,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ., Евгена Чикаленка",
       "partial": false,
-      "progressPercent": 21,
+      "progressPercent": 24,
       "start": "2026-12-19T11:15:00+02:00",
       "restore": "2026-12-19T16:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 4,
       "address": "АРХІТЕКТОРСЬКА ВУЛ., Сім\"ї Глодан",
       "partial": false,
-      "progressPercent": 21,
+      "progressPercent": 24,
       "start": "2026-12-19T11:15:00+02:00",
       "restore": "2026-12-19T16:00:00+02:00",
       "restoreKind": "planned",
@@ -99,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T10:15:55.985Z"
+    "at": "2026-12-19T10:24:20.578Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
