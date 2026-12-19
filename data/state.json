@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-19T16:01:29.516Z",
+  "lastUpdated": "2026-12-19T16:12:37.669Z",
   "outages": [
     {
       "id": "1md33pl",
       "number": 1,
       "address": "ВІТАЛІЯ БЛАЖКА ВУЛ., 10",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 92,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T20:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "КНЯЗЯ ВОЛОДИМИРА ВЕЛИКОГО ПРОСП., 151і корп.,153,147/4",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 92,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T20:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 3,
       "address": "ІЛЛІЧАНКА СЕЛО",
       "partial": true,
-      "progressPercent": 91,
+      "progressPercent": 92,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T20:00:00+02:00",
       "restoreKind": "planned",
@@ -45,20 +45,20 @@
       "number": 1,
       "address": "ВОДІВОД КАРОЛИНО-БУГАЗ ПІКЕТ, 0-438 всі будинки",
       "partial": false,
-      "progressPercent": 100,
+      "progressPercent": 74,
       "start": "2026-12-19T13:00:00+02:00",
-      "restore": "2026-12-19T17:00:00+02:00",
+      "restore": "2026-12-19T20:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "19.12.2026 13:00",
-      "rawRestore": "19.12.2026 17:00"
+      "rawRestore": "19.12.2026 20:00"
     },
     {
       "id": "alc8dc",
       "number": 1,
       "address": "НЕЗАЛЕЖНОСТІ ВУЛ., 10-18, Шампанський пров.",
       "partial": true,
-      "progressPercent": 21,
+      "progressPercent": 23,
       "start": "2026-12-19T16:30:00+02:00",
       "restore": "2026-12-19T23:55:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T16:01:29.516Z"
+    "at": "2026-12-19T16:12:37.669Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
