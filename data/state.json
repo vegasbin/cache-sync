@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-19T20:32:44.807Z",
+  "lastUpdated": "2026-12-19T20:46:01.559Z",
   "outages": [
     {
       "id": "1md33pl",
       "number": 1,
       "address": "ВІТАЛІЯ БЛАЖКА ВУЛ., 10",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 89,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-20T02:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "КНЯЗЯ ВОЛОДИМИРА ВЕЛИКОГО ПРОСП., 151і корп.,153,147/4",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 89,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-20T02:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 3,
       "address": "ІЛЛІЧАНКА СЕЛО",
       "partial": true,
-      "progressPercent": 88,
+      "progressPercent": 89,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-20T02:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "НЕЗАЛЕЖНОСТІ ВУЛ., 10-18, Шампанський пров.",
       "partial": true,
-      "progressPercent": 82,
+      "progressPercent": 84,
       "start": "2026-12-19T16:30:00+02:00",
       "restore": "2026-12-19T23:55:00+02:00",
       "restoreKind": "planned",
@@ -60,7 +60,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T20:32:44.807Z"
+    "at": "2026-12-19T20:46:01.559Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
