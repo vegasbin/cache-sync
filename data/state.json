@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:21:11.137Z",
+  "lastUpdated": "2026-12-19T14:31:18.740Z",
   "outages": [
     {
       "id": "1pbzsg9",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ВОДІВОД КАРОЛИНО-БУГАЗ ПІКЕТ, 0-438 всі будинки",
       "partial": false,
-      "progressPercent": 84,
+      "progressPercent": 88,
       "start": "2026-12-19T13:00:00+02:00",
       "restore": "2026-12-19T17:00:00+02:00",
       "restoreKind": "planned",
@@ -112,7 +112,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T14:21:11.137Z"
+    "at": "2026-12-19T14:31:18.740Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
