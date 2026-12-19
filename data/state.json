@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T03:31:10.212Z",
+  "lastUpdated": "2026-12-19T03:31:46.590Z",
   "outages": [
     {
       "id": "1md33pl",
@@ -47,7 +47,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T03:31:10.212Z"
+    "at": "2026-12-19T03:31:46.590Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
