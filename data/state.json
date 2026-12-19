@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-19T13:46:00.527Z",
+  "lastUpdated": "2026-12-19T13:58:34.053Z",
   "outages": [
     {
       "id": "1pbzsg9",
       "number": 1,
       "address": "КНЯЗЯ ВОЛОДИМИРА ВЕЛИКОГО ПРОСП., 151і корп.,153,147/4",
       "partial": false,
-      "progressPercent": 81,
+      "progressPercent": 82,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T20:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ІЛЛІЧАНКА СЕЛО",
       "partial": true,
-      "progressPercent": 81,
+      "progressPercent": 82,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T20:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 3,
       "address": "ВІТАЛІЯ БЛАЖКА ВУЛ., 10",
       "partial": false,
-      "progressPercent": 81,
+      "progressPercent": 82,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T20:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ВОДІВОД КАРОЛИНО-БУГАЗ ПІКЕТ, 0-438 всі будинки",
       "partial": false,
-      "progressPercent": 69,
+      "progressPercent": 74,
       "start": "2026-12-19T13:00:00+02:00",
       "restore": "2026-12-19T17:00:00+02:00",
       "restoreKind": "planned",
@@ -112,7 +112,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T13:46:00.527Z"
+    "at": "2026-12-19T13:58:34.053Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
