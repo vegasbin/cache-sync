@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-19T09:16:08.934Z",
+  "lastUpdated": "2026-12-19T09:28:40.649Z",
   "outages": [
     {
       "id": "1md33pl",
       "number": 1,
       "address": "ВІТАЛІЯ БЛАЖКА ВУЛ., 10",
       "partial": false,
-      "progressPercent": 78,
+      "progressPercent": 79,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T15:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "КНЯЗЯ ВОЛОДИМИРА ВЕЛИКОГО ПРОСП., 151і корп.,153,147/4",
       "partial": false,
-      "progressPercent": 78,
+      "progressPercent": 79,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T15:00:00+02:00",
       "restoreKind": "planned",
@@ -32,13 +32,39 @@
       "number": 3,
       "address": "ІЛЛІЧАНКА СЕЛО",
       "partial": true,
-      "progressPercent": 78,
+      "progressPercent": 79,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T15:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "18.12.2026 21:50",
       "rawRestore": "19.12.2026 15:00"
+    },
+    {
+      "id": "1na0itn",
+      "number": 1,
+      "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ., Евгена Чикаленка",
+      "partial": false,
+      "progressPercent": 5,
+      "start": "2026-12-19T11:15:00+02:00",
+      "restore": "2026-12-19T16:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "19.12.2026 11:15",
+      "rawRestore": "19.12.2026 16:00"
+    },
+    {
+      "id": "bwszzz",
+      "number": 2,
+      "address": "АРХІТЕКТОРСЬКА ВУЛ., Сім\"ї Глодан",
+      "partial": false,
+      "progressPercent": 5,
+      "start": "2026-12-19T11:15:00+02:00",
+      "restore": "2026-12-19T16:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "19.12.2026 11:15",
+      "rawRestore": "19.12.2026 16:00"
     }
   ],
   "attention": null,
@@ -47,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T09:16:08.934Z"
+    "at": "2026-12-19T09:28:40.649Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
