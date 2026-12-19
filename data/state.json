@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T18:16:04.175Z",
+  "lastUpdated": "2026-12-19T18:28:09.366Z",
   "outages": [
     {
       "id": "1md33pl",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "НЕЗАЛЕЖНОСТІ ВУЛ., 10-18, Шампанський пров.",
       "partial": true,
-      "progressPercent": 51,
+      "progressPercent": 54,
       "start": "2026-12-19T16:30:00+02:00",
       "restore": "2026-12-19T23:55:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T18:16:04.175Z"
+    "at": "2026-12-19T18:28:09.366Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
