@@ -1,12 +1,25 @@
 {
-  "lastUpdated": "2026-12-19T14:31:18.740Z",
+  "lastUpdated": "2026-12-19T14:46:02.544Z",
   "outages": [
     {
-      "id": "1pbzsg9",
+      "id": "1md33pl",
       "number": 1,
+      "address": "ВІТАЛІЯ БЛАЖКА ВУЛ., 10",
+      "partial": false,
+      "progressPercent": 85,
+      "start": "2026-12-18T21:50:00+02:00",
+      "restore": "2026-12-19T20:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "18.12.2026 21:50",
+      "rawRestore": "19.12.2026 20:00"
+    },
+    {
+      "id": "1pbzsg9",
+      "number": 2,
       "address": "КНЯЗЯ ВОЛОДИМИРА ВЕЛИКОГО ПРОСП., 151і корп.,153,147/4",
       "partial": false,
-      "progressPercent": 84,
+      "progressPercent": 85,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T20:00:00+02:00",
       "restoreKind": "planned",
@@ -16,23 +29,10 @@
     },
     {
       "id": "ry8993",
-      "number": 2,
+      "number": 3,
       "address": "ІЛЛІЧАНКА СЕЛО",
       "partial": true,
-      "progressPercent": 84,
-      "start": "2026-12-18T21:50:00+02:00",
-      "restore": "2026-12-19T20:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "18.12.2026 21:50",
-      "rawRestore": "19.12.2026 20:00"
-    },
-    {
-      "id": "1md33pl",
-      "number": 3,
-      "address": "ВІТАЛІЯ БЛАЖКА ВУЛ., 10",
-      "partial": false,
-      "progressPercent": 84,
+      "progressPercent": 85,
       "start": "2026-12-18T21:50:00+02:00",
       "restore": "2026-12-19T20:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ВОДІВОД КАРОЛИНО-БУГАЗ ПІКЕТ, 0-438 всі будинки",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 94,
       "start": "2026-12-19T13:00:00+02:00",
       "restore": "2026-12-19T17:00:00+02:00",
       "restoreKind": "planned",
@@ -54,21 +54,8 @@
       "rawRestore": "19.12.2026 17:00"
     },
     {
-      "id": "g50lrn",
-      "number": 1,
-      "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ.",
-      "partial": true,
-      "progressPercent": 100,
-      "start": "2026-12-19T11:15:00+02:00",
-      "restore": "2026-12-19T14:20:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "19.12.2026 11:15",
-      "rawRestore": "19.12.2026 14:20"
-    },
-    {
       "id": "1na0itn",
-      "number": 2,
+      "number": 1,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ., Евгена Чикаленка",
       "partial": false,
       "progressPercent": 100,
@@ -81,7 +68,7 @@
     },
     {
       "id": "bwszzz",
-      "number": 3,
+      "number": 2,
       "address": "АРХІТЕКТОРСЬКА ВУЛ., Сім\"ї Глодан",
       "partial": false,
       "progressPercent": 100,
@@ -94,7 +81,7 @@
     },
     {
       "id": "1eag86h",
-      "number": 4,
+      "number": 3,
       "address": "КНЯЗЯ ЯРОСЛАВА МУДРОГО ПРОСП.,",
       "partial": false,
       "progressPercent": 100,
@@ -104,6 +91,32 @@
       "restoreColor": null,
       "rawStart": "19.12.2026 11:15",
       "rawRestore": "19.12.2026 14:20"
+    },
+    {
+      "id": "g50lrn",
+      "number": 4,
+      "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ.",
+      "partial": true,
+      "progressPercent": 100,
+      "start": "2026-12-19T11:15:00+02:00",
+      "restore": "2026-12-19T14:20:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "19.12.2026 11:15",
+      "rawRestore": "19.12.2026 14:20"
+    },
+    {
+      "id": "alc8dc",
+      "number": 1,
+      "address": "НЕЗАЛЕЖНОСТІ ВУЛ., 10-18, Шампанський пров.",
+      "partial": true,
+      "progressPercent": 4,
+      "start": "2026-12-19T16:30:00+02:00",
+      "restore": "2026-12-19T23:55:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "19.12.2026 16:30",
+      "rawRestore": "19.12.2026 23:55"
     }
   ],
   "attention": null,
@@ -112,7 +125,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T14:31:18.740Z"
+    "at": "2026-12-19T14:46:02.544Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
