@@ -1,0 +1,74 @@
+name: Collect schedule
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ (github.event_name == 'schedule' && vars.ENABLE_SCHEDULE != 'true') && format('skip-{0}', github.run_id) || 'collect' }}
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.event_name != 'schedule' || vars.ENABLE_SCHEDULE == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Test
+        run: npm test
+
+      - name: Cache Playwright browsers
+        id: playwright-cache
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-ms-playwright-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Chromium
+        run: npx playwright-core install --with-deps chromium
+
+      - name: Collect
+        env:
+          SOURCE_CONFIG: ${{ secrets.SOURCE_CONFIG }}
+          ATTENTION_DAYS: ${{ vars.ATTENTION_DAYS }}
+        run: npm run collect
+
+      - name: Commit
+        if: always()
+        shell: bash
+        run: |
+          git add data/*.json
+          if git diff --cached --quiet; then
+            echo "Изменений нет"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: update schedule"
+          for i in 1 2 3; do
+            if git push origin HEAD:"${GITHUB_REF_NAME}"; then
+              exit 0
+            fi
+            if ! git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"; then
+              git rebase --abort || true
+            fi
+            sleep $((i * 2))
+          done
+          echo "::error::не удалось запушить"
+          exit 1
