@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-26T11:47:24.147Z",
+  "lastUpdated": "2026-12-26T12:02:16.408Z",
   "outages": [
     {
       "id": "1c5sjrj",
       "number": 1,
       "address": "ПІШОНІВСЬКА ВУЛ., част.пров.Мусіна",
       "partial": false,
-      "progressPercent": 17,
+      "progressPercent": 21,
       "start": "2026-12-26T12:40:00+02:00",
       "restore": "2026-12-26T19:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "СТАРОПОРТОФРАНКІВСЬКА ВУЛ., част.Мечнікова част.",
       "partial": false,
-      "progressPercent": 17,
+      "progressPercent": 21,
       "start": "2026-12-26T12:40:00+02:00",
       "restore": "2026-12-26T19:00:00+02:00",
       "restoreKind": "planned",
@@ -28,11 +28,11 @@
       "rawRestore": "26.12.2026 19:00"
     },
     {
-      "id": "xo5uep",
+      "id": "1msqmxq",
       "number": 1,
-      "address": "ВЛАДИСЛАВА ДОМБРОВСЬКОГО ВУЛ., АЗС",
+      "address": "ВЛАДИСЛАВА ДОМБРОВСЬКОГО ВУЛ., 4-та Заводська",
       "partial": false,
-      "progressPercent": 50,
+      "progressPercent": 54,
       "start": "2026-12-26T10:30:00+02:00",
       "restore": "2026-12-26T17:00:00+02:00",
       "restoreKind": "planned",
@@ -45,26 +45,26 @@
       "number": 1,
       "address": "АКАДЕМІКА ФІЛАТОВА ВУЛ., 18-58, О.Вадатурського, 1-49а,",
       "partial": false,
-      "progressPercent": 99,
+      "progressPercent": 73,
       "start": "2026-12-25T21:40:00+02:00",
-      "restore": "2026-12-26T14:00:00+02:00",
+      "restore": "2026-12-26T20:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "25.12.2026 21:40",
-      "rawRestore": "26.12.2026 14:00"
+      "rawRestore": "26.12.2026 20:00"
     },
     {
       "id": "vmtqx9",
       "number": 2,
       "address": "КОСМОНАВТІВ ВУЛ., 4-10",
       "partial": false,
-      "progressPercent": 99,
+      "progressPercent": 73,
       "start": "2026-12-25T21:40:00+02:00",
-      "restore": "2026-12-26T14:00:00+02:00",
+      "restore": "2026-12-26T20:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "25.12.2026 21:40",
-      "rawRestore": "26.12.2026 14:00"
+      "rawRestore": "26.12.2026 20:00"
     },
     {
       "id": "1gm4tfu",
@@ -86,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-26T11:47:24.147Z"
+    "at": "2026-12-26T12:02:16.408Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
