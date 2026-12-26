@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-26T08:03:04.463Z",
+  "lastUpdated": "2026-12-26T08:17:25.126Z",
   "outages": [
     {
       "id": "x6c1xg",
       "number": 1,
       "address": "АКАДЕМІКА ФІЛАТОВА ВУЛ., 18-58, О.Вадатурського, 1-49а,",
       "partial": false,
-      "progressPercent": 76,
+      "progressPercent": 77,
       "start": "2026-12-25T21:40:00+02:00",
       "restore": "2026-12-26T14:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "КОСМОНАВТІВ ВУЛ., 4-10",
       "partial": false,
-      "progressPercent": 76,
+      "progressPercent": 77,
       "start": "2026-12-25T21:40:00+02:00",
       "restore": "2026-12-26T14:00:00+02:00",
       "restoreKind": "planned",
@@ -34,7 +34,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-26T08:03:04.463Z"
+    "at": "2026-12-26T08:17:25.126Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
