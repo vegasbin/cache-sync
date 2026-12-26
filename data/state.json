@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-26T11:02:22.740Z",
+  "lastUpdated": "2026-12-26T11:16:59.114Z",
   "outages": [
     {
       "id": "1c5sjrj",
       "number": 1,
       "address": "ПІШОНІВСЬКА ВУЛ., част.пров.Мусіна",
       "partial": false,
-      "progressPercent": 6,
+      "progressPercent": 9,
       "start": "2026-12-26T12:40:00+02:00",
       "restore": "2026-12-26T19:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "СТАРОПОРТОФРАНКІВСЬКА ВУЛ., част.Мечнікова част.",
       "partial": false,
-      "progressPercent": 6,
+      "progressPercent": 9,
       "start": "2026-12-26T12:40:00+02:00",
       "restore": "2026-12-26T19:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ВЛАДИСЛАВА ДОМБРОВСЬКОГО ВУЛ., АЗС",
       "partial": false,
-      "progressPercent": 39,
+      "progressPercent": 43,
       "start": "2026-12-26T10:30:00+02:00",
       "restore": "2026-12-26T17:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "АКАДЕМІКА ФІЛАТОВА ВУЛ., 18-58, О.Вадатурського, 1-49а,",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 96,
       "start": "2026-12-25T21:40:00+02:00",
       "restore": "2026-12-26T14:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "КОСМОНАВТІВ ВУЛ., 4-10",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 96,
       "start": "2026-12-25T21:40:00+02:00",
       "restore": "2026-12-26T14:00:00+02:00",
       "restoreKind": "planned",
@@ -71,13 +71,13 @@
       "number": 1,
       "address": "КРУГОВА ВУЛ., част.",
       "partial": false,
-      "progressPercent": 55,
+      "progressPercent": 100,
       "start": "2026-12-26T10:35:00+02:00",
-      "restore": "2026-12-26T15:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-26T11:20:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "26.12.2026 10:35",
-      "rawRestore": "26.12.2026 15:00"
+      "rawRestore": "26.12.2026 11:20"
     }
   ],
   "attention": null,
@@ -86,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-26T11:02:22.740Z"
+    "at": "2026-12-26T11:16:59.114Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
