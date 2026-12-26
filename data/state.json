@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T17:46:54.265Z",
+  "lastUpdated": "2026-12-26T18:02:26.567Z",
   "outages": [
     {
       "id": "c2q1j1",
@@ -32,26 +32,26 @@
       "number": 1,
       "address": "АКАДЕМІКА ФІЛАТОВА ВУЛ., 18-58, О.Вадатурського, 1-49а,",
       "partial": false,
-      "progressPercent": 99,
+      "progressPercent": 79,
       "start": "2026-12-25T21:40:00+02:00",
-      "restore": "2026-12-26T20:00:00+02:00",
+      "restore": "2026-12-27T02:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "25.12.2026 21:40",
-      "rawRestore": "26.12.2026 20:00"
+      "rawRestore": "27.12.2026 02:00"
     },
     {
       "id": "vmtqx9",
       "number": 2,
       "address": "КОСМОНАВТІВ ВУЛ., 4-10",
       "partial": false,
-      "progressPercent": 99,
+      "progressPercent": 79,
       "start": "2026-12-25T21:40:00+02:00",
-      "restore": "2026-12-26T20:00:00+02:00",
+      "restore": "2026-12-27T02:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "25.12.2026 21:40",
-      "rawRestore": "26.12.2026 20:00"
+      "rawRestore": "27.12.2026 02:00"
     }
   ],
   "attention": null,
@@ -60,7 +60,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-26T17:46:54.265Z"
+    "at": "2026-12-26T18:02:26.567Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
