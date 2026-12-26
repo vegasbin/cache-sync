@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-26T15:32:14.719Z",
+  "lastUpdated": "2026-12-26T15:46:51.970Z",
   "outages": [
     {
       "id": "c2q1j1",
       "number": 1,
       "address": "СТАРОПОРТОФРАНКІВСЬКА ВУЛ., част.Мечнікова част.",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 61,
       "start": "2026-12-26T12:40:00+02:00",
       "restore": "2026-12-26T21:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ПІШОНІВСЬКА ВУЛ., част.пров.Мусіна, Манежна част.",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 61,
       "start": "2026-12-26T12:40:00+02:00",
       "restore": "2026-12-26T21:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "АКАДЕМІКА ФІЛАТОВА ВУЛ., 18-58, О.Вадатурського, 1-49а,",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 90,
       "start": "2026-12-25T21:40:00+02:00",
       "restore": "2026-12-26T20:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "КОСМОНАВТІВ ВУЛ., 4-10",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 90,
       "start": "2026-12-25T21:40:00+02:00",
       "restore": "2026-12-26T20:00:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-26T15:32:14.719Z"
+    "at": "2026-12-26T15:46:51.970Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
