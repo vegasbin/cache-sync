@@ -1,12 +1,25 @@
 {
-  "lastUpdated": "2026-12-26T08:32:11.546Z",
+  "lastUpdated": "2026-12-26T08:46:54.555Z",
   "outages": [
+    {
+      "id": "xo5uep",
+      "number": 1,
+      "address": "ВЛАДИСЛАВА ДОМБРОВСЬКОГО ВУЛ., АЗС",
+      "partial": false,
+      "progressPercent": 4,
+      "start": "2026-12-26T10:30:00+02:00",
+      "restore": "2026-12-26T17:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "26.12.2026 10:30",
+      "rawRestore": "26.12.2026 17:00"
+    },
     {
       "id": "x6c1xg",
       "number": 1,
       "address": "АКАДЕМІКА ФІЛАТОВА ВУЛ., 18-58, О.Вадатурського, 1-49а,",
       "partial": false,
-      "progressPercent": 79,
+      "progressPercent": 80,
       "start": "2026-12-25T21:40:00+02:00",
       "restore": "2026-12-26T14:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +32,7 @@
       "number": 2,
       "address": "КОСМОНАВТІВ ВУЛ., 4-10",
       "partial": false,
-      "progressPercent": 79,
+      "progressPercent": 80,
       "start": "2026-12-25T21:40:00+02:00",
       "restore": "2026-12-26T14:00:00+02:00",
       "restoreKind": "planned",
@@ -34,7 +47,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-26T08:32:11.546Z"
+    "at": "2026-12-26T08:46:54.555Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
