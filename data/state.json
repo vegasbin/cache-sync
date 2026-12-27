@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-27T19:46:51.143Z",
+  "lastUpdated": "2026-12-27T20:02:46.797Z",
   "outages": [
     {
       "id": "1sspnfi",
       "number": 1,
       "address": "ЖОЛІО-КЮРІ ВУЛ., 52,52 а, 62,64,",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 91,
       "start": "2026-12-27T11:40:00+02:00",
       "restore": "2026-12-27T23:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 18, 20",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 91,
       "start": "2026-12-27T11:40:00+02:00",
       "restore": "2026-12-27T23:00:00+02:00",
       "restoreKind": "planned",
@@ -32,13 +32,39 @@
       "number": 1,
       "address": "ДОВЖЕНКА ВУЛ., 8,8а",
       "partial": false,
-      "progressPercent": 21,
+      "progressPercent": 22,
       "start": "2026-12-27T18:00:00+02:00",
       "restore": "2026-12-28T12:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "27.12.2026 18:00",
       "rawRestore": "28.12.2026 12:00"
+    },
+    {
+      "id": "1798z48",
+      "number": 1,
+      "address": "СКИДАНОВСЬКА ВУЛ., +переулок+Балковская 7а",
+      "partial": false,
+      "progressPercent": 8,
+      "start": "2026-12-27T21:40:00+02:00",
+      "restore": "2026-12-28T02:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "27.12.2026 21:40",
+      "rawRestore": "28.12.2026 02:00"
+    },
+    {
+      "id": "1s0zk55",
+      "number": 2,
+      "address": "ОЛЬГІЇВСЬКИЙ УЗВІЗ, +ул.Мечникова",
+      "partial": false,
+      "progressPercent": 8,
+      "start": "2026-12-27T21:40:00+02:00",
+      "restore": "2026-12-28T02:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "27.12.2026 21:40",
+      "rawRestore": "28.12.2026 02:00"
     }
   ],
   "attention": null,
@@ -47,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-27T19:46:51.143Z"
+    "at": "2026-12-27T20:02:46.797Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
