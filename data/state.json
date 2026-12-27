@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-27T20:16:51.894Z",
+  "lastUpdated": "2026-12-27T20:32:05.429Z",
   "outages": [
     {
       "id": "1sspnfi",
       "number": 1,
       "address": "ЖОЛІО-КЮРІ ВУЛ., 52,52 а, 62,64,",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 96,
       "start": "2026-12-27T11:40:00+02:00",
       "restore": "2026-12-27T23:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 18, 20",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 96,
       "start": "2026-12-27T11:40:00+02:00",
       "restore": "2026-12-27T23:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ДОВЖЕНКА ВУЛ., 8,8а",
       "partial": false,
-      "progressPercent": 24,
+      "progressPercent": 25,
       "start": "2026-12-27T18:00:00+02:00",
       "restore": "2026-12-28T12:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "СКИДАНОВСЬКА ВУЛ., +переулок+Балковская 7а",
       "partial": false,
-      "progressPercent": 14,
+      "progressPercent": 20,
       "start": "2026-12-27T21:40:00+02:00",
       "restore": "2026-12-28T02:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "ОЛЬГІЇВСЬКИЙ УЗВІЗ, +ул.Мечникова",
       "partial": false,
-      "progressPercent": 14,
+      "progressPercent": 20,
       "start": "2026-12-27T21:40:00+02:00",
       "restore": "2026-12-28T02:00:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-27T20:16:51.894Z"
+    "at": "2026-12-27T20:32:05.429Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
