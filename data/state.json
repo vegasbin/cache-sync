@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T15:16:50.278Z",
+  "lastUpdated": "2026-12-27T15:32:06.572Z",
   "outages": [
     {
       "id": "sdf41i",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ЖОЛІО-КЮРІ ВУЛ., 52,52 а, 62,64,",
       "partial": false,
-      "progressPercent": 67,
+      "progressPercent": 70,
       "start": "2026-12-27T11:40:00+02:00",
       "restore": "2026-12-27T20:00:00+02:00",
       "restoreKind": "planned",
@@ -32,39 +32,13 @@
       "number": 2,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 18, 20",
       "partial": false,
-      "progressPercent": 67,
+      "progressPercent": 70,
       "start": "2026-12-27T11:40:00+02:00",
       "restore": "2026-12-27T20:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "27.12.2026 11:40",
       "rawRestore": "27.12.2026 20:00"
-    },
-    {
-      "id": "cgb88k",
-      "number": 1,
-      "address": "СТАРОРІЗНИЧНА ВУЛ., Европейська,М. Арнаутська",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-27T11:45:00+02:00",
-      "restore": "2026-12-27T14:30:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "27.12.2026 11:45",
-      "rawRestore": "27.12.2026 14:30"
-    },
-    {
-      "id": "1cxm79p",
-      "number": 2,
-      "address": "ШАЛАШНИЙ ПРОВ.,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-27T11:45:00+02:00",
-      "restore": "2026-12-27T14:30:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "27.12.2026 11:45",
-      "rawRestore": "27.12.2026 14:30"
     }
   ],
   "attention": null,
@@ -73,7 +47,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-27T15:16:50.278Z"
+    "at": "2026-12-27T15:32:06.572Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
