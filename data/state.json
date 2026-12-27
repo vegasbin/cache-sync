@@ -1,13 +1,40 @@
 {
-  "lastUpdated": "2026-12-27T03:02:22.141Z",
-  "outages": [],
+  "lastUpdated": "2026-12-27T10:02:17.272Z",
+  "outages": [
+    {
+      "id": "cgb88k",
+      "number": 1,
+      "address": "СТАРОРІЗНИЧНА ВУЛ., Европейська,М. Арнаутська",
+      "partial": false,
+      "progressPercent": 6,
+      "start": "2026-12-27T11:45:00+02:00",
+      "restore": "2026-12-27T16:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "27.12.2026 11:45",
+      "rawRestore": "27.12.2026 16:00"
+    },
+    {
+      "id": "1cxm79p",
+      "number": 2,
+      "address": "ШАЛАШНИЙ ПРОВ.,",
+      "partial": false,
+      "progressPercent": 6,
+      "start": "2026-12-27T11:45:00+02:00",
+      "restore": "2026-12-27T16:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "27.12.2026 11:45",
+      "rawRestore": "27.12.2026 16:00"
+    }
+  ],
   "attention": null,
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-27T03:02:22.141Z"
+    "at": "2026-12-27T10:02:17.272Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
