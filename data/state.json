@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-27T13:02:15.917Z",
+  "lastUpdated": "2026-12-27T13:16:48.914Z",
   "outages": [
     {
       "id": "sdf41i",
       "number": 1,
       "address": "ІСТОРИЧНИЙ ПРОВ.,",
       "partial": false,
-      "progressPercent": 15,
+      "progressPercent": 26,
       "start": "2026-12-27T14:40:00+02:00",
       "restore": "2026-12-27T17:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ЖОЛІО-КЮРІ ВУЛ., 52,52 а, 62,64,",
       "partial": false,
-      "progressPercent": 40,
+      "progressPercent": 43,
       "start": "2026-12-27T11:40:00+02:00",
       "restore": "2026-12-27T20:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 18, 20",
       "partial": false,
-      "progressPercent": 40,
+      "progressPercent": 43,
       "start": "2026-12-27T11:40:00+02:00",
       "restore": "2026-12-27T20:00:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-27T13:02:15.917Z"
+    "at": "2026-12-27T13:16:48.914Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
