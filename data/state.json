@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-27T10:16:51.801Z",
+  "lastUpdated": "2026-12-27T10:32:07.525Z",
   "outages": [
     {
       "id": "cgb88k",
       "number": 1,
       "address": "СТАРОРІЗНИЧНА ВУЛ., Европейська,М. Арнаутська",
       "partial": false,
-      "progressPercent": 12,
+      "progressPercent": 18,
       "start": "2026-12-27T11:45:00+02:00",
       "restore": "2026-12-27T16:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ШАЛАШНИЙ ПРОВ.,",
       "partial": false,
-      "progressPercent": 12,
+      "progressPercent": 18,
       "start": "2026-12-27T11:45:00+02:00",
       "restore": "2026-12-27T16:00:00+02:00",
       "restoreKind": "planned",
@@ -34,7 +34,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-27T10:16:51.801Z"
+    "at": "2026-12-27T10:32:07.525Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
