@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-28T11:02:30.631Z",
+  "lastUpdated": "2026-12-28T11:17:13.070Z",
   "outages": [
     {
       "id": "12dj7ph",
       "number": 1,
       "address": "КОСТЕЦЬКА ВУЛ., Мечникова",
       "partial": true,
-      "progressPercent": 29,
+      "progressPercent": 35,
       "start": "2026-12-28T11:50:00+02:00",
       "restore": "2026-12-28T16:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "КАНАТНА ВУЛ.",
       "partial": true,
-      "progressPercent": 87,
+      "progressPercent": 89,
       "start": "2026-12-27T23:43:00+02:00",
       "restore": "2026-12-28T15:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "СЕРЕДНЬОФОНТАНСЬКА ВУЛ., частово",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 89,
       "start": "2026-12-27T23:43:00+02:00",
       "restore": "2026-12-28T15:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 3,
       "address": "СЕМІНАРСЬКА ВУЛ.,",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 89,
       "start": "2026-12-27T23:43:00+02:00",
       "restore": "2026-12-28T15:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "АКАДЕМІЧНА ВУЛ., А.Савельєва",
       "partial": true,
-      "progressPercent": 41,
+      "progressPercent": 45,
       "start": "2026-12-28T11:00:00+02:00",
       "restore": "2026-12-28T16:00:00+02:00",
       "restoreKind": "planned",
@@ -86,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-28T11:02:30.631Z"
+    "at": "2026-12-28T11:17:13.070Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
