@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T13:16:56.068Z",
+  "lastUpdated": "2026-12-28T13:32:13.525Z",
   "outages": [
     {
       "id": "1b6ubbx",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ДОВЖЕНКА ВУЛ., 8,8а",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 90,
       "start": "2026-12-27T18:00:00+02:00",
       "restore": "2026-12-28T18:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "АКАДЕМІЧНА ВУЛ., А.Савельєва",
       "partial": true,
-      "progressPercent": 85,
+      "progressPercent": 90,
       "start": "2026-12-28T11:00:00+02:00",
       "restore": "2026-12-28T16:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 68",
       "partial": false,
-      "progressPercent": 27,
+      "progressPercent": 31,
       "start": "2026-12-28T13:30:00+02:00",
       "restore": "2026-12-28T20:00:00+02:00",
       "restoreKind": "planned",
@@ -99,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-28T13:16:56.068Z"
+    "at": "2026-12-28T13:32:13.525Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
