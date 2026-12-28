@@ -1,19 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T15:46:57.827Z",
+  "lastUpdated": "2026-12-28T16:02:27.225Z",
   "outages": [
-    {
-      "id": "1b6ubbx",
-      "number": 1,
-      "address": "КОСТЕЦЬКА ВУЛ., Мечникова,Б.Хмельницького",
-      "partial": true,
-      "progressPercent": 100,
-      "start": "2026-12-28T11:50:00+02:00",
-      "restore": "2026-12-28T14:55:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "28.12.2026 11:50",
-      "rawRestore": "28.12.2026 14:55"
-    },
     {
       "id": "1t2vlv4",
       "number": 1,
@@ -28,9 +15,9 @@
       "rawRestore": "28.12.2026 17:00"
     },
     {
-      "id": "1rtmwg2",
+      "id": "1l4rc15",
       "number": 2,
-      "address": "СЕМІНАРСЬКА ВУЛ.,",
+      "address": "СЕРЕДНЬОФОНТАНСЬКА ВУЛ., частово",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-27T23:43:00+02:00",
@@ -41,9 +28,9 @@
       "rawRestore": "28.12.2026 17:00"
     },
     {
-      "id": "1l4rc15",
+      "id": "1rtmwg2",
       "number": 3,
-      "address": "СЕРЕДНЬОФОНТАНСЬКА ВУЛ., частово",
+      "address": "СЕМІНАРСЬКА ВУЛ.,",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-27T23:43:00+02:00",
@@ -58,7 +45,7 @@
       "number": 1,
       "address": "ДОВЖЕНКА ВУЛ., 8,8а",
       "partial": false,
-      "progressPercent": 85,
+      "progressPercent": 86,
       "start": "2026-12-27T18:00:00+02:00",
       "restore": "2026-12-28T22:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +71,7 @@
       "number": 1,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 68",
       "partial": false,
-      "progressPercent": 66,
+      "progressPercent": 70,
       "start": "2026-12-28T13:30:00+02:00",
       "restore": "2026-12-28T20:00:00+02:00",
       "restoreKind": "planned",
@@ -99,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-28T15:46:57.827Z"
+    "at": "2026-12-28T16:02:27.225Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
