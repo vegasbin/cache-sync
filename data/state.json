@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T23:02:46.238Z",
+  "lastUpdated": "2026-12-28T23:16:56.142Z",
   "outages": [
     {
       "id": "od7dlh",
@@ -13,19 +13,6 @@
       "restoreColor": "#60b6d9",
       "rawStart": "27.12.2026 18:00",
       "rawRestore": "29.12.2026 14:00"
-    },
-    {
-      "id": "qiyt4o",
-      "number": 1,
-      "address": "ВІКАНДЕРА І ЛАРСЕНА ВУЛ., Чорноморські провулки",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-28T19:10:00+02:00",
-      "restore": "2026-12-28T22:15:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "28.12.2026 19:10",
-      "rawRestore": "28.12.2026 22:15"
     }
   ],
   "attention": null,
@@ -34,7 +21,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-28T23:02:46.238Z"
+    "at": "2026-12-28T23:16:56.142Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
