@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-28T03:02:21.329Z",
+  "lastUpdated": "2026-12-28T03:16:55.879Z",
   "outages": [
     {
       "id": "1t2vlv4",
       "number": 1,
       "address": "КАНАТНА ВУЛ.",
       "partial": true,
-      "progressPercent": 43,
+      "progressPercent": 45,
       "start": "2026-12-27T23:43:00+02:00",
       "restore": "2026-12-28T12:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "СЕРЕДНЬОФОНТАНСЬКА ВУЛ., частово",
       "partial": false,
-      "progressPercent": 43,
+      "progressPercent": 45,
       "start": "2026-12-27T23:43:00+02:00",
       "restore": "2026-12-28T12:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 3,
       "address": "СЕМІНАРСЬКА ВУЛ.,",
       "partial": false,
-      "progressPercent": 43,
+      "progressPercent": 45,
       "start": "2026-12-27T23:43:00+02:00",
       "restore": "2026-12-28T12:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ДОВЖЕНКА ВУЛ., 8,8а",
       "partial": false,
-      "progressPercent": 61,
+      "progressPercent": 63,
       "start": "2026-12-27T18:00:00+02:00",
       "restore": "2026-12-28T12:00:00+02:00",
       "restoreKind": "planned",
@@ -60,7 +60,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-28T03:02:21.329Z"
+    "at": "2026-12-28T03:16:55.879Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
