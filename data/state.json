@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T14:16:59.117Z",
+  "lastUpdated": "2026-12-28T14:32:13.457Z",
   "outages": [
     {
       "id": "1b6ubbx",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ДОВЖЕНКА ВУЛ., 8,8а",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 94,
       "start": "2026-12-27T18:00:00+02:00",
       "restore": "2026-12-28T18:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 68",
       "partial": false,
-      "progressPercent": 43,
+      "progressPercent": 46,
       "start": "2026-12-28T13:30:00+02:00",
       "restore": "2026-12-28T20:00:00+02:00",
       "restoreKind": "planned",
@@ -99,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-28T14:16:59.117Z"
+    "at": "2026-12-28T14:32:13.457Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
