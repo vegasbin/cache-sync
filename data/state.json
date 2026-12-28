@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T15:16:55.116Z",
+  "lastUpdated": "2026-12-28T15:32:11.285Z",
   "outages": [
     {
       "id": "1b6ubbx",
@@ -21,11 +21,11 @@
       "partial": true,
       "progressPercent": 100,
       "start": "2026-12-27T23:43:00+02:00",
-      "restore": "2026-12-28T15:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-28T17:00:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "27.12.2026 23:43",
-      "rawRestore": "28.12.2026 15:00"
+      "rawRestore": "28.12.2026 17:00"
     },
     {
       "id": "1rtmwg2",
@@ -34,11 +34,11 @@
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-27T23:43:00+02:00",
-      "restore": "2026-12-28T15:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-28T17:00:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "27.12.2026 23:43",
-      "rawRestore": "28.12.2026 15:00"
+      "rawRestore": "28.12.2026 17:00"
     },
     {
       "id": "1l4rc15",
@@ -47,24 +47,24 @@
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-27T23:43:00+02:00",
-      "restore": "2026-12-28T15:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-28T17:00:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "27.12.2026 23:43",
-      "rawRestore": "28.12.2026 15:00"
+      "rawRestore": "28.12.2026 17:00"
     },
     {
       "id": "od7dlh",
       "number": 1,
       "address": "ДОВЖЕНКА ВУЛ., 8,8а",
       "partial": false,
-      "progressPercent": 97,
+      "progressPercent": 84,
       "start": "2026-12-27T18:00:00+02:00",
-      "restore": "2026-12-28T18:00:00+02:00",
+      "restore": "2026-12-28T22:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "27.12.2026 18:00",
-      "rawRestore": "28.12.2026 18:00"
+      "rawRestore": "28.12.2026 22:00"
     },
     {
       "id": "1k8i9jd",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 68",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 62,
       "start": "2026-12-28T13:30:00+02:00",
       "restore": "2026-12-28T20:00:00+02:00",
       "restoreKind": "planned",
@@ -99,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-28T15:16:55.116Z"
+    "at": "2026-12-28T15:32:11.285Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
