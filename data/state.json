@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T16:32:18.007Z",
+  "lastUpdated": "2026-12-28T16:46:58.790Z",
   "outages": [
     {
       "id": "1t2vlv4",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 68",
       "partial": false,
-      "progressPercent": 77,
+      "progressPercent": 81,
       "start": "2026-12-28T13:30:00+02:00",
       "restore": "2026-12-28T20:00:00+02:00",
       "restoreKind": "planned",
@@ -86,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-28T16:32:18.007Z"
+    "at": "2026-12-28T16:46:58.790Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
