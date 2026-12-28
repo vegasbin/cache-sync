@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-28T11:32:16.458Z",
+  "lastUpdated": "2026-12-28T11:46:54.220Z",
   "outages": [
     {
       "id": "12dj7ph",
       "number": 1,
       "address": "КОСТЕЦЬКА ВУЛ., Мечникова",
       "partial": true,
-      "progressPercent": 41,
+      "progressPercent": 46,
       "start": "2026-12-28T11:50:00+02:00",
       "restore": "2026-12-28T16:00:00+02:00",
       "restoreKind": "planned",
@@ -19,20 +19,7 @@
       "number": 1,
       "address": "КАНАТНА ВУЛ.",
       "partial": true,
-      "progressPercent": 90,
-      "start": "2026-12-27T23:43:00+02:00",
-      "restore": "2026-12-28T15:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "27.12.2026 23:43",
-      "rawRestore": "28.12.2026 15:00"
-    },
-    {
-      "id": "1l4rc15",
-      "number": 2,
-      "address": "СЕРЕДНЬОФОНТАНСЬКА ВУЛ., частово",
-      "partial": false,
-      "progressPercent": 90,
+      "progressPercent": 92,
       "start": "2026-12-27T23:43:00+02:00",
       "restore": "2026-12-28T15:00:00+02:00",
       "restoreKind": "planned",
@@ -42,10 +29,23 @@
     },
     {
       "id": "1rtmwg2",
-      "number": 3,
+      "number": 2,
       "address": "СЕМІНАРСЬКА ВУЛ.,",
       "partial": false,
-      "progressPercent": 90,
+      "progressPercent": 92,
+      "start": "2026-12-27T23:43:00+02:00",
+      "restore": "2026-12-28T15:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "27.12.2026 23:43",
+      "rawRestore": "28.12.2026 15:00"
+    },
+    {
+      "id": "1l4rc15",
+      "number": 3,
+      "address": "СЕРЕДНЬОФОНТАНСЬКА ВУЛ., частово",
+      "partial": false,
+      "progressPercent": 92,
       "start": "2026-12-27T23:43:00+02:00",
       "restore": "2026-12-28T15:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ДОВЖЕНКА ВУЛ., 8,8а",
       "partial": false,
-      "progressPercent": 81,
+      "progressPercent": 82,
       "start": "2026-12-27T18:00:00+02:00",
       "restore": "2026-12-28T18:00:00+02:00",
       "restoreKind": "planned",
@@ -71,13 +71,26 @@
       "number": 1,
       "address": "АКАДЕМІЧНА ВУЛ., А.Савельєва",
       "partial": true,
-      "progressPercent": 50,
+      "progressPercent": 55,
       "start": "2026-12-28T11:00:00+02:00",
       "restore": "2026-12-28T16:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "28.12.2026 11:00",
       "rawRestore": "28.12.2026 16:00"
+    },
+    {
+      "id": "1wobe77",
+      "number": 1,
+      "address": "СЕМЕНА ПАЛІЯ ВУЛ., 68",
+      "partial": false,
+      "progressPercent": 4,
+      "start": "2026-12-28T13:30:00+02:00",
+      "restore": "2026-12-28T20:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "28.12.2026 13:30",
+      "rawRestore": "28.12.2026 20:00"
     }
   ],
   "attention": null,
@@ -86,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-28T11:32:16.458Z"
+    "at": "2026-12-28T11:46:54.220Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
