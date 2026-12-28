@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-28T10:02:24.128Z",
+  "lastUpdated": "2026-12-28T10:16:54.464Z",
   "outages": [
     {
       "id": "12dj7ph",
       "number": 1,
       "address": "КОСТЕЦЬКА ВУЛ., Мечникова",
       "partial": true,
-      "progressPercent": 5,
+      "progressPercent": 10,
       "start": "2026-12-28T11:50:00+02:00",
       "restore": "2026-12-28T16:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "АКАДЕМІЧНА ВУЛ., А.Савельєва",
       "partial": true,
-      "progressPercent": 20,
+      "progressPercent": 25,
       "start": "2026-12-28T11:00:00+02:00",
       "restore": "2026-12-28T16:00:00+02:00",
       "restoreKind": "planned",
@@ -86,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-28T10:02:24.128Z"
+    "at": "2026-12-28T10:16:54.464Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
