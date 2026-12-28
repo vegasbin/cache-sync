@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-28T12:02:34.169Z",
+  "lastUpdated": "2026-12-28T12:16:50.714Z",
   "outages": [
     {
       "id": "12dj7ph",
       "number": 1,
       "address": "КОСТЕЦЬКА ВУЛ., Мечникова",
       "partial": true,
-      "progressPercent": 53,
+      "progressPercent": 58,
       "start": "2026-12-28T11:50:00+02:00",
       "restore": "2026-12-28T16:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "КАНАТНА ВУЛ.",
       "partial": true,
-      "progressPercent": 94,
+      "progressPercent": 95,
       "start": "2026-12-27T23:43:00+02:00",
       "restore": "2026-12-28T15:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "СЕМІНАРСЬКА ВУЛ.,",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 95,
       "start": "2026-12-27T23:43:00+02:00",
       "restore": "2026-12-28T15:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 3,
       "address": "СЕРЕДНЬОФОНТАНСЬКА ВУЛ., частово",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 95,
       "start": "2026-12-27T23:43:00+02:00",
       "restore": "2026-12-28T15:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ДОВЖЕНКА ВУЛ., 8,8а",
       "partial": false,
-      "progressPercent": 83,
+      "progressPercent": 84,
       "start": "2026-12-27T18:00:00+02:00",
       "restore": "2026-12-28T18:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "АКАДЕМІЧНА ВУЛ., А.Савельєва",
       "partial": true,
-      "progressPercent": 61,
+      "progressPercent": 65,
       "start": "2026-12-28T11:00:00+02:00",
       "restore": "2026-12-28T16:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 68",
       "partial": false,
-      "progressPercent": 8,
+      "progressPercent": 12,
       "start": "2026-12-28T13:30:00+02:00",
       "restore": "2026-12-28T20:00:00+02:00",
       "restoreKind": "planned",
@@ -99,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-28T12:02:34.169Z"
+    "at": "2026-12-28T12:16:50.714Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
