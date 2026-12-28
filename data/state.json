@@ -1,25 +1,12 @@
 {
-  "lastUpdated": "2026-12-28T00:46:52.876Z",
+  "lastUpdated": "2026-12-28T01:02:09.424Z",
   "outages": [
-    {
-      "id": "1qv0z3z",
-      "number": 1,
-      "address": "ГЕННАДІЯ АФАНАСЬЄВА ВУЛ., 56",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-27T17:30:00+02:00",
-      "restore": "2026-12-27T23:59:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "27.12.2026 17:30",
-      "rawRestore": "27.12.2026 23:59"
-    },
     {
       "id": "1t2vlv4",
       "number": 1,
       "address": "КАНАТНА ВУЛ.",
       "partial": true,
-      "progressPercent": 25,
+      "progressPercent": 27,
       "start": "2026-12-27T23:43:00+02:00",
       "restore": "2026-12-28T12:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +19,7 @@
       "number": 2,
       "address": "СЕРЕДНЬОФОНТАНСЬКА ВУЛ., частово",
       "partial": false,
-      "progressPercent": 25,
+      "progressPercent": 27,
       "start": "2026-12-27T23:43:00+02:00",
       "restore": "2026-12-28T12:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +32,7 @@
       "number": 3,
       "address": "СЕМІНАРСЬКА ВУЛ.,",
       "partial": false,
-      "progressPercent": 25,
+      "progressPercent": 27,
       "start": "2026-12-27T23:43:00+02:00",
       "restore": "2026-12-28T12:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +45,7 @@
       "number": 1,
       "address": "ДОВЖЕНКА ВУЛ., 8,8а",
       "partial": false,
-      "progressPercent": 49,
+      "progressPercent": 50,
       "start": "2026-12-27T18:00:00+02:00",
       "restore": "2026-12-28T12:00:00+02:00",
       "restoreKind": "planned",
@@ -99,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-28T00:46:52.876Z"
+    "at": "2026-12-28T01:02:09.424Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
