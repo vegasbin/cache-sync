@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T21:02:16.829Z",
+  "lastUpdated": "2026-12-29T21:16:54.378Z",
   "outages": [
     {
       "id": "pqv0g",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "СЕРЕДНЬОФОНТАНСЬКА ВУЛ., Канатна, Семінарська частково",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 94,
       "start": "2026-12-29T11:15:00+02:00",
       "restore": "2026-12-29T23:59:00+02:00",
       "restoreKind": "planned",
@@ -47,7 +47,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-29T21:02:16.829Z"
+    "at": "2026-12-29T21:16:54.378Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
