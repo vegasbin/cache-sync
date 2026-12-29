@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-29T18:46:56.432Z",
+  "lastUpdated": "2026-12-29T19:02:21.364Z",
   "outages": [
     {
       "id": "pqv0g",
       "number": 1,
       "address": "ЄВГЕНА ТАНЦЮРИ ВУЛ., 14-22",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 100,
       "start": "2026-12-29T17:00:00+02:00",
       "restore": "2026-12-29T21:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ІВАНА І ЮРІЯ ЛИП ВУЛ., 11-13, Героїв Крут, 11-27",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 100,
       "start": "2026-12-29T17:00:00+02:00",
       "restore": "2026-12-29T21:00:00+02:00",
       "restoreKind": "planned",
@@ -32,20 +32,20 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., Раскидайлівська частково",
       "partial": false,
-      "progressPercent": 85,
+      "progressPercent": 100,
       "start": "2026-12-29T13:53:00+02:00",
-      "restore": "2026-12-29T22:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-29T19:30:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "29.12.2026 13:53",
-      "rawRestore": "29.12.2026 22:00"
+      "rawRestore": "29.12.2026 19:30"
     },
     {
       "id": "arr8vz",
       "number": 1,
       "address": "СЕРЕДНЬОФОНТАНСЬКА ВУЛ., Канатна, Семінарська частково",
       "partial": false,
-      "progressPercent": 75,
+      "progressPercent": 77,
       "start": "2026-12-29T11:15:00+02:00",
       "restore": "2026-12-29T23:59:00+02:00",
       "restoreKind": "planned",
@@ -60,7 +60,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-29T18:46:56.432Z"
+    "at": "2026-12-29T19:02:21.364Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
