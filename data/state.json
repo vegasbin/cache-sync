@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-29T14:32:23.833Z",
+  "lastUpdated": "2026-12-29T14:46:54.676Z",
   "outages": [
     {
       "id": "1mf1rmd",
       "number": 1,
       "address": "АРХІТЕКТОРА ІВАНА ЯЦЕНКА ВУЛ.,",
       "partial": false,
-      "progressPercent": 47,
+      "progressPercent": 52,
       "start": "2026-12-29T14:20:00+02:00",
       "restore": "2026-12-29T19:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., Раскидайлівська частково",
       "partial": false,
-      "progressPercent": 33,
+      "progressPercent": 36,
       "start": "2026-12-29T13:53:00+02:00",
       "restore": "2026-12-29T22:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "СЕРЕДНЬОФОНТАНСЬКА ВУЛ., Канатна, Семінарська частково",
       "partial": false,
-      "progressPercent": 68,
+      "progressPercent": 71,
       "start": "2026-12-29T11:15:00+02:00",
       "restore": "2026-12-29T19:00:00+02:00",
       "restoreKind": "planned",
@@ -60,7 +60,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-29T14:32:23.833Z"
+    "at": "2026-12-29T14:46:54.676Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
