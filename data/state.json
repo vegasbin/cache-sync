@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-29T10:46:57.941Z",
+  "lastUpdated": "2026-12-29T11:02:20.247Z",
   "outages": [
     {
       "id": "f0qlwi",
       "number": 1,
       "address": "ДМИТРА ЯВОРНИЦЬКОГО ВУЛ., пров.Шкурупія,3",
       "partial": false,
-      "progressPercent": 8,
+      "progressPercent": 12,
       "start": "2026-12-29T12:20:00+02:00",
       "restore": "2026-12-29T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ДОВЖЕНКА ВУЛ., 8,8а",
       "partial": false,
-      "progressPercent": 97,
+      "progressPercent": 98,
       "start": "2026-12-27T18:00:00+02:00",
       "restore": "2026-12-29T14:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "СЕРЕДНЬОФОНТАНСЬКА ВУЛ., Канатна, Семінарська частково",
       "partial": false,
-      "progressPercent": 20,
+      "progressPercent": 23,
       "start": "2026-12-29T11:15:00+02:00",
       "restore": "2026-12-29T19:00:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-29T10:46:57.941Z"
+    "at": "2026-12-29T11:02:20.247Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
