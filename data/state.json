@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-28T23:32:13.467Z",
+  "lastUpdated": "2026-12-29T00:02:26.932Z",
   "outages": [
     {
       "id": "od7dlh",
       "number": 1,
       "address": "ДОВЖЕНКА ВУЛ., 8,8а",
       "partial": false,
-      "progressPercent": 72,
+      "progressPercent": 73,
       "start": "2026-12-27T18:00:00+02:00",
       "restore": "2026-12-29T14:00:00+02:00",
       "restoreKind": "planned",
@@ -21,7 +21,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-28T23:32:13.467Z"
+    "at": "2026-12-29T00:02:26.932Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
