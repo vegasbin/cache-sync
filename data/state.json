@@ -1,25 +1,25 @@
 {
-  "lastUpdated": "2026-12-30T17:46:56.098Z",
+  "lastUpdated": "2026-12-30T18:02:23.254Z",
   "outages": [
     {
       "id": "mwy0pz",
       "number": 1,
       "address": "СЕМІНАРСЬКА ВУЛ., 11а,11,13",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 100,
       "start": "2026-12-30T04:30:00+02:00",
-      "restore": "2026-12-30T22:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-30T19:50:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "30.12.2026 04:30",
-      "rawRestore": "30.12.2026 22:00"
+      "rawRestore": "30.12.2026 19:50"
     },
     {
       "id": "mp89fj",
       "number": 1,
       "address": "ОВІДІОПОЛЬ СМТ,",
       "partial": false,
-      "progressPercent": 78,
+      "progressPercent": 80,
       "start": "2026-12-30T08:00:00+02:00",
       "restore": "2026-12-30T23:00:00+02:00",
       "restoreKind": "planned",
@@ -32,20 +32,7 @@
       "number": 2,
       "address": "РОКСОЛАНИ СЕЛО,",
       "partial": false,
-      "progressPercent": 78,
-      "start": "2026-12-30T08:00:00+02:00",
-      "restore": "2026-12-30T23:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "30.12.2026 08:00",
-      "rawRestore": "30.12.2026 23:00"
-    },
-    {
-      "id": "1irctku",
-      "number": 3,
-      "address": "ЗАТОКА СМТ,",
-      "partial": false,
-      "progressPercent": 78,
+      "progressPercent": 80,
       "start": "2026-12-30T08:00:00+02:00",
       "restore": "2026-12-30T23:00:00+02:00",
       "restoreKind": "planned",
@@ -55,10 +42,23 @@
     },
     {
       "id": "qs2t0s",
-      "number": 4,
+      "number": 3,
       "address": "КАРОЛІНО-БУГАЗ СЕЛО,",
       "partial": false,
-      "progressPercent": 78,
+      "progressPercent": 80,
+      "start": "2026-12-30T08:00:00+02:00",
+      "restore": "2026-12-30T23:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "30.12.2026 08:00",
+      "rawRestore": "30.12.2026 23:00"
+    },
+    {
+      "id": "1irctku",
+      "number": 4,
+      "address": "ЗАТОКА СМТ,",
+      "partial": false,
+      "progressPercent": 80,
       "start": "2026-12-30T08:00:00+02:00",
       "restore": "2026-12-30T23:00:00+02:00",
       "restoreKind": "planned",
@@ -71,26 +71,13 @@
       "number": 1,
       "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
       "partial": false,
-      "progressPercent": 57,
+      "progressPercent": 35,
       "start": "2026-12-30T10:00:00+02:00",
-      "restore": "2026-12-31T03:00:00+02:00",
+      "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "30.12.2026 10:00",
-      "rawRestore": "31.12.2026 03:00"
-    },
-    {
-      "id": "1j1ryhf",
-      "number": 1,
-      "address": "ГОЛОВНА ВУЛ.,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-30T15:00:00+02:00",
-      "restore": "2026-12-30T17:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "30.12.2026 15:00",
-      "rawRestore": "30.12.2026 17:00"
+      "rawRestore": "31.12.2026 15:00"
     }
   ],
   "attention": null,
@@ -99,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-30T17:46:56.098Z"
+    "at": "2026-12-30T18:02:23.254Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
