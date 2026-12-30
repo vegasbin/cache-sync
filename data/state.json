@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-30T15:32:11.696Z",
+  "lastUpdated": "2026-12-30T15:47:07.513Z",
   "outages": [
     {
       "id": "mwy0pz",
       "number": 1,
       "address": "СЕМІНАРСЬКА ВУЛ., 11а,11,13",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 76,
       "start": "2026-12-30T04:30:00+02:00",
       "restore": "2026-12-30T22:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ЗАТОКА СМТ,",
       "partial": false,
-      "progressPercent": 63,
+      "progressPercent": 65,
       "start": "2026-12-30T08:00:00+02:00",
       "restore": "2026-12-30T23:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "РОКСОЛАНИ СЕЛО,",
       "partial": false,
-      "progressPercent": 63,
+      "progressPercent": 65,
       "start": "2026-12-30T08:00:00+02:00",
       "restore": "2026-12-30T23:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 3,
       "address": "ОВІДІОПОЛЬ СМТ,",
       "partial": false,
-      "progressPercent": 63,
+      "progressPercent": 65,
       "start": "2026-12-30T08:00:00+02:00",
       "restore": "2026-12-30T23:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 4,
       "address": "КАРОЛІНО-БУГАЗ СЕЛО,",
       "partial": false,
-      "progressPercent": 63,
+      "progressPercent": 65,
       "start": "2026-12-30T08:00:00+02:00",
       "restore": "2026-12-30T23:00:00+02:00",
       "restoreKind": "planned",
@@ -97,7 +97,7 @@
       "number": 1,
       "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
       "partial": false,
-      "progressPercent": 44,
+      "progressPercent": 46,
       "start": "2026-12-30T10:00:00+02:00",
       "restore": "2026-12-31T03:00:00+02:00",
       "restoreKind": "planned",
@@ -125,7 +125,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-30T15:32:11.696Z"
+    "at": "2026-12-30T15:47:07.513Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
