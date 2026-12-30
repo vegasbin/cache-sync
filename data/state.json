@@ -1,25 +1,25 @@
 {
-  "lastUpdated": "2026-12-30T13:17:08.990Z",
+  "lastUpdated": "2026-12-30T13:32:15.470Z",
   "outages": [
     {
       "id": "mwy0pz",
       "number": 1,
       "address": "СЕМІНАРСЬКА ВУЛ., 11а,11,13",
       "partial": false,
-      "progressPercent": 100,
+      "progressPercent": 63,
       "start": "2026-12-30T04:30:00+02:00",
-      "restore": "2026-12-30T14:00:00+02:00",
+      "restore": "2026-12-30T22:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "30.12.2026 04:30",
-      "rawRestore": "30.12.2026 14:00"
+      "rawRestore": "30.12.2026 22:00"
     },
     {
       "id": "1ed9ofx",
       "number": 1,
       "address": "ШКЛЯРУКА ВУЛ., Краснова, Героїв Прикордонників",
       "partial": false,
-      "progressPercent": 14,
+      "progressPercent": 19,
       "start": "2026-12-30T14:30:00+02:00",
       "restore": "2026-12-30T20:00:00+02:00",
       "restoreKind": "planned",
@@ -28,24 +28,24 @@
       "rawRestore": "30.12.2026 20:00"
     },
     {
-      "id": "qs2t0s",
-      "number": 1,
-      "address": "КАРОЛІНО-БУГАЗ СЕЛО,",
+      "id": "1i8al46",
+      "number": 2,
+      "address": "ЮХИМА ГЕЛЛЕРА ВУЛ., част.Ант.Бачинського част.",
       "partial": false,
-      "progressPercent": 61,
-      "start": "2026-12-30T08:00:00+02:00",
+      "progressPercent": 19,
+      "start": "2026-12-30T14:30:00+02:00",
       "restore": "2026-12-30T20:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
-      "rawStart": "30.12.2026 08:00",
+      "rawStart": "30.12.2026 14:30",
       "rawRestore": "30.12.2026 20:00"
     },
     {
       "id": "1irctku",
-      "number": 2,
+      "number": 1,
       "address": "ЗАТОКА СМТ,",
       "partial": false,
-      "progressPercent": 61,
+      "progressPercent": 63,
       "start": "2026-12-30T08:00:00+02:00",
       "restore": "2026-12-30T20:00:00+02:00",
       "restoreKind": "planned",
@@ -55,10 +55,10 @@
     },
     {
       "id": "mp89fj",
-      "number": 3,
+      "number": 2,
       "address": "ОВІДІОПОЛЬ СМТ,",
       "partial": false,
-      "progressPercent": 61,
+      "progressPercent": 63,
       "start": "2026-12-30T08:00:00+02:00",
       "restore": "2026-12-30T20:00:00+02:00",
       "restoreKind": "planned",
@@ -68,10 +68,23 @@
     },
     {
       "id": "ptgj4k",
-      "number": 4,
+      "number": 3,
       "address": "РОКСОЛАНИ СЕЛО,",
       "partial": false,
-      "progressPercent": 61,
+      "progressPercent": 63,
+      "start": "2026-12-30T08:00:00+02:00",
+      "restore": "2026-12-30T20:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "30.12.2026 08:00",
+      "rawRestore": "30.12.2026 20:00"
+    },
+    {
+      "id": "qs2t0s",
+      "number": 4,
+      "address": "КАРОЛІНО-БУГАЗ СЕЛО,",
+      "partial": false,
+      "progressPercent": 63,
       "start": "2026-12-30T08:00:00+02:00",
       "restore": "2026-12-30T20:00:00+02:00",
       "restoreKind": "planned",
@@ -84,20 +97,20 @@
       "number": 1,
       "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 32,
       "start": "2026-12-30T10:00:00+02:00",
-      "restore": "2026-12-30T16:00:00+02:00",
+      "restore": "2026-12-31T03:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "30.12.2026 10:00",
-      "rawRestore": "30.12.2026 16:00"
+      "rawRestore": "31.12.2026 03:00"
     },
     {
       "id": "1j1ryhf",
       "number": 1,
       "address": "ГОЛОВНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 7,
+      "progressPercent": 13,
       "start": "2026-12-30T15:00:00+02:00",
       "restore": "2026-12-30T19:00:00+02:00",
       "restoreKind": "planned",
@@ -112,7 +125,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-30T13:17:08.990Z"
+    "at": "2026-12-30T13:32:15.470Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
