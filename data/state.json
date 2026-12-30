@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-30T04:16:52.085Z",
+  "lastUpdated": "2026-12-30T04:32:09.203Z",
   "outages": [
     {
-      "id": "10or234",
+      "id": "mwy0pz",
       "number": 1,
       "address": "СЕМІНАРСЬКА ВУЛ., 11а,11,13",
       "partial": false,
-      "progressPercent": 71,
-      "start": "2026-12-29T11:15:00+02:00",
+      "progressPercent": 21,
+      "start": "2026-12-30T04:30:00+02:00",
       "restore": "2026-12-30T14:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
-      "rawStart": "29.12.2026 11:15",
+      "rawStart": "30.12.2026 04:30",
       "rawRestore": "30.12.2026 14:00"
     }
   ],
@@ -21,7 +21,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-30T04:16:52.085Z"
+    "at": "2026-12-30T04:32:09.203Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
