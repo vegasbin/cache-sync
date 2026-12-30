@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T23:17:38.241Z",
+  "lastUpdated": "2026-12-30T23:32:09.986Z",
   "outages": [
     {
       "id": "mp89fj",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
       "partial": false,
-      "progressPercent": 53,
+      "progressPercent": 54,
       "start": "2026-12-30T10:00:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-30T23:17:38.241Z"
+    "at": "2026-12-30T23:32:09.986Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
