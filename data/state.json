@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T12:32:11.374Z",
+  "lastUpdated": "2026-12-30T12:46:57.888Z",
   "outages": [
     {
       "id": "mwy0pz",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ОВІДІОПОЛЬ СМТ,",
       "partial": false,
-      "progressPercent": 54,
+      "progressPercent": 56,
       "start": "2026-12-30T08:00:00+02:00",
       "restore": "2026-12-30T20:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "РОКСОЛАНИ СЕЛО,",
       "partial": false,
-      "progressPercent": 54,
+      "progressPercent": 56,
       "start": "2026-12-30T08:00:00+02:00",
       "restore": "2026-12-30T20:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 3,
       "address": "КАРОЛІНО-БУГАЗ СЕЛО,",
       "partial": false,
-      "progressPercent": 54,
+      "progressPercent": 56,
       "start": "2026-12-30T08:00:00+02:00",
       "restore": "2026-12-30T20:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 4,
       "address": "ЗАТОКА СМТ,",
       "partial": false,
-      "progressPercent": 54,
+      "progressPercent": 56,
       "start": "2026-12-30T08:00:00+02:00",
       "restore": "2026-12-30T20:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
       "partial": false,
-      "progressPercent": 75,
+      "progressPercent": 79,
       "start": "2026-12-30T10:00:00+02:00",
       "restore": "2026-12-30T16:00:00+02:00",
       "restoreKind": "planned",
@@ -86,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-30T12:32:11.374Z"
+    "at": "2026-12-30T12:46:57.888Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
