@@ -1,6 +1,32 @@
 {
-  "lastUpdated": "2026-12-29T22:02:29.913Z",
+  "lastUpdated": "2026-12-30T00:46:52.092Z",
   "outages": [
+    {
+      "id": "pqv0g",
+      "number": 1,
+      "address": "ЄВГЕНА ТАНЦЮРИ ВУЛ., 14-22",
+      "partial": false,
+      "progressPercent": 100,
+      "start": "2026-12-29T17:00:00+02:00",
+      "restore": "2026-12-29T23:59:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "29.12.2026 17:00",
+      "rawRestore": "29.12.2026 23:59"
+    },
+    {
+      "id": "mcods5",
+      "number": 2,
+      "address": "ІВАНА І ЮРІЯ ЛИП ВУЛ., 11-13, Героїв Крут, 11-27",
+      "partial": false,
+      "progressPercent": 100,
+      "start": "2026-12-29T17:00:00+02:00",
+      "restore": "2026-12-29T23:59:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "29.12.2026 17:00",
+      "rawRestore": "29.12.2026 23:59"
+    },
     {
       "id": "arr8vz",
       "number": 1,
@@ -21,7 +47,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-29T22:02:29.913Z"
+    "at": "2026-12-30T00:46:52.092Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
