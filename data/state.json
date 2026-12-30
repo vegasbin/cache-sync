@@ -1,18 +1,31 @@
 {
-  "lastUpdated": "2026-12-30T08:16:57.166Z",
+  "lastUpdated": "2026-12-30T08:32:11.365Z",
   "outages": [
     {
       "id": "mwy0pz",
       "number": 1,
       "address": "СЕМІНАРСЬКА ВУЛ., 11а,11,13",
       "partial": false,
-      "progressPercent": 61,
+      "progressPercent": 63,
       "start": "2026-12-30T04:30:00+02:00",
       "restore": "2026-12-30T14:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "30.12.2026 04:30",
       "rawRestore": "30.12.2026 14:00"
+    },
+    {
+      "id": "1jie4ki",
+      "number": 1,
+      "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
+      "partial": false,
+      "progressPercent": 9,
+      "start": "2026-12-30T10:00:00+02:00",
+      "restore": "2026-12-30T16:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "30.12.2026 10:00",
+      "rawRestore": "30.12.2026 16:00"
     }
   ],
   "attention": null,
@@ -21,7 +34,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-30T08:16:57.166Z"
+    "at": "2026-12-30T08:32:11.365Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
