@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-31T15:18:37.797Z",
+  "lastUpdated": "2026-12-31T15:32:13.780Z",
   "outages": [
     {
       "id": "k6l42s",
       "number": 1,
       "address": "СЛОБІДКА РАЙОН ВУЛ., частично",
       "partial": false,
-      "progressPercent": 84,
+      "progressPercent": 89,
       "start": "2026-12-31T13:40:00+02:00",
       "restore": "2026-12-31T18:00:00+02:00",
       "restoreKind": "planned",
@@ -86,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T15:18:37.797Z"
+    "at": "2026-12-31T15:32:13.780Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
