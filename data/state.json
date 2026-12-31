@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-31T14:16:55.039Z",
+  "lastUpdated": "2026-12-31T14:32:07.242Z",
   "outages": [
     {
-      "id": "7vru0y",
+      "id": "wiku6i",
       "number": 1,
-      "address": "НЕЗАЛЕЖНОСТІ ВУЛ.,",
+      "address": "ДОБРОВОЛЬЦІВ ВУЛ., Шампанський пров.",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-31T12:25:00+02:00",
@@ -15,9 +15,9 @@
       "rawRestore": "31.12.2026 16:00"
     },
     {
-      "id": "wiku6i",
+      "id": "7vru0y",
       "number": 2,
-      "address": "ДОБРОВОЛЬЦІВ ВУЛ., Шампанський пров.",
+      "address": "НЕЗАЛЕЖНОСТІ ВУЛ.,",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-31T12:25:00+02:00",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "СЛОБІДКА РАЙОН ВУЛ., частично",
       "partial": false,
-      "progressPercent": 60,
+      "progressPercent": 66,
       "start": "2026-12-31T13:40:00+02:00",
       "restore": "2026-12-31T18:00:00+02:00",
       "restoreKind": "planned",
@@ -104,19 +104,6 @@
       "restoreColor": null,
       "rawStart": "31.12.2026 06:25",
       "rawRestore": "31.12.2026 16:00"
-    },
-    {
-      "id": "cwzml4",
-      "number": 1,
-      "address": "МЕЧНІКОВА ВУЛ., +Манежная+ Пишоновская все частично",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-31T11:15:00+02:00",
-      "restore": "2026-12-31T13:25:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "31.12.2026 11:15",
-      "rawRestore": "31.12.2026 13:25"
     }
   ],
   "attention": null,
@@ -125,7 +112,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T14:16:55.039Z"
+    "at": "2026-12-31T14:32:07.242Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
