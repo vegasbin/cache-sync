@@ -1,18 +1,31 @@
 {
-  "lastUpdated": "2026-12-31T15:32:13.780Z",
+  "lastUpdated": "2026-12-31T15:46:57.397Z",
   "outages": [
     {
       "id": "k6l42s",
       "number": 1,
       "address": "СЛОБІДКА РАЙОН ВУЛ., частично",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 95,
       "start": "2026-12-31T13:40:00+02:00",
       "restore": "2026-12-31T18:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "31.12.2026 13:40",
       "rawRestore": "31.12.2026 18:00"
+    },
+    {
+      "id": "s9gp1t",
+      "number": 1,
+      "address": "ШАМПАНСЬКИЙ ПРОВ., Добровольців,",
+      "partial": false,
+      "progressPercent": 100,
+      "start": "2026-12-31T12:00:00+02:00",
+      "restore": "2026-12-31T16:00:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "31.12.2026 12:00",
+      "rawRestore": "31.12.2026 16:00"
     },
     {
       "id": "zx7uk7",
@@ -86,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T15:32:13.780Z"
+    "at": "2026-12-31T15:46:57.397Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
