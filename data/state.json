@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-31T07:17:16.118Z",
+  "lastUpdated": "2026-12-31T07:32:03.403Z",
   "outages": [
     {
       "id": "1jie4ki",
       "number": 1,
       "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
       "partial": false,
-      "progressPercent": 80,
+      "progressPercent": 81,
       "start": "2026-12-30T10:00:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "БРЕУСА ВУЛ., част. М.Бойчука част.Єфімова част.",
       "partial": false,
-      "progressPercent": 33,
+      "progressPercent": 36,
       "start": "2026-12-31T06:25:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -34,7 +34,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T07:17:16.118Z"
+    "at": "2026-12-31T07:32:03.403Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
