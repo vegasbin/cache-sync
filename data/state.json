@@ -1,12 +1,25 @@
 {
-  "lastUpdated": "2026-12-31T11:16:58.213Z",
+  "lastUpdated": "2026-12-31T11:32:21.211Z",
   "outages": [
     {
-      "id": "1h2ejw3",
+      "id": "wiku6i",
       "number": 1,
-      "address": "ДОБРОВОЛЬСЬКА ВУЛ., Шампанський пров.",
+      "address": "ДОБРОВОЛЬЦІВ ВУЛ., Шампанський пров.",
       "partial": false,
-      "progressPercent": 19,
+      "progressPercent": 24,
+      "start": "2026-12-31T12:25:00+02:00",
+      "restore": "2026-12-31T17:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "31.12.2026 12:25",
+      "rawRestore": "31.12.2026 17:00"
+    },
+    {
+      "id": "7vru0y",
+      "number": 2,
+      "address": "НЕЗАЛЕЖНОСТІ ВУЛ.,",
+      "partial": false,
+      "progressPercent": 24,
       "start": "2026-12-31T12:25:00+02:00",
       "restore": "2026-12-31T17:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +32,7 @@
       "number": 1,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., И.Франко,Штурвальна часково.",
       "partial": false,
-      "progressPercent": 21,
+      "progressPercent": 25,
       "start": "2026-12-31T12:00:00+02:00",
       "restore": "2026-12-31T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +45,7 @@
       "number": 1,
       "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 95,
       "start": "2026-12-30T10:00:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +58,7 @@
       "number": 1,
       "address": "БРЕУСА ВУЛ., част. М.Бойчука част.Єфімова част.",
       "partial": false,
-      "progressPercent": 80,
+      "progressPercent": 83,
       "start": "2026-12-31T06:25:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +71,7 @@
       "number": 2,
       "address": "ІВАНА ФУНТОВОГО ВУЛ.,",
       "partial": false,
-      "progressPercent": 80,
+      "progressPercent": 83,
       "start": "2026-12-31T06:25:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +84,7 @@
       "number": 1,
       "address": "МЕЧНІКОВА ВУЛ., +Манежная+ Пишоновская все частично",
       "partial": false,
-      "progressPercent": 47,
+      "progressPercent": 53,
       "start": "2026-12-31T11:15:00+02:00",
       "restore": "2026-12-31T15:30:00+02:00",
       "restoreKind": "planned",
@@ -86,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T11:16:58.213Z"
+    "at": "2026-12-31T11:32:21.211Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
