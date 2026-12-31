@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T04:47:00.982Z",
+  "lastUpdated": "2026-12-31T05:02:17.308Z",
   "outages": [
     {
       "id": "1jie4ki",
@@ -15,16 +15,16 @@
       "rawRestore": "31.12.2026 15:00"
     },
     {
-      "id": "1e7r00f",
+      "id": "1jtl3ec",
       "number": 1,
       "address": "БРЕУСА ВУЛ., част. М.Бойчука част.Єфімова част.",
       "partial": false,
-      "progressPercent": 5,
-      "start": "2026-12-31T06:20:00+02:00",
+      "progressPercent": 7,
+      "start": "2026-12-31T06:25:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
-      "rawStart": "31.12.2026 06:20",
+      "rawStart": "31.12.2026 06:25",
       "rawRestore": "31.12.2026 15:00"
     }
   ],
@@ -34,7 +34,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T04:47:00.982Z"
+    "at": "2026-12-31T05:02:17.308Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
