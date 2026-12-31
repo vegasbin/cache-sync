@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-31T12:02:58.813Z",
+  "lastUpdated": "2026-12-31T12:16:58.432Z",
   "outages": [
     {
       "id": "7vru0y",
       "number": 1,
       "address": "НЕЗАЛЕЖНОСТІ ВУЛ.,",
       "partial": false,
-      "progressPercent": 29,
+      "progressPercent": 33,
       "start": "2026-12-31T12:25:00+02:00",
       "restore": "2026-12-31T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ДОБРОВОЛЬЦІВ ВУЛ., Шампанський пров.",
       "partial": false,
-      "progressPercent": 29,
+      "progressPercent": 33,
       "start": "2026-12-31T12:25:00+02:00",
       "restore": "2026-12-31T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "СЛОБІДКА РАЙОН ВУЛ., частично",
       "partial": false,
-      "progressPercent": 8,
+      "progressPercent": 14,
       "start": "2026-12-31T13:40:00+02:00",
       "restore": "2026-12-31T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ЛЕСЯ КУРБАСА ВУЛ.,",
       "partial": false,
-      "progressPercent": 34,
+      "progressPercent": 38,
       "start": "2026-12-31T12:00:00+02:00",
       "restore": "2026-12-31T18:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., И.Франко,Штурвальна часково.",
       "partial": false,
-      "progressPercent": 34,
+      "progressPercent": 38,
       "start": "2026-12-31T12:00:00+02:00",
       "restore": "2026-12-31T18:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "БРЕУСА ВУЛ., част. М.Бойчука част.Єфімова част.",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 91,
       "start": "2026-12-31T06:25:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -97,7 +97,7 @@
       "number": 2,
       "address": "ІВАНА ФУНТОВОГО ВУЛ.,",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 91,
       "start": "2026-12-31T06:25:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -125,7 +125,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T12:02:58.813Z"
+    "at": "2026-12-31T12:16:58.432Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
