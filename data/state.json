@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T17:02:18.238Z",
+  "lastUpdated": "2026-12-31T17:16:46.420Z",
   "outages": [
     {
       "id": "k6l42s",
@@ -13,19 +13,6 @@
       "restoreColor": null,
       "rawStart": "31.12.2026 13:40",
       "rawRestore": "31.12.2026 18:40"
-    },
-    {
-      "id": "1jie4ki",
-      "number": 1,
-      "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-30T10:00:00+02:00",
-      "restore": "2026-12-31T16:05:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "30.12.2026 10:00",
-      "rawRestore": "31.12.2026 16:05"
     }
   ],
   "attention": null,
@@ -34,7 +21,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T17:02:18.238Z"
+    "at": "2026-12-31T17:16:46.420Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
