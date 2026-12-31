@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T16:50:19.725Z",
+  "lastUpdated": "2026-12-31T17:02:18.238Z",
   "outages": [
     {
       "id": "k6l42s",
@@ -15,19 +15,6 @@
       "rawRestore": "31.12.2026 18:40"
     },
     {
-      "id": "s9gp1t",
-      "number": 1,
-      "address": "ШАМПАНСЬКИЙ ПРОВ., Добровольців,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-31T12:00:00+02:00",
-      "restore": "2026-12-31T16:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "31.12.2026 12:00",
-      "rawRestore": "31.12.2026 16:00"
-    },
-    {
       "id": "1jie4ki",
       "number": 1,
       "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
@@ -39,32 +26,6 @@
       "restoreColor": null,
       "rawStart": "30.12.2026 10:00",
       "rawRestore": "31.12.2026 16:05"
-    },
-    {
-      "id": "1jtl3ec",
-      "number": 1,
-      "address": "БРЕУСА ВУЛ., част. М.Бойчука част.Єфімова част.",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-31T06:25:00+02:00",
-      "restore": "2026-12-31T16:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "31.12.2026 06:25",
-      "rawRestore": "31.12.2026 16:00"
-    },
-    {
-      "id": "1pvytcs",
-      "number": 2,
-      "address": "ІВАНА ФУНТОВОГО ВУЛ.,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-31T06:25:00+02:00",
-      "restore": "2026-12-31T16:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "31.12.2026 06:25",
-      "rawRestore": "31.12.2026 16:00"
     }
   ],
   "attention": null,
@@ -73,7 +34,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T16:50:19.725Z"
+    "at": "2026-12-31T17:02:18.238Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
