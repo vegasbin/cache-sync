@@ -1,38 +1,38 @@
 {
-  "lastUpdated": "2026-12-31T14:02:16.562Z",
+  "lastUpdated": "2026-12-31T14:16:55.039Z",
   "outages": [
     {
       "id": "7vru0y",
       "number": 1,
       "address": "НЕЗАЛЕЖНОСТІ ВУЛ.,",
       "partial": false,
-      "progressPercent": 65,
+      "progressPercent": 100,
       "start": "2026-12-31T12:25:00+02:00",
-      "restore": "2026-12-31T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-31T16:00:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "31.12.2026 12:25",
-      "rawRestore": "31.12.2026 18:00"
+      "rawRestore": "31.12.2026 16:00"
     },
     {
       "id": "wiku6i",
       "number": 2,
       "address": "ДОБРОВОЛЬЦІВ ВУЛ., Шампанський пров.",
       "partial": false,
-      "progressPercent": 65,
+      "progressPercent": 100,
       "start": "2026-12-31T12:25:00+02:00",
-      "restore": "2026-12-31T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-31T16:00:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "31.12.2026 12:25",
-      "rawRestore": "31.12.2026 18:00"
+      "rawRestore": "31.12.2026 16:00"
     },
     {
       "id": "k6l42s",
       "number": 1,
       "address": "СЛОБІДКА РАЙОН ВУЛ., частично",
       "partial": false,
-      "progressPercent": 54,
+      "progressPercent": 60,
       "start": "2026-12-31T13:40:00+02:00",
       "restore": "2026-12-31T18:00:00+02:00",
       "restoreKind": "planned",
@@ -71,13 +71,13 @@
       "number": 1,
       "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
       "partial": false,
-      "progressPercent": 97,
+      "progressPercent": 100,
       "start": "2026-12-30T10:00:00+02:00",
-      "restore": "2026-12-31T17:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-31T16:05:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "30.12.2026 10:00",
-      "rawRestore": "31.12.2026 17:00"
+      "rawRestore": "31.12.2026 16:05"
     },
     {
       "id": "1jtl3ec",
@@ -87,8 +87,8 @@
       "progressPercent": 100,
       "start": "2026-12-31T06:25:00+02:00",
       "restore": "2026-12-31T16:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "31.12.2026 06:25",
       "rawRestore": "31.12.2026 16:00"
     },
@@ -100,8 +100,8 @@
       "progressPercent": 100,
       "start": "2026-12-31T06:25:00+02:00",
       "restore": "2026-12-31T16:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "31.12.2026 06:25",
       "rawRestore": "31.12.2026 16:00"
     },
@@ -125,7 +125,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T14:02:16.562Z"
+    "at": "2026-12-31T14:16:55.039Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
