@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-31T10:46:51.667Z",
+  "lastUpdated": "2026-12-31T11:02:18.169Z",
   "outages": [
     {
       "id": "1h2ejw3",
       "number": 1,
       "address": "ДОБРОВОЛЬСЬКА ВУЛ., Шампанський пров.",
       "partial": false,
-      "progressPercent": 8,
+      "progressPercent": 13,
       "start": "2026-12-31T12:25:00+02:00",
       "restore": "2026-12-31T17:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., И.Франко,Штурвальна часково.",
       "partial": false,
-      "progressPercent": 13,
+      "progressPercent": 17,
       "start": "2026-12-31T12:00:00+02:00",
       "restore": "2026-12-31T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 93,
       "start": "2026-12-30T10:00:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "БРЕУСА ВУЛ., част. М.Бойчука част.Єфімова част.",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 77,
       "start": "2026-12-31T06:25:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "ІВАНА ФУНТОВОГО ВУЛ.,",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 77,
       "start": "2026-12-31T06:25:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "МЕЧНІКОВА ВУЛ., +Манежная+ Пишоновская все частично",
       "partial": false,
-      "progressPercent": 36,
+      "progressPercent": 42,
       "start": "2026-12-31T11:15:00+02:00",
       "restore": "2026-12-31T15:30:00+02:00",
       "restoreKind": "planned",
@@ -86,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T10:46:51.667Z"
+    "at": "2026-12-31T11:02:18.169Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
