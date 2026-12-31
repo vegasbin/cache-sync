@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-31T11:32:21.211Z",
+  "lastUpdated": "2026-12-31T11:47:25.847Z",
   "outages": [
     {
       "id": "wiku6i",
       "number": 1,
       "address": "ДОБРОВОЛЬЦІВ ВУЛ., Шампанський пров.",
       "partial": false,
-      "progressPercent": 24,
+      "progressPercent": 30,
       "start": "2026-12-31T12:25:00+02:00",
       "restore": "2026-12-31T17:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "НЕЗАЛЕЖНОСТІ ВУЛ.,",
       "partial": false,
-      "progressPercent": 24,
+      "progressPercent": 30,
       "start": "2026-12-31T12:25:00+02:00",
       "restore": "2026-12-31T17:00:00+02:00",
       "restoreKind": "planned",
@@ -28,11 +28,24 @@
       "rawRestore": "31.12.2026 17:00"
     },
     {
-      "id": "1p1roks",
+      "id": "zx7uk7",
       "number": 1,
+      "address": "ЛЕСЯ КУРБАСА ВУЛ.,",
+      "partial": false,
+      "progressPercent": 30,
+      "start": "2026-12-31T12:00:00+02:00",
+      "restore": "2026-12-31T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "31.12.2026 12:00",
+      "rawRestore": "31.12.2026 18:00"
+    },
+    {
+      "id": "1p1roks",
+      "number": 2,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., И.Франко,Штурвальна часково.",
       "partial": false,
-      "progressPercent": 25,
+      "progressPercent": 30,
       "start": "2026-12-31T12:00:00+02:00",
       "restore": "2026-12-31T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +58,7 @@
       "number": 1,
       "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
       "partial": false,
-      "progressPercent": 95,
+      "progressPercent": 96,
       "start": "2026-12-30T10:00:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +71,7 @@
       "number": 1,
       "address": "БРЕУСА ВУЛ., част. М.Бойчука част.Єфімова част.",
       "partial": false,
-      "progressPercent": 83,
+      "progressPercent": 86,
       "start": "2026-12-31T06:25:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +84,7 @@
       "number": 2,
       "address": "ІВАНА ФУНТОВОГО ВУЛ.,",
       "partial": false,
-      "progressPercent": 83,
+      "progressPercent": 86,
       "start": "2026-12-31T06:25:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -84,13 +97,13 @@
       "number": 1,
       "address": "МЕЧНІКОВА ВУЛ., +Манежная+ Пишоновская все частично",
       "partial": false,
-      "progressPercent": 53,
+      "progressPercent": 100,
       "start": "2026-12-31T11:15:00+02:00",
-      "restore": "2026-12-31T15:30:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-31T13:25:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "31.12.2026 11:15",
-      "rawRestore": "31.12.2026 15:30"
+      "rawRestore": "31.12.2026 13:25"
     }
   ],
   "attention": null,
@@ -99,7 +112,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T11:32:21.211Z"
+    "at": "2026-12-31T11:47:25.847Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
