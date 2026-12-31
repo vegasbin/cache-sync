@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-31T04:17:00.643Z",
+  "lastUpdated": "2026-12-31T04:32:13.704Z",
   "outages": [
     {
       "id": "1jie4ki",
       "number": 1,
       "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
       "partial": false,
-      "progressPercent": 70,
+      "progressPercent": 71,
       "start": "2026-12-30T10:00:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -21,7 +21,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T04:17:00.643Z"
+    "at": "2026-12-31T04:32:13.704Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
