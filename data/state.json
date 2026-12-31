@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-31T09:17:42.488Z",
+  "lastUpdated": "2026-12-31T09:32:11.302Z",
   "outages": [
     {
       "id": "1jie4ki",
       "number": 1,
       "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 88,
       "start": "2026-12-30T10:00:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "БРЕУСА ВУЛ., част. М.Бойчука част.Єфімова част.",
       "partial": false,
-      "progressPercent": 57,
+      "progressPercent": 59,
       "start": "2026-12-31T06:25:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -32,13 +32,26 @@
       "number": 2,
       "address": "ІВАНА ФУНТОВОГО ВУЛ.,",
       "partial": false,
-      "progressPercent": 57,
+      "progressPercent": 59,
       "start": "2026-12-31T06:25:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "31.12.2026 06:25",
       "rawRestore": "31.12.2026 15:00"
+    },
+    {
+      "id": "cwzml4",
+      "number": 1,
+      "address": "МЕЧНІКОВА ВУЛ., +Манежная+ Пишоновская все частично",
+      "partial": false,
+      "progressPercent": 6,
+      "start": "2026-12-31T11:15:00+02:00",
+      "restore": "2026-12-31T15:30:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "31.12.2026 11:15",
+      "rawRestore": "31.12.2026 15:30"
     }
   ],
   "attention": null,
@@ -47,7 +60,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T09:17:42.488Z"
+    "at": "2026-12-31T09:32:11.302Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
