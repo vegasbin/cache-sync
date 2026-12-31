@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T14:46:59.010Z",
+  "lastUpdated": "2026-12-31T15:02:22.654Z",
   "outages": [
     {
       "id": "wiku6i",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "СЛОБІДКА РАЙОН ВУЛ., частично",
       "partial": false,
-      "progressPercent": 72,
+      "progressPercent": 77,
       "start": "2026-12-31T13:40:00+02:00",
       "restore": "2026-12-31T18:00:00+02:00",
       "restoreKind": "planned",
@@ -112,7 +112,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T14:46:59.010Z"
+    "at": "2026-12-31T15:02:22.654Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
