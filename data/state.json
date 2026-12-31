@@ -1,64 +1,12 @@
 {
-  "lastUpdated": "2026-12-30T23:32:09.986Z",
+  "lastUpdated": "2026-12-31T00:02:56.193Z",
   "outages": [
-    {
-      "id": "mp89fj",
-      "number": 1,
-      "address": "ОВІДІОПОЛЬ СМТ,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-30T08:00:00+02:00",
-      "restore": "2026-12-30T23:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "30.12.2026 08:00",
-      "rawRestore": "30.12.2026 23:00"
-    },
-    {
-      "id": "ptgj4k",
-      "number": 2,
-      "address": "РОКСОЛАНИ СЕЛО,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-30T08:00:00+02:00",
-      "restore": "2026-12-30T23:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "30.12.2026 08:00",
-      "rawRestore": "30.12.2026 23:00"
-    },
-    {
-      "id": "qs2t0s",
-      "number": 3,
-      "address": "КАРОЛІНО-БУГАЗ СЕЛО,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-30T08:00:00+02:00",
-      "restore": "2026-12-30T23:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "30.12.2026 08:00",
-      "rawRestore": "30.12.2026 23:00"
-    },
-    {
-      "id": "1irctku",
-      "number": 4,
-      "address": "ЗАТОКА СМТ,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-30T08:00:00+02:00",
-      "restore": "2026-12-30T23:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "30.12.2026 08:00",
-      "rawRestore": "30.12.2026 23:00"
-    },
     {
       "id": "1jie4ki",
       "number": 1,
       "address": "2-А СОРТУВАЛЬНА ВУЛ., 4",
       "partial": false,
-      "progressPercent": 54,
+      "progressPercent": 55,
       "start": "2026-12-30T10:00:00+02:00",
       "restore": "2026-12-31T15:00:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +21,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-30T23:32:09.986Z"
+    "at": "2026-12-31T00:02:56.193Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
