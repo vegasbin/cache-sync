@@ -1,18 +1,44 @@
 {
-  "lastUpdated": "2027-01-01T11:32:03.157Z",
+  "lastUpdated": "2027-01-01T11:46:54.843Z",
   "outages": [
+    {
+      "id": "r04i3",
+      "number": 1,
+      "address": "1-А СОРТУВАЛЬНА ВУЛ., 24-26",
+      "partial": false,
+      "progressPercent": 11,
+      "start": "2027-01-01T13:30:00+02:00",
+      "restore": "2027-01-01T16:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "01.01.2027 13:30",
+      "rawRestore": "01.01.2027 16:00"
+    },
     {
       "id": "1woxrq1",
       "number": 1,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ.",
       "partial": true,
-      "progressPercent": 68,
+      "progressPercent": 73,
       "start": "2027-01-01T10:25:00+02:00",
       "restore": "2027-01-01T15:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "01.01.2027 10:25",
       "rawRestore": "01.01.2027 15:00"
+    },
+    {
+      "id": "1ec9fq7",
+      "number": 1,
+      "address": "СТЕПНА ВУЛ.",
+      "partial": true,
+      "progressPercent": 16,
+      "start": "2027-01-01T13:20:00+02:00",
+      "restore": "2027-01-01T16:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "01.01.2027 13:20",
+      "rawRestore": "01.01.2027 16:00"
     }
   ],
   "attention": null,
@@ -21,7 +47,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-01T11:32:03.157Z"
+    "at": "2027-01-01T11:46:54.843Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
