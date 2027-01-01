@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T16:02:35.468Z",
+  "lastUpdated": "2027-01-01T16:17:01.250Z",
   "outages": [
     {
       "id": "r04i3",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "МИХАЙЛА ВРУБЕЛЯ ВУЛ., Чорноморка",
       "partial": true,
-      "progressPercent": 41,
+      "progressPercent": 44,
       "start": "2027-01-01T13:55:00+02:00",
       "restore": "2027-01-01T23:55:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "ДЕНИСА МАКСИШКО ВУЛ., Худ.Федорова",
       "partial": true,
-      "progressPercent": 41,
+      "progressPercent": 44,
       "start": "2027-01-01T13:55:00+02:00",
       "restore": "2027-01-01T23:55:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "РОЗКИДАЙЛІВСЬКА ВУЛ., Балківська,-частк.",
       "partial": false,
-      "progressPercent": 34,
+      "progressPercent": 38,
       "start": "2027-01-01T16:00:00+02:00",
       "restore": "2027-01-01T22:00:00+02:00",
       "restoreKind": "planned",
@@ -86,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-01T16:02:35.468Z"
+    "at": "2027-01-01T16:17:01.250Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
