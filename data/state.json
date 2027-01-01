@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2027-01-01T12:02:21.320Z",
+  "lastUpdated": "2027-01-01T12:16:52.912Z",
   "outages": [
     {
       "id": "r04i3",
       "number": 1,
       "address": "1-А СОРТУВАЛЬНА ВУЛ., 24-26",
       "partial": false,
-      "progressPercent": 21,
+      "progressPercent": 31,
       "start": "2027-01-01T13:30:00+02:00",
       "restore": "2027-01-01T16:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ.",
       "partial": true,
-      "progressPercent": 79,
+      "progressPercent": 84,
       "start": "2027-01-01T10:25:00+02:00",
       "restore": "2027-01-01T15:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "СТЕПНА ВУЛ.",
       "partial": true,
-      "progressPercent": 26,
+      "progressPercent": 35,
       "start": "2027-01-01T13:20:00+02:00",
       "restore": "2027-01-01T16:00:00+02:00",
       "restoreKind": "planned",
@@ -47,7 +47,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-01T12:02:21.320Z"
+    "at": "2027-01-01T12:16:52.912Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
