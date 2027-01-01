@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T15:32:07.192Z",
+  "lastUpdated": "2027-01-01T15:46:50.752Z",
   "outages": [
     {
       "id": "r04i3",
@@ -19,13 +19,13 @@
       "number": 1,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ.",
       "partial": true,
-      "progressPercent": 67,
+      "progressPercent": 100,
       "start": "2027-01-01T10:25:00+02:00",
-      "restore": "2027-01-01T21:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2027-01-01T17:40:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "01.01.2027 10:25",
-      "rawRestore": "01.01.2027 21:00"
+      "rawRestore": "01.01.2027 17:40"
     },
     {
       "id": "1ec9fq7",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "МИХАЙЛА ВРУБЕЛЯ ВУЛ., Чорноморка",
       "partial": true,
-      "progressPercent": 36,
+      "progressPercent": 38,
       "start": "2027-01-01T13:55:00+02:00",
       "restore": "2027-01-01T23:55:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "ДЕНИСА МАКСИШКО ВУЛ., Худ.Федорова",
       "partial": true,
-      "progressPercent": 36,
+      "progressPercent": 38,
       "start": "2027-01-01T13:55:00+02:00",
       "restore": "2027-01-01T23:55:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "РОЗКИДАЙЛІВСЬКА ВУЛ., Балківська,-частк.",
       "partial": false,
-      "progressPercent": 25,
+      "progressPercent": 29,
       "start": "2027-01-01T16:00:00+02:00",
       "restore": "2027-01-01T22:00:00+02:00",
       "restoreKind": "planned",
@@ -86,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-01T15:32:07.192Z"
+    "at": "2027-01-01T15:46:50.752Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
