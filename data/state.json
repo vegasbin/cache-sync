@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2027-01-01T09:17:02.764Z",
+  "lastUpdated": "2027-01-01T09:32:49.978Z",
   "outages": [
     {
       "id": "1woxrq1",
       "number": 1,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ.",
       "partial": true,
-      "progressPercent": 19,
+      "progressPercent": 24,
       "start": "2027-01-01T10:25:00+02:00",
       "restore": "2027-01-01T15:00:00+02:00",
       "restoreKind": "planned",
@@ -21,7 +21,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-01T09:17:02.764Z"
+    "at": "2027-01-01T09:32:49.978Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
