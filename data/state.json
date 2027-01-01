@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T17:16:50.855Z",
+  "lastUpdated": "2027-01-01T17:32:07.761Z",
   "outages": [
     {
       "id": "1woxrq1",
@@ -15,24 +15,11 @@
       "rawRestore": "01.01.2027 17:40"
     },
     {
-      "id": "rufngx",
-      "number": 1,
-      "address": "СТЕПОВА (ХАДЖИБЕЙСЬКИЙ) ВУЛ.",
-      "partial": true,
-      "progressPercent": 100,
-      "start": "2027-01-01T13:20:00+02:00",
-      "restore": "2027-01-01T16:20:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "01.01.2027 13:20",
-      "rawRestore": "01.01.2027 16:20"
-    },
-    {
       "id": "1lfrcv9",
       "number": 1,
       "address": "МИХАЙЛА ВРУБЕЛЯ ВУЛ., Чорноморка",
       "partial": true,
-      "progressPercent": 53,
+      "progressPercent": 56,
       "start": "2027-01-01T13:55:00+02:00",
       "restore": "2027-01-01T23:55:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +32,7 @@
       "number": 2,
       "address": "ДЕНИСА МАКСИШКО ВУЛ., Худ.Федорова",
       "partial": true,
-      "progressPercent": 53,
+      "progressPercent": 56,
       "start": "2027-01-01T13:55:00+02:00",
       "restore": "2027-01-01T23:55:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +45,7 @@
       "number": 1,
       "address": "РОЗКИДАЙЛІВСЬКА ВУЛ., Балківська,-частк.",
       "partial": false,
-      "progressPercent": 54,
+      "progressPercent": 59,
       "start": "2027-01-01T16:00:00+02:00",
       "restore": "2027-01-01T22:00:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +60,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-01T17:16:50.855Z"
+    "at": "2027-01-01T17:32:07.761Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
