@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2027-01-01T12:32:09.927Z",
+  "lastUpdated": "2027-01-01T12:47:27.871Z",
   "outages": [
     {
       "id": "r04i3",
       "number": 1,
       "address": "1-А СОРТУВАЛЬНА ВУЛ., 24-26",
       "partial": false,
-      "progressPercent": 41,
+      "progressPercent": 51,
       "start": "2027-01-01T13:30:00+02:00",
       "restore": "2027-01-01T16:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ.",
       "partial": true,
-      "progressPercent": 90,
+      "progressPercent": 95,
       "start": "2027-01-01T10:25:00+02:00",
       "restore": "2027-01-01T15:00:00+02:00",
       "restoreKind": "planned",
@@ -32,13 +32,39 @@
       "number": 1,
       "address": "СТЕПНА ВУЛ.",
       "partial": true,
-      "progressPercent": 45,
+      "progressPercent": 54,
       "start": "2027-01-01T13:20:00+02:00",
       "restore": "2027-01-01T16:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "01.01.2027 13:20",
       "rawRestore": "01.01.2027 16:00"
+    },
+    {
+      "id": "1lfrcv9",
+      "number": 1,
+      "address": "МИХАЙЛА ВРУБЕЛЯ ВУЛ., Чорноморка",
+      "partial": true,
+      "progressPercent": 9,
+      "start": "2027-01-01T13:55:00+02:00",
+      "restore": "2027-01-01T23:55:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "01.01.2027 13:55",
+      "rawRestore": "01.01.2027 23:55"
+    },
+    {
+      "id": "9bcshe",
+      "number": 2,
+      "address": "ДЕНИСА МАКСИШКО ВУЛ., Худ.Федорова",
+      "partial": true,
+      "progressPercent": 9,
+      "start": "2027-01-01T13:55:00+02:00",
+      "restore": "2027-01-01T23:55:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "01.01.2027 13:55",
+      "rawRestore": "01.01.2027 23:55"
     }
   ],
   "attention": null,
@@ -47,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-01T12:32:09.927Z"
+    "at": "2027-01-01T12:47:27.871Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
