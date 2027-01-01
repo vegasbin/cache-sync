@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2027-01-01T20:02:14.716Z",
+  "lastUpdated": "2027-01-01T20:17:06.898Z",
   "outages": [
     {
       "id": "1lfrcv9",
       "number": 1,
       "address": "МИХАЙЛА ВРУБЕЛЯ ВУЛ., Чорноморка",
       "partial": true,
-      "progressPercent": 81,
+      "progressPercent": 84,
       "start": "2027-01-01T13:55:00+02:00",
       "restore": "2027-01-01T23:55:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ДЕНИСА МАКСИШКО ВУЛ., Худ.Федорова",
       "partial": true,
-      "progressPercent": 81,
+      "progressPercent": 84,
       "start": "2027-01-01T13:55:00+02:00",
       "restore": "2027-01-01T23:55:00+02:00",
       "restoreKind": "planned",
@@ -47,7 +47,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-01T20:02:14.716Z"
+    "at": "2027-01-01T20:17:06.898Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
