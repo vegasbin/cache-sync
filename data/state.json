@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T21:02:16.522Z",
+  "lastUpdated": "2027-01-01T22:02:18.711Z",
   "outages": [
     {
       "id": "1lfrcv9",
@@ -26,19 +26,6 @@
       "restoreColor": null,
       "rawStart": "01.01.2027 13:55",
       "rawRestore": "01.01.2027 22:55"
-    },
-    {
-      "id": "457l86",
-      "number": 1,
-      "address": "РОЗКИДАЙЛІВСЬКА ВУЛ., Балківська,-частк.",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2027-01-01T16:00:00+02:00",
-      "restore": "2027-01-01T21:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "01.01.2027 16:00",
-      "rawRestore": "01.01.2027 21:00"
     }
   ],
   "attention": null,
@@ -47,7 +34,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-01T21:02:16.522Z"
+    "at": "2027-01-01T22:02:18.711Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
