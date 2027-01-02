@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2027-01-02T09:16:57.177Z",
+  "lastUpdated": "2027-01-02T09:32:03.028Z",
   "outages": [
     {
       "id": "1bdy6hb",
       "number": 1,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 74,76",
       "partial": false,
-      "progressPercent": 6,
+      "progressPercent": 10,
       "start": "2027-01-02T10:50:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 29,31",
       "partial": false,
-      "progressPercent": 6,
+      "progressPercent": 10,
       "start": "2027-01-02T10:50:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., Раскидайловская",
       "partial": false,
-      "progressPercent": 5,
+      "progressPercent": 9,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 2,
       "address": "БАЛКІВСЬКА ВУЛ., Раскидайлівська частково",
       "partial": false,
-      "progressPercent": 5,
+      "progressPercent": 9,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -60,7 +60,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T09:16:57.177Z"
+    "at": "2027-01-02T09:32:03.028Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
