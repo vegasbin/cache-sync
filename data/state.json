@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2027-01-02T12:53:37.367Z",
+  "lastUpdated": "2027-01-02T13:02:08.281Z",
   "outages": [
     {
       "id": "1ie74ja",
       "number": 1,
       "address": "ЧОРНОМОРКА Ж/М,",
       "partial": false,
-      "progressPercent": 18,
+      "progressPercent": 20,
       "start": "2027-01-02T13:45:00+02:00",
       "restore": "2027-01-02T20:00:00+02:00",
       "restoreKind": "planned",
@@ -15,24 +15,11 @@
       "rawRestore": "02.01.2027 20:00"
     },
     {
-      "id": "1bdy6hb",
-      "number": 1,
-      "address": "СЕМЕНА ПАЛІЯ ВУЛ., 74,76",
-      "partial": false,
-      "progressPercent": 56,
-      "start": "2027-01-02T10:50:00+02:00",
-      "restore": "2027-01-02T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "02.01.2027 10:50",
-      "rawRestore": "02.01.2027 18:00"
-    },
-    {
       "id": "f1wbk3",
-      "number": 2,
+      "number": 1,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 29,31",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 58,
       "start": "2027-01-02T10:50:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -41,11 +28,37 @@
       "rawRestore": "02.01.2027 18:00"
     },
     {
-      "id": "25nk06",
-      "number": 1,
-      "address": "БАЛКІВСЬКА ВУЛ., Раскидайловская",
+      "id": "1bdy6hb",
+      "number": 2,
+      "address": "СЕМЕНА ПАЛІЯ ВУЛ., 74,76",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 58,
+      "start": "2027-01-02T10:50:00+02:00",
+      "restore": "2027-01-02T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "02.01.2027 10:50",
+      "rawRestore": "02.01.2027 18:00"
+    },
+    {
+      "id": "1amkkcr",
+      "number": 1,
+      "address": "ДАВИДА БУРЛЮКА ВУЛ., Дачна,Кришталева",
+      "partial": false,
+      "progressPercent": 5,
+      "start": "2027-01-02T14:45:00+02:00",
+      "restore": "2027-01-02T20:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "02.01.2027 14:45",
+      "rawRestore": "02.01.2027 20:00"
+    },
+    {
+      "id": "1r7uffh",
+      "number": 1,
+      "address": "БАЛКІВСЬКА ВУЛ., Раскидайлівська частково",
+      "partial": false,
+      "progressPercent": 58,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -54,11 +67,11 @@
       "rawRestore": "02.01.2027 18:00"
     },
     {
-      "id": "1r7uffh",
+      "id": "25nk06",
       "number": 2,
-      "address": "БАЛКІВСЬКА ВУЛ., Раскидайлівська частково",
+      "address": "БАЛКІВСЬКА ВУЛ., Раскидайловская",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 58,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +84,7 @@
       "number": 1,
       "address": "ШЕВЧЕНКА ПРОСП., 8 всі з дробами",
       "partial": false,
-      "progressPercent": 44,
+      "progressPercent": 47,
       "start": "2027-01-02T12:25:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -86,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T12:53:37.367Z"
+    "at": "2027-01-02T13:02:08.281Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
