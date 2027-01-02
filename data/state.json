@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2027-01-02T13:02:08.281Z",
+  "lastUpdated": "2027-01-02T13:16:49.045Z",
   "outages": [
     {
       "id": "1ie74ja",
       "number": 1,
       "address": "ЧОРНОМОРКА Ж/М,",
       "partial": false,
-      "progressPercent": 20,
+      "progressPercent": 24,
       "start": "2027-01-02T13:45:00+02:00",
       "restore": "2027-01-02T20:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 29,31",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 62,
       "start": "2027-01-02T10:50:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 74,76",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 62,
       "start": "2027-01-02T10:50:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ., Дачна,Кришталева",
       "partial": false,
-      "progressPercent": 5,
+      "progressPercent": 10,
       "start": "2027-01-02T14:45:00+02:00",
       "restore": "2027-01-02T20:00:00+02:00",
       "restoreKind": "planned",
@@ -54,11 +54,11 @@
       "rawRestore": "02.01.2027 20:00"
     },
     {
-      "id": "1r7uffh",
+      "id": "25nk06",
       "number": 1,
-      "address": "БАЛКІВСЬКА ВУЛ., Раскидайлівська частково",
+      "address": "БАЛКІВСЬКА ВУЛ., Раскидайловская",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 61,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -67,11 +67,11 @@
       "rawRestore": "02.01.2027 18:00"
     },
     {
-      "id": "25nk06",
+      "id": "1r7uffh",
       "number": 2,
-      "address": "БАЛКІВСЬКА ВУЛ., Раскидайловская",
+      "address": "БАЛКІВСЬКА ВУЛ., Раскидайлівська частково",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 61,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "ШЕВЧЕНКА ПРОСП., 8 всі з дробами",
       "partial": false,
-      "progressPercent": 47,
+      "progressPercent": 51,
       "start": "2027-01-02T12:25:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -99,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T13:02:08.281Z"
+    "at": "2027-01-02T13:16:49.045Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
