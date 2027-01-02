@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2027-01-02T10:32:05.743Z",
+  "lastUpdated": "2027-01-02T10:46:50.498Z",
   "outages": [
     {
       "id": "1bdy6hb",
       "number": 1,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 74,76",
       "partial": false,
-      "progressPercent": 24,
+      "progressPercent": 27,
       "start": "2027-01-02T10:50:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 29,31",
       "partial": false,
-      "progressPercent": 24,
+      "progressPercent": 27,
       "start": "2027-01-02T10:50:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., Раскидайловская",
       "partial": false,
-      "progressPercent": 23,
+      "progressPercent": 26,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 2,
       "address": "БАЛКІВСЬКА ВУЛ., Раскидайлівська частково",
       "partial": false,
-      "progressPercent": 23,
+      "progressPercent": 26,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ШЕВЧЕНКА ПРОСП., 8 всі з дробами",
       "partial": false,
-      "progressPercent": 2,
+      "progressPercent": 6,
       "start": "2027-01-02T12:25:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T10:32:05.743Z"
+    "at": "2027-01-02T10:46:50.498Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
