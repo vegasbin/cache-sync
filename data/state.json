@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2027-01-02T12:02:38.706Z",
+  "lastUpdated": "2027-01-02T12:16:48.632Z",
   "outages": [
     {
       "id": "1ie74ja",
       "number": 1,
       "address": "ЧОРНОМОРКА Ж/М,",
       "partial": false,
-      "progressPercent": 4,
+      "progressPercent": 8,
       "start": "2027-01-02T13:45:00+02:00",
       "restore": "2027-01-02T20:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "СЕМЕНА ПАЛІЯ ВУЛ., 74,76",
       "partial": false,
-      "progressPercent": 45,
+      "progressPercent": 48,
       "start": "2027-01-02T10:50:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 29,31",
       "partial": false,
-      "progressPercent": 45,
+      "progressPercent": 48,
       "start": "2027-01-02T10:50:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., Раскидайловская",
       "partial": false,
-      "progressPercent": 44,
+      "progressPercent": 47,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "БАЛКІВСЬКА ВУЛ., Раскидайлівська частково",
       "partial": false,
-      "progressPercent": 44,
+      "progressPercent": 47,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "ШЕВЧЕНКА ПРОСП., 8 всі з дробами",
       "partial": false,
-      "progressPercent": 29,
+      "progressPercent": 33,
       "start": "2027-01-02T12:25:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -86,7 +86,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T12:02:38.706Z"
+    "at": "2027-01-02T12:16:48.632Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
