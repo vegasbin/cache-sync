@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T17:46:53.006Z",
+  "lastUpdated": "2027-01-02T18:02:06.445Z",
   "outages": [
     {
       "id": "1ie74ja",
@@ -19,11 +19,11 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ., Дачна,Кришталева",
       "partial": false,
-      "progressPercent": 96,
+      "progressPercent": 100,
       "start": "2027-01-02T14:45:00+02:00",
       "restore": "2027-01-02T20:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "02.01.2027 14:45",
       "rawRestore": "02.01.2027 20:00"
     },
@@ -65,19 +65,6 @@
       "restoreColor": "#60b6d9",
       "rawStart": "02.01.2027 10:54",
       "rawRestore": "02.01.2027 18:00"
-    },
-    {
-      "id": "kdbvje",
-      "number": 1,
-      "address": "ШЕВЧЕНКА ПРОСП., 8 всі з дробами",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2027-01-02T12:25:00+02:00",
-      "restore": "2027-01-02T16:55:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "02.01.2027 12:25",
-      "rawRestore": "02.01.2027 16:55"
     }
   ],
   "attention": null,
@@ -86,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T17:46:53.006Z"
+    "at": "2027-01-02T18:02:06.445Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
