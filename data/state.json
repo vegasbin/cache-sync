@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T19:32:11.297Z",
+  "lastUpdated": "2027-01-02T19:46:52.968Z",
   "outages": [
     {
       "id": "1ie74ja",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., Розкидайлівська",
       "partial": false,
-      "progressPercent": 96,
+      "progressPercent": 98,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T22:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 2,
       "address": "БАЛКІВСЬКА ВУЛ., Розкидайлівська",
       "partial": false,
-      "progressPercent": 96,
+      "progressPercent": 98,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T22:00:00+02:00",
       "restoreKind": "planned",
@@ -60,7 +60,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T19:32:11.297Z"
+    "at": "2027-01-02T19:46:52.968Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
