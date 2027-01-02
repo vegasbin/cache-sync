@@ -1,19 +1,6 @@
 {
-  "lastUpdated": "2027-01-02T19:46:52.968Z",
+  "lastUpdated": "2027-01-02T20:02:35.317Z",
   "outages": [
-    {
-      "id": "1ie74ja",
-      "number": 1,
-      "address": "ЧОРНОМОРКА Ж/М,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2027-01-02T13:45:00+02:00",
-      "restore": "2027-01-02T19:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "02.01.2027 13:45",
-      "rawRestore": "02.01.2027 19:00"
-    },
     {
       "id": "1amkkcr",
       "number": 1,
@@ -32,7 +19,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., Розкидайлівська",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 100,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T22:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +32,7 @@
       "number": 2,
       "address": "БАЛКІВСЬКА ВУЛ., Розкидайлівська",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 100,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T22:00:00+02:00",
       "restoreKind": "planned",
@@ -60,7 +47,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T19:46:52.968Z"
+    "at": "2027-01-02T20:02:35.317Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
