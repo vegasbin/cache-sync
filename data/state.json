@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T18:02:06.445Z",
+  "lastUpdated": "2027-01-02T19:03:01.598Z",
   "outages": [
     {
       "id": "1ie74ja",
@@ -28,43 +28,30 @@
       "rawRestore": "02.01.2027 20:00"
     },
     {
-      "id": "1r7uffh",
+      "id": "1jy3bof",
       "number": 1,
-      "address": "БАЛКІВСЬКА ВУЛ., Раскидайлівська частково",
+      "address": "БАЛКІВСЬКА ВУЛ., Розкидайлівська",
       "partial": false,
-      "progressPercent": 100,
+      "progressPercent": 91,
       "start": "2027-01-02T10:54:00+02:00",
-      "restore": "2027-01-02T18:00:00+02:00",
+      "restore": "2027-01-02T22:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "02.01.2027 10:54",
-      "rawRestore": "02.01.2027 18:00"
+      "rawRestore": "02.01.2027 22:00"
     },
     {
       "id": "1jy3bof",
       "number": 2,
       "address": "БАЛКІВСЬКА ВУЛ., Розкидайлівська",
       "partial": false,
-      "progressPercent": 100,
+      "progressPercent": 91,
       "start": "2027-01-02T10:54:00+02:00",
-      "restore": "2027-01-02T18:00:00+02:00",
+      "restore": "2027-01-02T22:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "02.01.2027 10:54",
-      "rawRestore": "02.01.2027 18:00"
-    },
-    {
-      "id": "1jy3bof",
-      "number": 3,
-      "address": "БАЛКІВСЬКА ВУЛ., Розкидайлівська",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2027-01-02T10:54:00+02:00",
-      "restore": "2027-01-02T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "02.01.2027 10:54",
-      "rawRestore": "02.01.2027 18:00"
+      "rawRestore": "02.01.2027 22:00"
     }
   ],
   "attention": null,
@@ -73,7 +60,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T18:02:06.445Z"
+    "at": "2027-01-02T19:03:01.598Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
