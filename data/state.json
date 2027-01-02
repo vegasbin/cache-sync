@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2027-01-02T13:32:02.562Z",
+  "lastUpdated": "2027-01-02T13:46:47.155Z",
   "outages": [
     {
       "id": "1ie74ja",
       "number": 1,
       "address": "ЧОРНОМОРКА Ж/М,",
       "partial": false,
-      "progressPercent": 28,
+      "progressPercent": 32,
       "start": "2027-01-02T13:45:00+02:00",
       "restore": "2027-01-02T20:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ., Дачна,Кришталева",
       "partial": false,
-      "progressPercent": 15,
+      "progressPercent": 19,
       "start": "2027-01-02T14:45:00+02:00",
       "restore": "2027-01-02T20:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., Раскидайловская",
       "partial": false,
-      "progressPercent": 65,
+      "progressPercent": 69,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "БАЛКІВСЬКА ВУЛ., Раскидайлівська частково",
       "partial": false,
-      "progressPercent": 65,
+      "progressPercent": 69,
       "start": "2027-01-02T10:54:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "ШЕВЧЕНКА ПРОСП., 8 всі з дробами",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 60,
       "start": "2027-01-02T12:25:00+02:00",
       "restore": "2027-01-02T18:00:00+02:00",
       "restoreKind": "planned",
@@ -99,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T13:32:02.562Z"
+    "at": "2027-01-02T13:46:47.155Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
