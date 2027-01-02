@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2027-01-02T15:16:47.600Z",
+  "lastUpdated": "2027-01-02T15:32:10.047Z",
   "outages": [
     {
       "id": "1ie74ja",
       "number": 1,
       "address": "ЧОРНОМОРКА Ж/М,",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 60,
       "start": "2027-01-02T13:45:00+02:00",
       "restore": "2027-01-02T20:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ., Дачна,Кришталева",
       "partial": false,
-      "progressPercent": 48,
+      "progressPercent": 53,
       "start": "2027-01-02T14:45:00+02:00",
       "restore": "2027-01-02T20:00:00+02:00",
       "restoreKind": "planned",
@@ -58,26 +58,26 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., Раскидайловская",
       "partial": false,
-      "progressPercent": 90,
+      "progressPercent": 60,
       "start": "2027-01-02T10:54:00+02:00",
-      "restore": "2027-01-02T18:00:00+02:00",
+      "restore": "2027-01-02T22:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "02.01.2027 10:54",
-      "rawRestore": "02.01.2027 18:00"
+      "rawRestore": "02.01.2027 22:00"
     },
     {
       "id": "1r7uffh",
       "number": 2,
       "address": "БАЛКІВСЬКА ВУЛ., Раскидайлівська частково",
       "partial": false,
-      "progressPercent": 90,
+      "progressPercent": 60,
       "start": "2027-01-02T10:54:00+02:00",
-      "restore": "2027-01-02T18:00:00+02:00",
+      "restore": "2027-01-02T22:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "02.01.2027 10:54",
-      "rawRestore": "02.01.2027 18:00"
+      "rawRestore": "02.01.2027 22:00"
     },
     {
       "id": "kdbvje",
@@ -99,7 +99,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T15:16:47.600Z"
+    "at": "2027-01-02T15:32:10.047Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
