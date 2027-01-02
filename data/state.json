@@ -1,19 +1,6 @@
 {
-  "lastUpdated": "2027-01-02T20:02:35.317Z",
+  "lastUpdated": "2027-01-02T21:02:07.565Z",
   "outages": [
-    {
-      "id": "1amkkcr",
-      "number": 1,
-      "address": "ДАВИДА БУРЛЮКА ВУЛ., Дачна,Кришталева",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2027-01-02T14:45:00+02:00",
-      "restore": "2027-01-02T20:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "02.01.2027 14:45",
-      "rawRestore": "02.01.2027 20:00"
-    },
     {
       "id": "1jy3bof",
       "number": 1,
@@ -47,7 +34,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T20:02:35.317Z"
+    "at": "2027-01-02T21:02:07.565Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
