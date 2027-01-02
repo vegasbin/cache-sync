@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2027-01-02T16:32:11.129Z",
+  "lastUpdated": "2027-01-02T16:46:52.891Z",
   "outages": [
     {
       "id": "1ie74ja",
       "number": 1,
       "address": "ЧОРНОМОРКА Ж/М,",
       "partial": false,
-      "progressPercent": 76,
+      "progressPercent": 80,
       "start": "2027-01-02T13:45:00+02:00",
       "restore": "2027-01-02T20:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ., Дачна,Кришталева",
       "partial": false,
-      "progressPercent": 72,
+      "progressPercent": 76,
       "start": "2027-01-02T14:45:00+02:00",
       "restore": "2027-01-02T20:00:00+02:00",
       "restoreKind": "planned",
@@ -73,7 +73,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T16:32:11.129Z"
+    "at": "2027-01-02T16:46:52.891Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
